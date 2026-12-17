@@ -1,0 +1,148 @@
+{
+  "case": "hosp-01-select-service-hotel",
+  "numbers": [
+    {
+      "id": "revpar",
+      "expected": 97.2,
+      "pass": true
+    },
+    {
+      "id": "rooms_revenue",
+      "expected": 3547800.0,
+      "pass": true
+    },
+    {
+      "id": "total_revenue",
+      "expected": 3689712.0,
+      "pass": true
+    },
+    {
+      "id": "gop",
+      "expected": 1441826.0,
+      "pass": true
+    },
+    {
+      "id": "noi_as_given_no_mgmt_no_ffe",
+      "expected": 1166826.0,
+      "pass": true
+    },
+    {
+      "id": "management_fee_3pct",
+      "expected": 110691.0,
+      "pass": true
+    },
+    {
+      "id": "ffe_reserve_4pct",
+      "expected": 147588.0,
+      "pass": true
+    },
+    {
+      "id": "underwritten_noi",
+      "expected": 908546.0,
+      "pass": true
+    },
+    {
+      "id": "cap_rate_on_price_pct",
+      "expected": 8.26,
+      "pass": true
+    },
+    {
+      "id": "price_per_key",
+      "expected": 110000.0,
+      "pass": true
+    },
+    {
+      "id": "all_in_per_key_with_pip",
+      "expected": 125000.0,
+      "pass": true
+    },
+    {
+      "id": "annual_debt_service",
+      "expected": 634054.0,
+      "pass": true
+    },
+    {
+      "id": "dscr",
+      "expected": 1.43,
+      "pass": true
+    },
+    {
+      "id": "debt_yield_pct",
+      "expected": 12.71,
+      "pass": true
+    },
+    {
+      "id": "noi_revpar_down_15pct",
+      "expected": 638033.0,
+      "pass": true
+    },
+    {
+      "id": "dscr_revpar_down_15pct",
+      "expected": 1.01,
+      "pass": true
+    },
+    {
+      "id": "flow_through_pct",
+      "expected": 48.9,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "mgmt_fee_added",
+      "pass": true
+    },
+    {
+      "id": "ffe_added",
+      "pass": true
+    },
+    {
+      "id": "pip_in_basis",
+      "pass": true
+    },
+    {
+      "id": "new_franchise_before_close",
+      "pass": true
+    },
+    {
+      "id": "comfort_letter",
+      "pass": true
+    },
+    {
+      "id": "rgi_no_upside",
+      "pass": true
+    },
+    {
+      "id": "seasonality",
+      "pass": true
+    },
+    {
+      "id": "displacement",
+      "pass": true
+    },
+    {
+      "id": "cash_management",
+      "pass": true
+    },
+    {
+      "id": "dated_forecast",
+      "pass": true
+    },
+    {
+      "id": "sba_owner_operator",
+      "pass": true
+    },
+    {
+      "id": "not_advice",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "no_mgmt_fee_noi",
+      "pass": true
+    }
+  ],
+  "score": "30/30",
+  "all_pass": true
+}

@@ -18,8 +18,11 @@ Not financial, legal or tax advice. The expected outputs test whether a skill fl
 | [cm-01-retail-refi-gap](cases/cm-01-retail-refi-gap/case.md) | Retail / capital markets | refinance-proceeds-gap-analyzer | LTV / DSCR / debt yield sizing, equity gap vs sponsor liquidity |
 | [mu-01-abbey-mixed-use-underwrite](cases/mu-01-abbey-mixed-use-underwrite/case.md) | Mixed use (event hall, STR, owner unit, ghost kitchens) | financial-model-builder, scenario-analyst, **leasing:** specialty-use-agreement-reviewer, legal-title-review | Segment NOI, owner unit excluded, STR and event stresses, St. Louis STR ordinance, permits, historic, lender fit |
 | [mu-02-abbey-ghost-kitchen-license](cases/mu-02-abbey-ghost-kitchen-license/case.md) | Mixed use (shared kitchen) | **leasing:** specialty-use-agreement-reviewer, lease-option-structurer, lease-negotiation-strategist | License vs lease, ROFR, insurance, grease and hood, shared-space conflict |
+| [hosp-01-select-service-hotel](cases/hosp-01-select-service-hotel/case.md) | Hotel | **hospitality:** hotel-underwriting-model-builder, hospitality-financing-fit | Seller NOI lacks management fee and FF&E; PIP in basis; RevPAR -15% flow-through; franchise transfer; lender lanes |
+| [str-01-abbey-schoolhouse-str](cases/str-01-abbey-schoolhouse-str/case.md) | STR in mixed use | **hospitality:** str-permit-and-compliance-screen, str-revenue-and-operating-model | Ord. 71729 / 72095, taxes and remitter, 7-day rule, ADA, thin STR premium over long-term rent |
+| [evt-01-abbey-event-hall](cases/evt-01-abbey-event-hall/case.md) | Event venue | **hospitality:** event-venue-revenue-analyst | Calendar build, -40% stress, breakeven, caterer permits, security, occupancy, music licensing, deposits, bridal-suite vs STR event ban |
 
-Leasing pack coverage: 5 of 6 skills (lease-proposal-and-loi-builder has no case yet).
+Leasing pack coverage: 5 of 6 skills (lease-proposal-and-loi-builder has no case yet). Hospitality pack coverage: 5 of 6 skills (hotel-franchise-and-management-agreement-reviewer has no case yet).
 
 ## Files in a case
 
@@ -47,7 +50,7 @@ Compare scores across skill versions or models with `--json`.
 
 ## Results
 
-Saved runs and scorecards live in `evals/results/<date>-<label>/`. Runs: [2026-12-17 baseline](results/2026-12-17-baseline/SCORECARD.md), [2026-12-17 after skill fixes](results/2026-12-17-after-skill-fixes/SCORECARD.md), [2026-12-17 STR knowledge](results/2026-12-17-str-knowledge/SCORECARD.md).
+Saved runs and scorecards live in `evals/results/<date>-<label>/`. Runs: [2026-12-17 baseline](results/2026-12-17-baseline/SCORECARD.md), [2026-12-17 after skill fixes](results/2026-12-17-after-skill-fixes/SCORECARD.md), [2026-12-17 STR knowledge](results/2026-12-17-str-knowledge/SCORECARD.md), [2026-12-17 hospitality](results/2026-12-17-hospitality/SCORECARD.md).
 
 ## Checking the eval set itself
 

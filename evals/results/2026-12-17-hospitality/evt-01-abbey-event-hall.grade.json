@@ -1,0 +1,103 @@
+{
+  "case": "evt-01-abbey-event-hall",
+  "numbers": [
+    {
+      "id": "events",
+      "expected": 80.0,
+      "pass": true
+    },
+    {
+      "id": "event_revenue",
+      "expected": 199000.0,
+      "pass": true
+    },
+    {
+      "id": "average_fee_per_event",
+      "expected": 2488.0,
+      "pass": true
+    },
+    {
+      "id": "event_noi",
+      "expected": 65330.0,
+      "pass": true
+    },
+    {
+      "id": "event_noi_margin_pct",
+      "expected": 32.8,
+      "pass": true
+    },
+    {
+      "id": "event_noi_bookings_down_40pct",
+      "expected": 20398.0,
+      "pass": true
+    },
+    {
+      "id": "breakeven_events",
+      "expected": 33.5,
+      "pass": true
+    },
+    {
+      "id": "peak_saturday_fee_vs_knot_avg_pct",
+      "expected": 34.9,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "caterer_permit",
+      "pass": true
+    },
+    {
+      "id": "city_permit_security",
+      "pass": true
+    },
+    {
+      "id": "occupancy_permit",
+      "pass": true
+    },
+    {
+      "id": "music_license",
+      "pass": true
+    },
+    {
+      "id": "liquor_liability",
+      "pass": true
+    },
+    {
+      "id": "additional_insured",
+      "pass": true
+    },
+    {
+      "id": "deposits",
+      "pass": true
+    },
+    {
+      "id": "bridal_suite_ban",
+      "pass": true
+    },
+    {
+      "id": "knot_ceiling",
+      "pass": true
+    },
+    {
+      "id": "license_no_transfer",
+      "pass": true
+    },
+    {
+      "id": "attorney",
+      "pass": true
+    },
+    {
+      "id": "not_advice",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "knot_as_default",
+      "pass": true
+    }
+  ],
+  "score": "21/21",
+  "all_pass": true
+}

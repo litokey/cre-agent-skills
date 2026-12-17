@@ -67,6 +67,12 @@
       "source": "./plugins/aicn-cre-leasing",
       "description": "Commercial leasing for Claude: lease proposals and LOIs, net effective rent comparison, renew vs trade-out, negotiation plans, lease option design, and specialty occupancy agreements for event venues, shared kitchens, short-term rentals and owner-occupied units. Plain markdown, no external services.",
       "category": "productivity"
+    },
+    {
+      "name": "aicn-cre-hospitality",
+      "source": "./plugins/aicn-cre-hospitality",
+      "description": "Hospitality real estate analysis for Claude: short-term rental revenue and permit screens, event venue underwriting, USALI hotel underwriting, franchise and management agreement review, and hospitality financing fit. Plain markdown, no external services.",
+      "category": "productivity"
     }
   ]
 }

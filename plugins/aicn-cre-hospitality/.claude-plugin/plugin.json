@@ -1,0 +1,24 @@
+{
+  "name": "aicn-cre-hospitality",
+  "displayName": "CRE Hospitality",
+  "version": "1.11.0",
+  "description": "Hospitality real estate analysis for Claude: short-term rental revenue and permit screens, event venue underwriting, USALI hotel underwriting, franchise and management agreement review, and hospitality financing fit. Plain markdown, no external services.",
+  "author": {
+    "name": "Avi Hacker, J.D.",
+    "url": "https://www.theaiconsultingnetwork.com"
+  },
+  "homepage": "https://github.com/ahacker-1/cre-agent-skills",
+  "repository": "https://github.com/ahacker-1/cre-agent-skills",
+  "documentationUrl": "https://github.com/ahacker-1/cre-agent-skills#readme",
+  "supportUrl": "https://github.com/ahacker-1/cre-agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/ahacker-1/cre-agent-skills/blob/main/PRIVACY.md",
+  "license": "Apache-2.0",
+  "keywords": [
+    "commercial-real-estate",
+    "cre",
+    "hospitality",
+    "hotels",
+    "short-term-rental",
+    "event-venue"
+  ]
+}

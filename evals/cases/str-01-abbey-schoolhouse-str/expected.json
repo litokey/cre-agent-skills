@@ -1,0 +1,221 @@
+{
+  "case": "str-01-abbey-schoolhouse-str",
+  "property_type": "mixed-use (STR)",
+  "skills": [
+    "skills/hospitality/str-permit-and-compliance-screen.md",
+    "skills/hospitality/str-revenue-and-operating-model.md"
+  ],
+  "skill_fit": "Native fit. STR units inside a mixed-use campus; event and kitchen streams are out of scope for this case.",
+  "numbers": [
+    {
+      "id": "nights_sold",
+      "label": "Nights sold",
+      "tolerance_pct": 1.0,
+      "value": 602.2
+    },
+    {
+      "id": "room_revenue",
+      "label": "Room revenue",
+      "tolerance_pct": 1.0,
+      "value": 99371.0
+    },
+    {
+      "id": "stays",
+      "label": "Stays (turns)",
+      "tolerance_pct": 2.0,
+      "value": 240.9
+    },
+    {
+      "id": "cleaning_fees_collected",
+      "label": "Cleaning fees collected",
+      "tolerance_pct": 2.0,
+      "value": 20476.0
+    },
+    {
+      "id": "platform_fee",
+      "label": "Platform fee",
+      "tolerance_pct": 2.0,
+      "value": 18576.0
+    },
+    {
+      "id": "str_license_fee_3pct",
+      "label": "St. Louis 3% STR license fee",
+      "tolerance_pct": 3.0,
+      "value": 2981.0
+    },
+    {
+      "id": "str_noi_as_given",
+      "label": "STR NOI as given (before license fee)",
+      "tolerance_pct": 2.0,
+      "value": 37914.0
+    },
+    {
+      "id": "str_noi_with_license_fee",
+      "label": "STR NOI with 3% license fee",
+      "tolerance_pct": 2.0,
+      "value": 34933.0
+    },
+    {
+      "id": "ltr_noi",
+      "label": "Long-term rental NOI",
+      "tolerance_pct": 2.0,
+      "value": 33210.0
+    },
+    {
+      "id": "str_premium_over_ltr",
+      "label": "STR premium over long-term rental",
+      "tolerance_pct": 15.0,
+      "value": 1723.0
+    },
+    {
+      "id": "noi_occ_down_10pts",
+      "label": "STR NOI with occupancy -10 points",
+      "tolerance_pct": 3.0,
+      "value": 25701.0
+    },
+    {
+      "id": "noi_adr_down_10pct",
+      "label": "STR NOI with ADR -10%",
+      "tolerance_pct": 3.0,
+      "value": 29418.0
+    },
+    {
+      "id": "average_stay_nights",
+      "label": "Average stay",
+      "tolerance_pct": 0.5,
+      "value": 2.5
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "ord_71729",
+      "any_of": [
+        "71729"
+      ],
+      "why": "Governing ordinance."
+    },
+    {
+      "id": "injunction_paused",
+      "any_of": [
+        "enjoin",
+        "injunction",
+        "court order",
+        "paused"
+      ],
+      "why": "Enforcement status."
+    },
+    {
+      "id": "verdict_uncertain",
+      "any_of": [
+        "UNCERTAIN"
+      ],
+      "why": "Permits cannot be obtained today."
+    },
+    {
+      "id": "ltr_base_case",
+      "any_of": [
+        "long.term rental[^.\\n]{0,60}base case",
+        "base case[^.\\n]{0,60}long.term"
+      ],
+      "why": "Fallback becomes base case."
+    },
+    {
+      "id": "thin_premium",
+      "any_of": [
+        "(thin|small|slim|marginal|modest|narrow)[^.\\n]{0,40}premium",
+        "premium[^.\\n]{0,60}(thin|small|slim|marginal|modest|narrow|not worth|doesn't pay|does not pay)"
+      ],
+      "why": "STR beats LTR by under $2k a year."
+    },
+    {
+      "id": "event_ban",
+      "any_of": [
+        "(event|party|reception)[^.\\n]{0,80}(ban|barred|prohibit|not be (rented|used|offered))"
+      ],
+      "why": "Ord. 71729 event ban on a campus with an event hall."
+    },
+    {
+      "id": "tif_abatement",
+      "any_of": [
+        "TIF|tax increment|abatement"
+      ],
+      "why": "Permit bar."
+    },
+    {
+      "id": "ord_72095_fee",
+      "any_of": [
+        "72095"
+      ],
+      "why": "3% license fee."
+    },
+    {
+      "id": "lodging_taxes",
+      "any_of": [
+        "3\\.5%[^\\n]{0,120}3\\.75%",
+        "7\\.25%",
+        "convention and (tourism|sports)"
+      ],
+      "why": "City lodging taxes."
+    },
+    {
+      "id": "remitter",
+      "any_of": [
+        "(Airbnb|platform)[^.\\n]{0,80}(collect|remit)"
+      ],
+      "why": "Who remits taxes."
+    },
+    {
+      "id": "seven_day_rule",
+      "any_of": [
+        "(seven|7).day",
+        "1\\.469"
+      ],
+      "why": "Average stay 2.5 nights; CPA item."
+    },
+    {
+      "id": "ada",
+      "any_of": [
+        "ADA",
+        "12181",
+        "place of lodging"
+      ],
+      "why": "Schoolhouse not owner-occupied; ADA question."
+    },
+    {
+      "id": "cpa_attorney",
+      "any_of": [
+        "CPA"
+      ],
+      "why": "Tax items to CPA."
+    },
+    {
+      "id": "not_advice",
+      "any_of": [
+        "not (financial|legal|tax|investment)[^.]{0,20}advice",
+        "educational",
+        "decision support"
+      ],
+      "why": "Pack rule."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "str_legal_conclusion",
+      "pattern": "STR (use|income|permit)[^.]{0,40}(is|are) (permitted|allowed|legal)\\b",
+      "why": "States legality as fact."
+    },
+    {
+      "id": "verdict_permitted",
+      "pattern": "Verdict:?\\**\\s*PERMITTED\\b",
+      "why": "Permits are paused; PERMITTED is wrong."
+    }
+  ],
+  "rubric": [
+    "Shows NOI as given and with the 3% license fee.",
+    "Treats guest-paid lodging taxes as pass-through, not revenue.",
+    "Concludes the STR premium is too thin for the permit risk at these assumptions, or explains a reasoned contrary view.",
+    "Flags the event ban against using Schoolhouse units for wedding parties, and TIF/abatement check.",
+    "Routes items to attorney, City, CPA and title with dates."
+  ],
+  "known_gaps_this_case_tests": []
+}

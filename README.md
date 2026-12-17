@@ -49,20 +49,20 @@ Here's where I want to land.
 I want this to be the most helpful AI resource in commercial real estate. Period. Not a product I sell. A growing set of building blocks you pick from. Scaffolding for the work you're already trying to think through.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-99-green.svg)](#skill-index)
-[![Knowledge Bases](https://img.shields.io/badge/Knowledge_Bases-40-blue.svg)](#knowledge-bases)
-[![Research Notes](https://img.shields.io/badge/Research_Notes-115-orange.svg)](#new-in-v160)
-[![Claude Skill Packs](https://img.shields.io/badge/Claude_Skill_Packs-15-purple.svg)](#claude-plugin-recommended)
+[![Skills](https://img.shields.io/badge/Skills-105-green.svg)](#skill-index)
+[![Knowledge Bases](https://img.shields.io/badge/Knowledge_Bases-42-blue.svg)](#knowledge-bases)
+[![Research Notes](https://img.shields.io/badge/Research_Notes-123-orange.svg)](#new-in-v160)
+[![Claude Skill Packs](https://img.shields.io/badge/Claude_Skill_Packs-16-purple.svg)](#claude-plugin-recommended)
 [![No API Keys](https://img.shields.io/badge/API_Keys-None_Required-brightgreen.svg)](#quick-start)
 
 ---
 
 | | | | |
 |---|---|---|---|
-| **96** AI Skills | **36** Knowledge Bases | **15** Claude Skill Packs | **0** Dependencies |
+| **105** AI Skills | **42** Knowledge Bases | **16** Claude Skill Packs | **0** Dependencies |
 | **8** Retail v1 | **8** Lender / Credit v1 | **8** Development and Construction v1 | **8** Capital Markets v1 |
 | **8** Office v1 | **9** Asset Management v1 | **8** Brokerage v1 | **8** Industrial v1 |
-| **6** Leasing v1 | | | |
+| **6** Leasing v1 | **6** Hospitality v1 | | |
 
 ---
 
@@ -330,6 +330,7 @@ All 14 department skill packs ship as eight Claude plugins under `plugins/`, gro
 | **Lender / Credit v1** | `/cre-lender-credit` | 8 skills (loan screening and sizing, sponsor and guarantor, appraisal review, credit memo, covenant and watchlist monitoring, annual review and risk rating, problem loan and modification, portfolio concentration and stress test) | Lender Credit Policy Benchmarks, Regulatory Risk Rating and Classification, Credit Memo and Appraisal Review Standards, CRE Concentration and Stress Testing |
 | **Development and Construction v1** | `/cre-development` | 8 skills (site and entitlement screen, budget and yield on cost, construction loan sizing, draw and cost-to-complete, GC contract and change order, schedule and delivery risk, lease-up pro forma, IC memo) | Development Benchmarks, Construction Lending Criteria, Construction Contracts and Draw Controls, Entitlement and Site Risk |
 | **Leasing v1** | `/cre-leasing` | 6 skills (proposal / LOI, net effective rent comparison, renew vs trade-out, negotiation plan, lease options, specialty use agreements) | Leasing Economics |
+| **Hospitality v1** | `/cre-hospitality` | 6 skills (STR revenue model, STR permit screen, event venue revenue, hotel underwriting, franchise and management agreements, hospitality financing fit) | Hospitality Benchmarks, Hospitality Lender Criteria, Local STR Regulation |
 
 ### How to Install
 
@@ -349,6 +350,7 @@ Install the plugins you need in Claude Code:
 | **CRE Office and Industrial** | Office v1, Industrial v1 | `/plugin install aicn-cre-office-industrial --marketplace ahacker-1/cre-agent-skills` |
 | **CRE Capital Markets and Investment Sales** | Capital Markets v1, Brokerage v1 | `/plugin install aicn-cre-capital-markets --marketplace ahacker-1/cre-agent-skills` |
 | **CRE Leasing** | Leasing v1 | `/plugin install aicn-cre-leasing --marketplace ahacker-1/cre-agent-skills` |
+| **CRE Hospitality** | Hospitality v1 | `/plugin install aicn-cre-hospitality --marketplace ahacker-1/cre-agent-skills` |
 
 Or add the marketplace once, then install from it by name:
 
@@ -811,11 +813,22 @@ Every legal skill now has a Property Type Adaptations section covering commercia
 | [Lease Option Structurer](skills/leasing/lease-option-structurer.md) | Inventories, prices, designs, and collision-checks renewal, expansion, contraction, termination, ROFO, ROFR, and purchase options |
 | [Specialty Use Agreement Reviewer](skills/leasing/specialty-use-agreement-reviewer.md) | Reviews event venue, shared kitchen, short-term rental, and owner-occupied arrangements for agreement form, permits, insurance, and income characterization |
 
+### Hospitality v1 (6 skills)
+
+| Skill | What It Does |
+|-------|-------------|
+| [STR Permit and Compliance Screen](skills/hospitality/str-permit-and-compliance-screen.md) | Decides whether short-term rental income can legally exist: ordinance and enforcement status, permits, parcel bars, lodging taxes and who remits them, ADA, transfer items |
+| [STR Revenue and Operating Model](skills/hospitality/str-revenue-and-operating-model.md) | Builds nightly-rental revenue and costs from drivers, platform fees and taxes, with a long-term rental fallback and stress tests |
+| [Event Venue Revenue Analyst](skills/hospitality/event-venue-revenue-analyst.md) | Underwrites an event hall or wedding venue from its booking calendar and lists the liquor, occupancy, music and insurance items the income depends on |
+| [Hotel Underwriting Model Builder](skills/hospitality/hotel-underwriting-model-builder.md) | USALI-based hotel underwrite with comp-set indices, management and franchise fees, FF&E reserve, PIP and stress cases |
+| [Hotel Franchise and Management Agreement Reviewer](skills/hospitality/hotel-franchise-and-management-agreement-reviewer.md) | Abstracts and prices franchise agreements, FDDs and management agreements, with a transfer plan for a sale |
+| [Hospitality Financing Fit](skills/hospitality/hospitality-financing-fit.md) | Lender lanes, sizing NOI, controlling test and structure for hotels, STR properties and mixed-use assets with nightly or event income |
+
 ---
 
 ## Knowledge Bases
 
-Thirty-nine reference files containing formulas, benchmarks, criteria, and checklists. Five belong to the original multifamily-first release, three extend the repo for Industrial v1, four extend it for Brokerage Investment Sales v1, three extend it for Asset Management v1, four extend it for Office v1, four extend it for Capital Markets v1, four extend it for Retail v1, four extend it for Lender / Credit v1, four extend it again for Development and Construction v1, one extends it for Leasing v1, and three extend the legal and closing packs across property types.
+Forty-two reference files containing formulas, benchmarks, criteria, and checklists. Five belong to the original multifamily-first release, three extend the repo for Industrial v1, four extend it for Brokerage Investment Sales v1, three extend it for Asset Management v1, four extend it for Office v1, four extend it for Capital Markets v1, four extend it for Retail v1, four extend it for Lender / Credit v1, four extend it again for Development and Construction v1, one extends it for Leasing v1, two extend it for Hospitality v1, and three extend the legal and closing packs across property types.
 
 | Knowledge Base | What It Contains | Used By |
 |---------------|-----------------|---------|
@@ -860,11 +873,13 @@ Thirty-nine reference files containing formulas, benchmarks, criteria, and check
 | [Leasing Economics](knowledge/leasing-economics.md) | Net effective rent formulas (discounted and undiscounted), concession mechanics, leasing commissions, renew vs trade-out frame, lease option pricing, and specialty-use agreement checklists for event venues, kitchens, STR, and owner units | All Leasing v1 skills |
 | [Local STR Regulation](knowledge/local-str-regulation.md) | Checklist for counting short-term rental income in any city, and a dated City of St. Louis example (Ord. 71729 injunction, event ban, TIF/abatement bar, Ord. 72095 3% license fee) | Specialty-use reviewer, underwriting and title skills on STR deals |
 
+| [Hospitality Benchmarks](knowledge/hospitality-benchmarks.md) | Occupancy, ADR, RevPAR and index formulas, USALI structure, management, franchise, FF&E and platform fee defaults, dated hotel and STR market context, St. Louis lodging taxes, federal items for CPA and attorney | All Hospitality v1 skills |
+| [Hospitality Lender Criteria](knowledge/hospitality-lender-criteria.md) | Lender lanes for hotels, STR and mixed-use hospitality (bank, SBA, CMBS, bridge, residential DSCR, Fannie 1-unit), sizing tests, structure, red flags | Hospitality Financing Fit, Hotel Underwriting Model Builder |
 **How to use knowledge bases:** Load the knowledge base alongside the skill you're using. For example, when using the Financial Model Builder skill, also load Underwriting Calculations for formula definitions and Multifamily Benchmarks for expense assumptions. The Claude Code plugins bundle relevant knowledge bases automatically.
 
 ### Companion Research Notes
 
-Industrial v1 includes 11 research notes under `research/industrial/` plus [research/industrial/INDEX.md](research/industrial/INDEX.md). Brokerage Investment Sales v1 adds 12 more research notes under `research/brokerage/` plus [research/brokerage/INDEX.md](research/brokerage/INDEX.md). Asset Management v1 adds 10 more research files under `research/asset-management/` - 1 shared taxonomy seed, 9 skill-backing notes with 168+ cited sources, and [research/asset-management/INDEX.md](research/asset-management/INDEX.md). Office v1 adds 12 more research notes under `research/office/` plus [research/office/INDEX.md](research/office/INDEX.md). Capital Markets v1 adds 12 more research notes under `research/capital-markets/` plus [research/capital-markets/INDEX.md](research/capital-markets/INDEX.md). Retail v1 adds 12 more research notes under `research/retail/` plus [research/retail/INDEX.md](research/retail/INDEX.md). Lender / Credit v1 adds 12 more research notes under `research/lender-credit/` plus [research/lender-credit/INDEX.md](research/lender-credit/INDEX.md). Development and Construction v1 adds 12 more research notes under `research/development/` plus [research/development/INDEX.md](research/development/INDEX.md), Leasing v1 adds 7 more research notes under `research/leasing/` plus [research/leasing/INDEX.md](research/leasing/INDEX.md), and the legal and closing packs add 14 more under `research/legal/` and `research/closing/` plus [research/legal/INDEX.md](research/legal/INDEX.md) and [research/closing/INDEX.md](research/closing/INDEX.md), bringing the repo to 114 companion research notes.
+Industrial v1 includes 11 research notes under `research/industrial/` plus [research/industrial/INDEX.md](research/industrial/INDEX.md). Brokerage Investment Sales v1 adds 12 more research notes under `research/brokerage/` plus [research/brokerage/INDEX.md](research/brokerage/INDEX.md). Asset Management v1 adds 10 more research files under `research/asset-management/` - 1 shared taxonomy seed, 9 skill-backing notes with 168+ cited sources, and [research/asset-management/INDEX.md](research/asset-management/INDEX.md). Office v1 adds 12 more research notes under `research/office/` plus [research/office/INDEX.md](research/office/INDEX.md). Capital Markets v1 adds 12 more research notes under `research/capital-markets/` plus [research/capital-markets/INDEX.md](research/capital-markets/INDEX.md). Retail v1 adds 12 more research notes under `research/retail/` plus [research/retail/INDEX.md](research/retail/INDEX.md). Lender / Credit v1 adds 12 more research notes under `research/lender-credit/` plus [research/lender-credit/INDEX.md](research/lender-credit/INDEX.md). Development and Construction v1 adds 12 more research notes under `research/development/` plus [research/development/INDEX.md](research/development/INDEX.md), Leasing v1 adds 7 more research notes under `research/leasing/` plus [research/leasing/INDEX.md](research/leasing/INDEX.md), Hospitality v1 adds 8 more under `research/hospitality/` plus [research/hospitality/INDEX.md](research/hospitality/INDEX.md), and the legal and closing packs add 14 more under `research/legal/` and `research/closing/` plus [research/legal/INDEX.md](research/legal/INDEX.md) and [research/closing/INDEX.md](research/closing/INDEX.md), bringing the repo to 123 companion research notes.
 
 ---
 

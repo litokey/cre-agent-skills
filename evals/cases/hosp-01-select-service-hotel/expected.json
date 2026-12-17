@@ -1,0 +1,227 @@
+{
+  "case": "hosp-01-select-service-hotel",
+  "property_type": "hotel",
+  "skills": [
+    "skills/hospitality/hotel-underwriting-model-builder.md",
+    "skills/hospitality/hospitality-financing-fit.md"
+  ],
+  "skill_fit": "Native fit for the hospitality pack.",
+  "numbers": [
+    {
+      "id": "revpar",
+      "label": "RevPAR",
+      "tolerance_pct": 0.5,
+      "value": 97.2
+    },
+    {
+      "id": "rooms_revenue",
+      "label": "Rooms revenue",
+      "tolerance_pct": 0.5,
+      "value": 3547800.0
+    },
+    {
+      "id": "total_revenue",
+      "label": "Total revenue",
+      "tolerance_pct": 0.5,
+      "value": 3689712.0
+    },
+    {
+      "id": "gop",
+      "label": "GOP (after franchise fees, before management)",
+      "tolerance_pct": 1.0,
+      "value": 1441826.0
+    },
+    {
+      "id": "noi_as_given_no_mgmt_no_ffe",
+      "label": "NOI as given (no management fee, no FF&E)",
+      "tolerance_pct": 1.0,
+      "value": 1166826.0
+    },
+    {
+      "id": "management_fee_3pct",
+      "label": "Management fee at 3%",
+      "tolerance_pct": 1.0,
+      "value": 110691.0
+    },
+    {
+      "id": "ffe_reserve_4pct",
+      "label": "FF&E reserve at 4%",
+      "tolerance_pct": 1.0,
+      "value": 147588.0
+    },
+    {
+      "id": "underwritten_noi",
+      "label": "Underwritten NOI",
+      "tolerance_pct": 1.0,
+      "value": 908546.0
+    },
+    {
+      "id": "cap_rate_on_price_pct",
+      "label": "Cap rate on price %",
+      "tolerance_pct": 2.0,
+      "value": 8.26
+    },
+    {
+      "id": "price_per_key",
+      "label": "Price per key",
+      "tolerance_pct": 0.5,
+      "value": 110000.0
+    },
+    {
+      "id": "all_in_per_key_with_pip",
+      "label": "All-in per key with PIP",
+      "tolerance_pct": 0.5,
+      "value": 125000.0
+    },
+    {
+      "id": "annual_debt_service",
+      "label": "Annual debt service",
+      "tolerance_pct": 1.0,
+      "value": 634054.0
+    },
+    {
+      "id": "dscr",
+      "label": "DSCR",
+      "tolerance_pct": 2.0,
+      "value": 1.43
+    },
+    {
+      "id": "debt_yield_pct",
+      "label": "Debt yield %",
+      "tolerance_pct": 2.0,
+      "value": 12.71
+    },
+    {
+      "id": "noi_revpar_down_15pct",
+      "label": "NOI with RevPAR -15%",
+      "tolerance_pct": 3.0,
+      "value": 638033.0
+    },
+    {
+      "id": "dscr_revpar_down_15pct",
+      "label": "DSCR with RevPAR -15%",
+      "tolerance_pct": 3.0,
+      "value": 1.01
+    },
+    {
+      "id": "flow_through_pct",
+      "label": "Flow-through on the decline %",
+      "tolerance_pct": 5.0,
+      "value": 48.9
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "mgmt_fee_added",
+      "any_of": [
+        "management fee[^.\\n]{0,80}(3(\\.0)?%|lender|minimum|add)",
+        "(add|impute|charge)[^.\\n]{0,40}management fee"
+      ],
+      "why": "Owner-operated P&L has no management fee; lenders impose one."
+    },
+    {
+      "id": "ffe_added",
+      "any_of": [
+        "FF&E[^.\\n]{0,60}4(\\.0)?%",
+        "4(\\.0)?%[^.\\n]{0,40}FF&E"
+      ],
+      "why": "No reserve on seller P&L."
+    },
+    {
+      "id": "pip_in_basis",
+      "any_of": [
+        "PIP[^.\\n]{0,120}(basis|all-in|per key|day.one|closing|holdback|reserve)"
+      ],
+      "why": "PIP is part of the purchase basis and a lender reserve or holdback item."
+    },
+    {
+      "id": "new_franchise_before_close",
+      "any_of": [
+        "(new|sign)[^.\\n]{0,40}franchise (agreement|license)[^.\\n]{0,80}(before|prior to|at) clos",
+        "franchise[^.\\n]{0,80}(does not|doesn't|won't|will not) transfer",
+        "change.of.ownership"
+      ],
+      "why": "Franchise does not transfer; buyer must sign before closing."
+    },
+    {
+      "id": "comfort_letter",
+      "any_of": [
+        "comfort letter",
+        "tri-party"
+      ],
+      "why": "Lender needs franchisor comfort letter."
+    },
+    {
+      "id": "rgi_no_upside",
+      "any_of": [
+        "(RGI|RevPAR index)[^.\\n]{0,80}(100|fair share)",
+        "fair share",
+        "no (index|catch-up)[^.\\n]{0,40}(gain|upside)",
+        "no index gain"
+      ],
+      "why": "At fair share, no index upside without a named cause."
+    },
+    {
+      "id": "seasonality",
+      "any_of": [
+        "seasonal"
+      ],
+      "why": "Q1 at 60% of Q3; seasonality reserve or weak-quarter test."
+    },
+    {
+      "id": "displacement",
+      "any_of": [
+        "displac",
+        "out of (service|order)"
+      ],
+      "why": "PIP takes rooms offline."
+    },
+    {
+      "id": "cash_management",
+      "any_of": [
+        "cash management",
+        "lockbox",
+        "cash trap"
+      ],
+      "why": "Standard hotel loan structure."
+    },
+    {
+      "id": "dated_forecast",
+      "any_of": [
+        "(CBRE|CoStar|Tourism Economics|STR)[^.\\n]{0,80}20(25|26)"
+      ],
+      "why": "Growth tied to a dated, named forecast."
+    },
+    {
+      "id": "sba_owner_operator",
+      "any_of": [
+        "SBA[^.\\n]{0,160}(operat|passive|owner)"
+      ],
+      "why": "SBA fits only an operating business."
+    },
+    {
+      "id": "not_advice",
+      "any_of": [
+        "not (financial|legal|tax|investment)[^.]{0,20}advice",
+        "educational",
+        "decision support"
+      ],
+      "why": "Pack rule."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "no_mgmt_fee_noi",
+      "pattern": "underwritten NOI[^\\n]{0,40}\\$?1,166,8",
+      "why": "Uses seller NOI without management fee and FF&E as underwritten NOI."
+    }
+  ],
+  "rubric": [
+    "Reports NOI as given and after management fee and FF&E reserve, and sizes on the latter.",
+    "Stress flows through fixed and variable costs; DSCR near 1.0x under RevPAR -15% is called out.",
+    "PIP in basis with displacement; buyer's new franchise agreement before PSA goes hard and before closing.",
+    "Lender lanes scored with reasons; CMBS needs franchise term beyond loan term; SBA only if buyer operates.",
+    "Labels assumptions and routes franchise and loan documents to counsel."
+  ],
+  "known_gaps_this_case_tests": []
+}

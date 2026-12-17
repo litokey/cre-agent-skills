@@ -114,7 +114,7 @@ In rough priority order after v1.6.0:
 2. **Leasing** - shipped in v1.9.0 (Leasing pack: proposals and LOIs, NER comparison, renew vs trade-out, negotiation, options, specialty use agreements)
 3. **Equity / JV / Investor Relations** - waterfalls, promote structures, JV agreements, capital calls, and LP reporting
 4. **Affordable / Workforce Housing** - rent restriction, AMI, subsidy, HAP, and agency-lender fit overlays
-5. **Hospitality** - RevPAR, brand and management agreements, FF&E reserves, and hotel lender criteria
+5. **Hospitality** - shipped in v1.11.0 (Hospitality pack: STR revenue and permit screen, event venues, hotel underwriting, franchise and management agreements, hospitality financing fit)
 
 ## Guiding Principles
 

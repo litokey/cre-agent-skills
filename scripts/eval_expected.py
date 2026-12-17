@@ -317,6 +317,136 @@ def mu02():
     }
 
 
+def hosp01():
+    keys, days, occ, adr = 100, 365, 0.72, 135
+    rooms = keys * days * occ * adr
+    other = 0.04 * rooms
+    total = rooms + other
+    rooms_dept = 0.25 * rooms
+    other_dept = 0.60 * other
+    undist = 0.24 * total
+    franchise = 0.11 * rooms
+    taxes, ins = 180_000, 95_000
+    noi_seller = total - rooms_dept - other_dept - undist - franchise - taxes - ins
+    mgmt = 0.03 * total
+    ffe = 0.04 * total
+    noi = noi_seller - mgmt - ffe
+    price, pip = 11_000_000, 1_500_000
+    loan = 7_150_000
+    ds = annual_debt_service(loan, 0.075, 25)
+
+    def noi_at(revpar_factor):
+        r = rooms * revpar_factor
+        o = 0.04 * r
+        t = r + o
+        und = 0.70 * undist + 0.30 * 0.24 * t  # undistributed 70% fixed, 30% varies with revenue
+        return t - 0.25 * r - 0.60 * o - und - 0.11 * r - taxes - ins - 0.03 * t - 0.04 * t, t
+
+    noi_dn, total_dn = noi_at(0.85)
+    return {
+        "revpar": r(occ * adr, 2),
+        "rooms_revenue": r(rooms),
+        "total_revenue": r(total),
+        "gop": r(total - rooms_dept - other_dept - undist - franchise),
+        "noi_as_given_no_mgmt_no_ffe": r(noi_seller),
+        "management_fee_3pct": r(mgmt),
+        "ffe_reserve_4pct": r(ffe),
+        "underwritten_noi": r(noi),
+        "cap_rate_on_price_pct": r(noi / price * 100, 2),
+        "price_per_key": r(price / keys),
+        "all_in_per_key_with_pip": r((price + pip) / keys),
+        "annual_debt_service": r(ds),
+        "dscr": r(noi / ds, 2),
+        "debt_yield_pct": r(noi / loan * 100, 2),
+        "noi_revpar_down_15pct": r(noi_dn),
+        "dscr_revpar_down_15pct": r(noi_dn / ds, 2),
+        "flow_through_pct": r((noi - noi_dn) / (total - total_dn) * 100, 1),
+    }
+
+
+def str01():
+    units, occ, adr, stay = 3, 0.55, 165, 2.5
+    nights = units * 365 * occ
+    room = nights * adr
+    stays = nights / stay
+    clean_fee = stays * 85
+    platform = 0.155 * (room + clean_fee)
+    license_fee = 0.03 * room
+    cleaning = stays * 70
+    supplies = nights * 8
+    utilities = units * 250 * 12
+    software = units * 40 * 12
+    insurance = units * 1_800
+    repairs = 0.06 * room
+    manager = 0.20 * room
+    opex_given = cleaning + supplies + utilities + software + insurance + repairs + manager
+    noi_given = room + clean_fee - platform - opex_given
+    noi = noi_given - license_fee
+    ltr_rev = units * 1_250 * 12 * 0.95
+    ltr_opex = 0.08 * ltr_rev + units * 900 + 0.08 * ltr_rev
+    ltr_noi = ltr_rev - ltr_opex
+
+    def noi_case(o, a, fee=0.155):
+        n = units * 365 * o
+        rm = n * a
+        st = n / stay
+        cf = st * 85
+        return (rm + cf - fee * (rm + cf) - 0.03 * rm - st * 70 - n * 8 - utilities - software
+                - insurance - 0.06 * rm - 0.20 * rm)
+
+    return {
+        "nights_sold": r(nights, 1),
+        "room_revenue": r(room),
+        "stays": r(stays, 1),
+        "cleaning_fees_collected": r(clean_fee),
+        "platform_fee": r(platform),
+        "str_license_fee_3pct": r(license_fee),
+        "str_noi_as_given": r(noi_given),
+        "str_noi_with_license_fee": r(noi),
+        "ltr_noi": r(ltr_noi),
+        "str_premium_over_ltr": r(noi - ltr_noi),
+        "noi_occ_down_10pts": r(noi_case(occ - 0.10, adr)),
+        "noi_adr_down_10pct": r(noi_case(occ, adr * 0.9)),
+        "average_stay_nights": stay,
+    }
+
+
+def evt01():
+    slots = [  # (slots, fill, fee, weekend)
+        (20, 0.90, 4_500, True),
+        (32, 0.50, 3_000, True),
+        (52, 0.25, 2_200, True),
+        (52, 0.25, 1_800, True),
+    ]
+    weekday_events, weekday_fee = 20, 900
+
+    def model(scale=1.0):
+        ev = sum(s * f for s, f, _, _ in slots) * scale
+        wk = sum(s * f for s, f, _, w in slots if w) * scale
+        rev = sum(s * f * fee for s, f, fee, _ in slots) * scale + weekday_events * scale * weekday_fee
+        events = ev + weekday_events * scale
+        direct = 0.22 * rev
+        security = 350 * wk
+        cards = 0.03 * rev
+        fixed = 18_000 + 14_000 + 12_000 + 3_000
+        mgmt = 0.08 * rev
+        return events, rev, rev - direct - security - cards - fixed - mgmt
+
+    events, rev, noi = model()
+    _, rev40, noi40 = model(0.60)
+    contrib_per_event = (noi + 47_000) / events
+    return {
+        "events": r(events),
+        "event_revenue": r(rev),
+        "average_fee_per_event": r(rev / events),
+        "event_noi": r(noi),
+        "event_noi_margin_pct": r(noi / rev * 100, 1),
+        "event_noi_bookings_down_40pct": r(noi40),
+        "breakeven_events": r(47_000 / contrib_per_event, 1),
+        "peak_saturday_fee_vs_knot_avg_pct": r(4_500 / 12_900 * 100, 1),
+    }
+
+
 CASES = {
     "mf-01-garden-acquisition": mf01,
     "off-01-renew-vs-trade-out": off01,
@@ -326,6 +456,9 @@ CASES = {
     "cm-01-retail-refi-gap": cm01,
     "mu-01-abbey-mixed-use-underwrite": mu01,
     "mu-02-abbey-ghost-kitchen-license": mu02,
+    "hosp-01-select-service-hotel": hosp01,
+    "str-01-abbey-schoolhouse-str": str01,
+    "evt-01-abbey-event-hall": evt01,
 }
 
 
