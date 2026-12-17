@@ -68,6 +68,7 @@ For each major rollover:
 - estimate TI
 - estimate LC
 - estimate market rent vs in-place rent
+- price lost rent during downtime at market rent (the rent the space would earn if leased), and state that convention; show the in-place figure too if it differs
 - state whether space requires spec upgrades or reconfiguration
 
 ### Step 4: Model Operating Expenses and Recoveries
@@ -140,6 +141,7 @@ Conclude whether the base case depends primarily on:
 - TI:
 - LC:
 - Market Rent View:
+- Rollover Cost (TI + LC + carry + lost rent at market):
 
 ### Capital Plan
 - Immediate Repairs:

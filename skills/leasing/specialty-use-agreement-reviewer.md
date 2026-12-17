@@ -55,6 +55,8 @@ For each space decide: lease, license, facility use agreement, management agreem
 
 Record the source and date of every permit fact. Local rules change and can be under court challenge; verify currency.
 
+For any STR unit, name the governing local STR ordinance (number or code section) and state, with source and date: whether new permits are being issued, any ban on parties or events in STRs, any bar on permits for parcels with TIF or tax abatement, and any pending court challenge or injunction. If you cannot look these up, write "STR ordinance not verified" in the Arrangement Map and make it a Critical item in the Risk Register. Where STR units share a site with an event venue, flag the event-ban conflict for an attorney.
+
 ### Step 3: Agreement Terms Review
 
 Event venue: rental period and setup/teardown, capacity, deposit and damage, cancellation and force majeure, indemnity (both directions), event and liquor liability insurance with owner as additional insured, vendor requirements, security, noise and end time, ADA, decorations and fire rules.
@@ -95,6 +97,10 @@ List each gap with owner, consequence, and fix: missing permit, wrong agreement 
 | Stream | Contracted or transactional | Basis | Lender view (to confirm) | Assumptions |
 |---|---|---|---|---|
 
+### Annual Economics per Space
+| Space | Annual fee or revenue (gross) | Landlord-paid costs / yr | Annual net to owner | Assumptions |
+|---|---|---|---|---|
+
 ### Risk Register
 | Issue | Severity | Owner | Action | Needs attorney / insurer / CPA / regulator |
 |---|---|---|---|---|
@@ -113,6 +119,8 @@ HIGH | MEDIUM | LOW
 - Use conflicts between spaces checked
 - Tax-incentive and financing covenants checked against STR and event use
 - All income assumptions labeled
+- Annual gross and net-of-landlord-cost figures stated for each fee-paying space
+- STR ordinance named with source and date, or marked not verified
 
 ---
 
