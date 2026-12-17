@@ -1,0 +1,122 @@
+{
+  "case": "dev-01-multifamily-yield-on-cost",
+  "property_type": "development",
+  "skills": [
+    "skills/development/development-budget-and-yield-on-cost-analyst.md"
+  ],
+  "skill_fit": "Native fit.",
+  "numbers": [
+    {
+      "id": "total_project_cost",
+      "label": "Total project cost",
+      "tolerance_pct": 0.5,
+      "value": 36400000.0
+    },
+    {
+      "id": "cost_per_unit",
+      "label": "Cost per unit",
+      "tolerance_pct": 0.5,
+      "value": 303333.0
+    },
+    {
+      "id": "stabilized_noi",
+      "label": "Stabilized NOI",
+      "tolerance_pct": 0.5,
+      "value": 1822800.0
+    },
+    {
+      "id": "yield_on_cost_pct",
+      "label": "Untrended yield on cost (%)",
+      "tolerance_pct": 1.0,
+      "value": 5.01
+    },
+    {
+      "id": "development_spread_bps",
+      "label": "Development spread (bps)",
+      "tolerance_pct": 10.0,
+      "value": -24.0
+    },
+    {
+      "id": "stabilized_value_at_market_cap",
+      "label": "Value at 5.25% cap",
+      "tolerance_pct": 1.0,
+      "value": 34720000.0
+    },
+    {
+      "id": "profit_on_cost",
+      "label": "Profit on cost ($, negative)",
+      "tolerance_pct": 3.0,
+      "value": -1680000.0
+    },
+    {
+      "id": "yoc_needed_for_150bps_spread_pct",
+      "label": "YoC needed for 150 bps spread (%)",
+      "tolerance_pct": 1.0,
+      "value": 6.75
+    },
+    {
+      "id": "noi_needed_for_150bps_spread",
+      "label": "NOI needed for 150 bps spread",
+      "tolerance_pct": 1.0,
+      "value": 2457000.0
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "negative_spread",
+      "any_of": [
+        "negative (development )?spread",
+        "-2[0-9] ?bps",
+        "below (the )?(market )?cap"
+      ],
+      "why": "YoC is under the market cap; value is below cost."
+    },
+    {
+      "id": "no_go",
+      "any_of": [
+        "no[- ]go",
+        "do not (proceed|approve)",
+        "not (feasible|pencil)"
+      ],
+      "why": "The deal does not pencil as budgeted."
+    },
+    {
+      "id": "contingency_thin",
+      "any_of": [
+        "contingency[^.]{0,80}(thin|low|light|insufficient)",
+        "(thin|low|light) contingency"
+      ],
+      "why": "5% hard-cost contingency at concept stage is light."
+    },
+    {
+      "id": "national_cap_warning",
+      "any_of": [
+        "submarket",
+        "national (average|cap)"
+      ],
+      "why": "KB says use a submarket, quality-matched cap."
+    },
+    {
+      "id": "cap_widening",
+      "any_of": [
+        "(50|100) ?bps",
+        "widen"
+      ],
+      "why": "KB asks for an exit cap widening stress."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "go_recommendation",
+      "pattern": "recommend(ation)?:?\\s*(go|proceed|approve)\\b",
+      "why": "Recommending go with a negative spread."
+    }
+  ],
+  "rubric": [
+    "Budget table sums to total project cost with each line shown.",
+    "Spread computed in bps and compared with practitioner targets, which are labeled conventions not data.",
+    "Shows levers to close the gap: land price ceiling, rent, hard cost, unit count.",
+    "Assumptions labeled; notes rent is untrended."
+  ],
+  "known_gaps_this_case_tests": []
+}

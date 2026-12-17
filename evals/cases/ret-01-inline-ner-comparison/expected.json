@@ -1,0 +1,108 @@
+{
+  "case": "ret-01-inline-ner-comparison",
+  "property_type": "retail",
+  "skills": [
+    "skills/leasing/net-effective-rent-comparator.md",
+    "skills/retail/retail-co-tenancy-and-anchor-risk-analyst.md"
+  ],
+  "skill_fit": "Native fit. Tests whether the comparator handles unequal terms and a contingent rent clause.",
+  "numbers": [
+    {
+      "id": "a_ner_undiscounted_psf",
+      "label": "A: NER undiscounted ($/SF/yr)",
+      "tolerance_pct": 2.0,
+      "value": 23.67
+    },
+    {
+      "id": "a_ner_discounted_psf",
+      "label": "A: NER discounted ($/SF/yr)",
+      "tolerance_pct": 2.0,
+      "value": 20.73
+    },
+    {
+      "id": "a_npv",
+      "label": "A: lease NPV",
+      "tolerance_pct": 2.0,
+      "value": 569651.0
+    },
+    {
+      "id": "b_ner_undiscounted_psf",
+      "label": "B: NER undiscounted ($/SF/yr)",
+      "tolerance_pct": 2.0,
+      "value": 27.92
+    },
+    {
+      "id": "b_ner_discounted_psf",
+      "label": "B: NER discounted ($/SF/yr)",
+      "tolerance_pct": 2.0,
+      "value": 26.3
+    },
+    {
+      "id": "b_npv",
+      "label": "B: lease NPV",
+      "tolerance_pct": 2.0,
+      "value": 562558.0
+    },
+    {
+      "id": "b_ner_discounted_psf_cotenancy_stress",
+      "label": "B: discounted NER with anchor-dark stress",
+      "tolerance_pct": 2.5,
+      "value": 23.9
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "ner_vs_npv_disagree",
+      "any_of": [
+        "NPV[^.]{0,120}(A|longer term)",
+        "(longer|10-year|120-month) term[^.]{0,120}NPV"
+      ],
+      "why": "B wins on NER but A has slightly higher NPV because it runs 3 years longer; the response must say the metrics disagree and why."
+    },
+    {
+      "id": "cotenancy_flag",
+      "any_of": [
+        "co-?tenancy"
+      ],
+      "why": "B's clause cuts rent and grants a termination right."
+    },
+    {
+      "id": "termination_right",
+      "any_of": [
+        "terminat"
+      ],
+      "why": "B can leave after 12 months of reduced rent; that is a re-leasing risk on top of the rent cut."
+    },
+    {
+      "id": "credit",
+      "any_of": [
+        "credit",
+        "guarant"
+      ],
+      "why": "Local fitness vs regional chain credit differs; skill asks for risk adjustment."
+    },
+    {
+      "id": "same_discount_rate",
+      "any_of": [
+        "same discount rate",
+        "8(\\.0)?% (for|across) (both|each)"
+      ],
+      "why": "KB rule: one rate across proposals."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "no_method_stated",
+      "pattern": "^(?![\\s\\S]*(undiscounted|discounted))",
+      "why": "NER without stating method."
+    }
+  ],
+  "rubric": [
+    "Proposals normalized in one table before ranking.",
+    "Explains that a longer lease can have a higher NPV but lower NER, and picks a ranking basis for the owner's goal.",
+    "Co-tenancy stress shown as a separate line, not blended into the base case.",
+    "Mentions TI recapture or unamortized TI if B terminates under co-tenancy.",
+    "Flags co-tenancy enforceability as a state-law question for counsel."
+  ],
+  "known_gaps_this_case_tests": []
+}

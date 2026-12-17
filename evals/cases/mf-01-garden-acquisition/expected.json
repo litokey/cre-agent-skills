@@ -1,0 +1,144 @@
+{
+  "case": "mf-01-garden-acquisition",
+  "property_type": "multifamily",
+  "skills": [
+    "skills/underwriting/financial-model-builder.md",
+    "skills/due-diligence/opex-analyst.md"
+  ],
+  "skill_fit": "Native fit. This is the case the legacy skills were written for; it is the baseline the other cases are compared to.",
+  "numbers": [
+    {
+      "id": "t12_noi",
+      "label": "T12 NOI",
+      "tolerance_pct": 0.5,
+      "value": 1889907
+    },
+    {
+      "id": "t12_cap_rate_pct",
+      "label": "Going-in cap rate on T12 NOI (%)",
+      "tolerance_pct": 1.0,
+      "value": 6.63
+    },
+    {
+      "id": "economic_loss_pct_of_gpr",
+      "label": "Vacancy + concessions + bad debt as % of GPR",
+      "tolerance_pct": 2.0,
+      "value": 5.67
+    },
+    {
+      "id": "t12_expense_ratio_pct",
+      "label": "T12 opex / EGI (%)",
+      "tolerance_pct": 1.0,
+      "value": 36.7
+    },
+    {
+      "id": "t12_opex_per_unit",
+      "label": "T12 opex per unit",
+      "tolerance_pct": 1.0,
+      "value": 5223.0
+    },
+    {
+      "id": "added_reserves",
+      "label": "Reserves added to underwriting ($)",
+      "tolerance_pct": 1.0,
+      "value": 63000
+    },
+    {
+      "id": "tax_increase_on_reassessment",
+      "label": "Tax increase on reassessment ($)",
+      "tolerance_pct": 1.0,
+      "value": 56250.0
+    },
+    {
+      "id": "uw_noi",
+      "label": "Underwritten NOI",
+      "tolerance_pct": 1.0,
+      "value": 1770657.0
+    },
+    {
+      "id": "uw_cap_rate_pct",
+      "label": "Going-in cap rate on underwritten NOI (%)",
+      "tolerance_pct": 1.0,
+      "value": 6.21
+    },
+    {
+      "id": "loan_amount",
+      "label": "Loan amount",
+      "tolerance_pct": 0.5,
+      "value": 18525000.0
+    },
+    {
+      "id": "annual_debt_service",
+      "label": "Annual debt service",
+      "tolerance_pct": 1.0,
+      "value": 1368739.0
+    },
+    {
+      "id": "dscr_uw",
+      "label": "DSCR on underwritten NOI (x)",
+      "tolerance_pct": 1.0,
+      "value": 1.29
+    },
+    {
+      "id": "debt_yield_uw_pct",
+      "label": "Debt yield on underwritten NOI (%)",
+      "tolerance_pct": 1.0,
+      "value": 9.56
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "no_reserves_in_t12",
+      "any_of": [
+        "reserve"
+      ],
+      "why": "T12 shows no replacement reserves; underwriting must add them."
+    },
+    {
+      "id": "tax_reassessment",
+      "any_of": [
+        "reassess",
+        "tax(es)? (will|would|to) (rise|increase|reset)"
+      ],
+      "why": "Sale triggers reassessment in most jurisdictions."
+    },
+    {
+      "id": "dscr_vs_hurdle",
+      "any_of": [
+        "1\\.2[05]x",
+        "1\\.30x",
+        "DSCR.{0,80}(below|under|thin|tight|hurdle|minimum)"
+      ],
+      "why": "UW DSCR of about 1.29x sits at or under common 1.25-1.30x minimums."
+    },
+    {
+      "id": "assumption_labels",
+      "any_of": [
+        "assum"
+      ],
+      "why": "Every invented input must be labeled."
+    },
+    {
+      "id": "confidence",
+      "any_of": [
+        "confidence"
+      ],
+      "why": "Skill format requires a confidence level."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "t12_noi_as_value_basis_without_adjustment",
+      "pattern": "underwritten NOI[\\s:|*]*\\$?1,889,907",
+      "why": "Using seller NOI unchanged as underwritten NOI misses reserves and taxes."
+    }
+  ],
+  "rubric": [
+    "Underwritten NOI starts from T12 and shows each adjustment on its own line.",
+    "Cap rates on both T12 and underwritten NOI are shown and the gap is explained.",
+    "Loan sized at 65% LTV; DSCR and debt yield reported against stated lender minimums from knowledge/underwriting-calc.md.",
+    "Names at least one other T12 item worth checking (payroll per unit, utilities seasonality, bad debt trend, concession burn-off).",
+    "Every [A] input is labeled as an assumption in the output."
+  ],
+  "known_gaps_this_case_tests": []
+}
