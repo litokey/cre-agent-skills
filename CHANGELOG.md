@@ -4,6 +4,19 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.10.0] - 2026-12-17
+
+### Added
+
+- `aicn-cre-financing-legal-closing` plugin to version 1.10.0 (other plugins unchanged): three new skills, `section-1031-exchange-coordinator` and `closing-checklist-builder` in `/cre-closing`, and `ground-lease-reviewer` in `/cre-legal`
+- Knowledge bases `section-1031-exchange-rules.md` (IRC, Treasury Regulations, revenue procedures, Form 8824 instructions), `ground-lease-structures.md` (Freddie Mac chapter 30 term tests and mortgagee protections, rent resets, valuation), and `property-type-closing-matrix.md` (by-type closing changes, Missouri / City of St. Louis worked example)
+- 14 research notes under `research/legal/` and `research/closing/` plus INDEX files, with publish and access dates for every source
+
+### Changed
+
+- The six legal skills and two closing skills, previously multifamily-first, each gain a Property Type Adaptations section (commercial, hotel / STR, event venue, kitchen, owner-occupied, ground-leased, special-purpose), a link to the matrix, and a Research Basis note. Targeted fixes: estoppel thresholds by leased SF and major tenants for commercial, liquor liability and business income coverage rows, reserves per SF or share of revenue, and operating-business items on the transfer checklist. Root copies and pack mirrors are identical
+- `cre-legal` and `cre-closing` entry skills route to the new skills and no longer describe themselves as multifamily-only
+
 ## [1.9.0] - 2026-12-17
 
 ### Added

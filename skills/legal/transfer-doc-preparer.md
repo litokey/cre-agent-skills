@@ -50,6 +50,7 @@ Prepare all closing and transfer documents for the acquisition. Ensure all docum
   - Financing type (conventional, agency, CMBS, bridge)
   - Number of parcels
   - Tenant count (affects tenant notification scope)
+  - Operating businesses, STRs, owner-occupied units, or ground leases present (see Property Type Adaptations)
   - PSA-specific requirements
 - Assign each document a tracking status: `not started` | `drafted` | `under review` | `revised` | `approved` | `executed` | `delivered`
 
@@ -135,6 +136,23 @@ Research and document:
 - **Electronic Signatures**: Determine which documents accept e-signatures vs. wet signatures (deeds typically require wet signatures)
 - **Signing Schedule**: Build timeline for pre-signing, signing day, and post-closing deliveries
 - **Power of Attorney**: If any signer unavailable, prepare POA with specific authority
+
+---
+
+## Property Type Adaptations
+
+Type codes follow `knowledge/property-type-closing-matrix.md` (MF multifamily, COM office/retail/industrial, HOS hotel or STR, EVT event venue, KIT ghost or shared kitchen, OO owner-occupied, GL ground-leased, SP special-purpose or adaptive reuse). Classify every space first; a mixed-use property takes every row that applies. Where the steps above assume multifamily, use this table instead.
+
+| Type | Transfer document changes |
+|---|---|
+| MF | Steps above apply |
+| COM | Assignment of leases, guaranties, and SNDAs; tenant notices with new rent payment instructions |
+| HOS / EVT / KIT | Bill of sale with equipment schedule; assignment of booking contracts and deposits; assignment of trade name, domain, phone, and platform listings; IRC 1060 allocation and Form 8594 if a business is sold (CPA); new liquor, food, and STR permits in the buyer's name (licenses are generally not assignable; Missouri RSMo 311.250); sales tax no-tax-due certificate (Missouri RSMo 144.150) |
+| OO | Occupancy or rent-back agreement if the seller stays; residential disclosures for the dwelling unit |
+| GL | Assignment and assumption of ground lease; lessor consent and estoppel |
+| SP | Releases or consents for deed restrictions and historic easements |
+
+Missouri worked example (verify for each deal): no state real estate transfer tax; the City of St. Louis requires a Certificate of Value filed with the deed. See `knowledge/property-type-closing-matrix.md` section 3.
 
 ---
 
@@ -404,6 +422,11 @@ For deeper analysis, pair this skill with:
 - [Legal Checklist](knowledge/legal-checklist.md) for the master CRE closing document checklist and standard document requirements by deal type
 - [CRE Risk Scoring Framework](knowledge/risk-scoring.md) for severity rating guidance on missing documents and entity authority issues
 - [Lender Criteria](knowledge/lender-criteria.md) for lender-specific closing document requirements and delivery timelines
+- [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) for non-multifamily and mixed-use adaptations
+
+## Research Basis
+
+- [Transfer Doc Preparer Research](research/legal/transfer-doc-preparer-research.md)
 
 ---
 

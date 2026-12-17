@@ -16,7 +16,7 @@ Manage a real estate closing checklist, verify all conditions are met, and produ
 
 ## When to Use This Skill
 
-Use this skill when you are approaching the closing date on a commercial real estate acquisition and need to track every outstanding condition across title, financing, legal, insurance, estoppels, and prorations in one place. It is especially useful when coordinating multiple parties (buyer, seller, lender, title company, counsel) and you need a clear status report and action-item list for each party.
+Use this skill when you are approaching the closing date on a commercial real estate acquisition and need to track every outstanding condition across title, financing, legal, insurance, estoppels, and prorations in one place. It is especially useful when coordinating multiple parties (buyer, seller, lender, title company, counsel) and you need a clear status report and action-item list for each party. For mixed-use properties, operating businesses, ground leases, or 1031 exchanges, build the deal-specific checklist with the Closing Checklist Builder first and track it here.
 
 ---
 
@@ -218,6 +218,24 @@ Compile all post-closing items:
 - Property management transition
 - Lender post-closing deliverables (original recorded mortgage, final title policy)
 - Any PSA survival obligations (reps, indemnification, holdbacks)
+
+---
+
+## Property Type Adaptations
+
+Type codes follow `knowledge/property-type-closing-matrix.md` (MF multifamily, COM office/retail/industrial, HOS hotel or STR, EVT event venue, KIT ghost or shared kitchen, OO owner-occupied, GL ground-leased, SP special-purpose or adaptive reuse). Classify every space first; a mixed-use property takes every row that applies. Where the steps above assume multifamily, use this table instead.
+
+| Type | Checklist changes |
+|---|---|
+| MF | Categories A-I above apply |
+| COM | Category F covers tenant estoppels and SNDAs by tenant and SF; add CAM reconciliation and TI/LC credits to Category H |
+| HOS / EVT / KIT | Add a Category J, Operating Business Transfer: bill of sale, assignment of bookings and deposits, licenses and permits in the buyer's name, sales tax clearance, employee transition, vendor contracts, platform and domain transfers |
+| OO | Seller occupancy agreement; lender owner-occupancy certificate; utility separation |
+| GL | Ground lessor estoppel and consent in Category F; leasehold title in Category B |
+| SP | Change-of-use and occupancy permits in Category F (government) and deed restriction releases in Category B |
+| 1031 (any type) | Exchange agreement, QI assignment, and settlement statement showing QI funding in Category I |
+
+For a mixed-use property, generate the checklist with the Closing Checklist Builder first, then track it here.
 
 ---
 
@@ -483,6 +501,11 @@ For deeper analysis, pair this skill with:
 - **Lender Criteria** knowledge base — for lender-specific closing condition checklists and common agency/CMBS requirements
 - **Underwriting Calculations** knowledge base — for verifying DSCR and Debt Yield tests referenced in lender closing conditions
 - Downstream cross-reference: [Annual Operating Budget Builder](../asset-management/annual-operating-budget-builder.md) — consumes `stabilization_handoff` block for next-year budget construction
+- [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) for non-multifamily and mixed-use adaptations
+
+## Research Basis
+
+- [Closing Coordinator Research](research/closing/closing-coordinator-research.md)
 
 ---
 

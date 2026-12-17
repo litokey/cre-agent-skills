@@ -118,7 +118,7 @@ buyer_share = daily_rate * days_from_closing_to_dec31 (or closing to period end)
 **Escrow Reserves (Lender Requirements):**
 - Tax reserve: `{N months * monthly_tax_amount}`
 - Insurance reserve: `{N months * monthly_insurance_premium}`
-- CapEx / replacement reserve: `{per_unit * units or upfront amount}`
+- CapEx / replacement reserve: `{per_unit * units, per_SF * SF, share of revenue for operating businesses, or upfront amount}`
 - Completion / repair reserve (if required): `{amount}`
 - Other reserves per loan docs: `{amounts}`
 
@@ -228,6 +228,22 @@ IF imbalance:
   - Attorney fees: `{amounts}` to respective counsel
   - Transfer taxes: `{amount}` to taxing authority
   - Holdback escrow: `{amount}` to escrow agent
+
+---
+
+## Property Type Adaptations
+
+Type codes follow `knowledge/property-type-closing-matrix.md` (MF multifamily, COM office/retail/industrial, HOS hotel or STR, EVT event venue, KIT ghost or shared kitchen, OO owner-occupied, GL ground-leased, SP special-purpose or adaptive reuse). Classify every space first; a mixed-use property takes every row that applies. Where the steps above assume multifamily, use this table instead.
+
+| Type | Funds flow changes |
+|---|---|
+| MF | Steps above apply |
+| COM | CAM and percentage rent reconciliation true-up; TI/LC credits for signed but unpaid obligations; reserve sizing per SF |
+| HOS / EVT / KIT | Credit buyer for advance deposits on events, stays, and slots after closing; prorate sales and lodging taxes or hold back pending a no-tax-due certificate (Missouri RSMo 144.150); inventory count; gift cards and credits outstanding; FF&E reserve as a share of revenue |
+| OO | No rent proration on the owner unit; any seller rent-back paid at closing |
+| GL | Prorate ground rent; escrow for any pending reset; ground lessor consent fee |
+| SP | Tax proration where the seller was exempt (supplemental or omitted assessment risk); utility deposits |
+| 1031 (any type) | Seller proceeds wire to the QI, not the seller; buyer's exchange funds arrive from the QI; keep non-qualifying costs off exchange funds (CPA) |
 
 ---
 
@@ -530,6 +546,11 @@ For deeper analysis, pair this skill with:
 - **Underwriting Calculations** knowledge base — for loan sizing, reserve requirement formulas, and DSCR/Debt Yield calculations
 - **Lender Criteria** knowledge base — for typical reserve requirements, prepaid interest conventions, and origination fee structures by lender type (Agency, CMBS, bank)
 - **Legal Checklist** knowledge base — for transfer tax rates and recording fee schedules by state/county
+- [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) for non-multifamily and mixed-use adaptations
+
+## Research Basis
+
+- [Funds Flow Manager Research](research/closing/funds-flow-manager-research.md)
 
 ---
 

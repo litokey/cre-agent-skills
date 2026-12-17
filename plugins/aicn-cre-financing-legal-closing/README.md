@@ -1,6 +1,6 @@
 # CRE Financing, Legal and Closing
 
-Commercial real estate deal execution for Claude: lender outreach, loan quote comparison and term sheets, PSA, title and survey, estoppel, loan document, insurance and transfer document review, closing coordination and funds flow.
+Commercial real estate deal execution for Claude: lender outreach, loan quote comparison and term sheets, PSA, title and survey, estoppel, loan document, insurance, transfer document and ground lease review, closing checklists, closing coordination, funds flow and Section 1031 exchanges, across multifamily, commercial and mixed-use properties.
 
 This plugin is one of eight from [CRE Agent Skills](https://github.com/ahacker-1/cre-agent-skills), an open-source library of commercial real estate skills by The AI Consulting Network. Each skill pack below has an entry skill that reads your request and routes it to the right specialist. The specialist instructions and the reference knowledge bases they cite ship inside the pack.
 
@@ -9,8 +9,8 @@ This plugin is one of eight from [CRE Agent Skills](https://github.com/ahacker-1
 | Skill | What it covers |
 |---|---|
 | `cre-financing` | Lender outreach, quote comparison, term sheet review |
-| `cre-legal` | PSA, title and survey, estoppels, loan documents, insurance, transfer documents |
-| `cre-closing` | Closing coordination and funds flow |
+| `cre-legal` | PSA, title and survey, estoppels, loan documents, insurance, transfer documents, ground leases; every skill adapts to commercial, hotel / STR, event, kitchen, owner-occupied, ground-leased and special-purpose properties |
+| `cre-closing` | Deal-specific closing checklists, closing coordination, funds flow, Section 1031 exchanges |
 
 ## Install
 
@@ -30,6 +30,9 @@ Ask Claude about the deal in front of you and it picks the matching skill. Attac
 - "Analyze the title commitment I uploaded."
 - "Build the closing checklist; here is where we stand on each workstream."
 - "Prepare the funds flow memo from these deal terms."
+- "Build the closing checklist for a mixed-use building with an event hall, a short-term rental and an owner unit."
+- "Plan a 1031 exchange: here is the sale price, basis, debt and two replacement candidates."
+- "Review this ground lease for leasehold financing."
 
 In Claude Code you can also call a pack directly, such as `/aicn-cre-financing-legal-closing:cre-financing`.
 

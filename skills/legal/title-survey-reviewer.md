@@ -133,6 +133,20 @@ Based on property type, lender requirements, and issues identified:
 
 ---
 
+## Property Type Adaptations
+
+Type codes follow `knowledge/property-type-closing-matrix.md` (MF multifamily, COM office/retail/industrial, HOS hotel or STR, EVT event venue, KIT ghost or shared kitchen, OO owner-occupied, GL ground-leased, SP special-purpose or adaptive reuse). Classify every space first; a mixed-use property takes every row that applies. Where the steps above assume multifamily, use this table instead.
+
+| Type | Title and survey changes |
+|---|---|
+| MF / COM | Steps above apply; COM adds REA, parking, and access endorsements |
+| HOS / EVT / KIT | Parking count against assembly occupancy and zoning; loading and delivery access; liquor-license premises description matches the parcel |
+| OO | Homestead rights or spousal joinder for the residence portion (counsel) |
+| GL | Separate fee and leasehold commitments; memorandum of lease recorded; leasehold owner's and lender's policies with ALTA 13-series endorsements; fee mortgage priority and non-disturbance |
+| SP | Reverter and right-of-reentry clauses in church, school, or charitable deeds; use restrictions; historic preservation easements; cemetery or burial rights on church parcels |
+
+---
+
 ## Output Format
 
 ```json
@@ -351,6 +365,11 @@ For deeper analysis, pair this skill with:
 - [Legal Checklist](knowledge/legal-checklist.md) for a master list of CRE closing documents and curative requirements
 - [CRE Risk Scoring Framework](knowledge/risk-scoring.md) for severity rating guidance and risk aggregation methodology
 - [Lender Criteria](knowledge/lender-criteria.md) for lender-specific title and endorsement requirements
+- [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) for non-multifamily and mixed-use adaptations
+
+## Research Basis
+
+- [Title Survey Reviewer Research](research/legal/title-survey-reviewer-research.md)
 
 ---
 

@@ -22,7 +22,7 @@ Use this skill when you need to coordinate property and liability insurance for 
 
 ## What You'll Need to Provide
 
-- Property address, property type (multifamily, office, retail, industrial), unit count or square footage, year built, and construction type (frame, masonry, steel, concrete)
+- Property address, property type and every use in a mixed-use property (multifamily, office, retail, industrial, hotel or STR, event venue, kitchen, owner-occupied), unit count or square footage, year built, and construction type (frame, masonry, steel, concrete)
 - The loan commitment letter or lender insurance requirements (coverage types required, minimum limits, maximum deductibles, required endorsements, acceptable carrier ratings)
 - Environmental review findings: flood zone designation, contamination findings, and any environmental risk factors
 - Property condition report findings: structural issues, mechanical systems age, roof condition, deferred maintenance
@@ -55,6 +55,8 @@ Based on property type, location, and lender requirements, compile the full list
 | **Boiler & Machinery** | Property condition / lender | Equipment breakdown coverage |
 | **Builder's Risk** | If renovation planned | Construction cost coverage |
 | **Terrorism (TRIA)** | Lender requirement | Often required on larger assets |
+| **Liquor Liability** | Event, bar, or restaurant use | Required if alcohol is sold or served on site |
+| **Business Income** | Operating business (hotel, STR, event, kitchen) | Replaces loss of rents for non-lease income |
 
 ### Step 2: Research Insurance Requirements
 - **Lender-Specific Requirements**:
@@ -72,8 +74,8 @@ Based on property type, location, and lender requirements, compile the full list
 
 ### Step 3: Research Insurance Benchmarks
 Gather benchmark data to support premium estimates:
-- Typical property insurance premium per unit for asset class and region
-- Typical liability premium per unit
+- Typical property insurance premium per unit or per SF for asset class and region
+- Typical liability premium per unit, per SF, or as a share of revenue for operating businesses (see Property Type Adaptations)
 - Flood insurance rates by zone
 - Recent premium trends for property type and geography
 - Carrier market conditions (hard market vs. soft market indicators)
@@ -147,6 +149,25 @@ insurance_cost_estimate:
   per_unit_annual: "{total / units}"
   per_sf_annual: "{total / sf}"
 ```
+
+---
+
+## Property Type Adaptations
+
+Type codes follow `knowledge/property-type-closing-matrix.md` (MF multifamily, COM office/retail/industrial, HOS hotel or STR, EVT event venue, KIT ghost or shared kitchen, OO owner-occupied, GL ground-leased, SP special-purpose or adaptive reuse). Classify every space first; a mixed-use property takes every row that applies. Where the steps above assume multifamily, use this table instead.
+
+| Type | Coverage changes |
+|---|---|
+| MF | Steps above apply |
+| COM | Tenant COIs and additional-insured status; tenant-required coverages in leases; loss of rents sized to lease income |
+| HOS | Business income instead of loss of rents; innkeeper or host liability; STR platform host protection is not a substitute for a policy |
+| EVT | Host liquor liability or liquor liability if the venue sells; event cancellation; assault and battery exclusion check; vendor and caterer COIs naming owner as additional insured; capacity on the certificate of occupancy matches the policy |
+| KIT | Equipment breakdown; spoilage; fire suppression and hood maintenance warranties; each brand's GL and workers comp with owner as additional insured; hired and non-owned auto for delivery |
+| OO | Lender may require dwelling or homeowner-type coverage for the owner unit; personal property excluded from the commercial policy |
+| GL | Ground lease insurance clauses; ground lessor as additional insured; casualty proceeds held per the lease and the leasehold lender |
+| SP | Vacancy and unoccupied-building exclusions during conversion; historic or functional replacement cost; builder's risk for the conversion |
+
+Express premium benchmarks per unit for MF and HOS, per SF for COM, and as a share of revenue or per event for EVT and KIT. Label every benchmark as an assumption unless a broker quote supports it.
 
 ---
 
@@ -382,6 +403,11 @@ For deeper analysis, pair this skill with:
 - [Lender Criteria](knowledge/lender-criteria.md) for standard insurance minimums by loan type and lender category
 - [CRE Risk Scoring Framework](knowledge/risk-scoring.md) for severity rating guidance on coverage gaps and uninsurable conditions
 - [Underwriting Calculations](knowledge/underwriting-calc.md) for integrating insurance costs into the operating expense pro forma
+- [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) for non-multifamily and mixed-use adaptations
+
+## Research Basis
+
+- [Insurance Coordinator Research](research/legal/insurance-coordinator-research.md)
 
 ---
 

@@ -49,9 +49,9 @@ Here's where I want to land.
 I want this to be the most helpful AI resource in commercial real estate. Period. Not a product I sell. A growing set of building blocks you pick from. Scaffolding for the work you're already trying to think through.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-96-green.svg)](#skill-index)
-[![Knowledge Bases](https://img.shields.io/badge/Knowledge_Bases-36-blue.svg)](#knowledge-bases)
-[![Research Notes](https://img.shields.io/badge/Research_Notes-100-orange.svg)](#new-in-v160)
+[![Skills](https://img.shields.io/badge/Skills-99-green.svg)](#skill-index)
+[![Knowledge Bases](https://img.shields.io/badge/Knowledge_Bases-39-blue.svg)](#knowledge-bases)
+[![Research Notes](https://img.shields.io/badge/Research_Notes-114-orange.svg)](#new-in-v160)
 [![Claude Skill Packs](https://img.shields.io/badge/Claude_Skill_Packs-15-purple.svg)](#claude-plugin-recommended)
 [![No API Keys](https://img.shields.io/badge/API_Keys-None_Required-brightgreen.svg)](#quick-start)
 
@@ -318,8 +318,8 @@ All 14 department skill packs ship as eight Claude plugins under `plugins/`, gro
 | **Due Diligence** | `/cre-due-diligence` | 7 skills (rent roll, OpEx, market, physical, environmental, title, tenant credit) | Underwriting Calc, Multifamily Benchmarks, Risk Scoring |
 | **Underwriting** | `/cre-underwriting` | 3 skills (financial model, scenarios, IC memo) | Underwriting Calc, Multifamily Benchmarks |
 | **Financing** | `/cre-financing` | 3 skills (lender outreach, quote comparator, term sheet) | Lender Criteria, Underwriting Calc |
-| **Legal** | `/cre-legal` | 6 skills (PSA, title/survey, estoppels, loan docs, insurance, transfer docs) | Legal Checklist |
-| **Closing** | `/cre-closing` | 2 skills (closing coordinator, funds flow) | Legal Checklist, Underwriting Calc |
+| **Legal** | `/cre-legal` | 7 skills (PSA, title/survey, estoppels, loan docs, insurance, transfer docs, ground leases); all property types | Legal Checklist, Property-Type Closing Matrix, Ground Lease Structures |
+| **Closing** | `/cre-closing` | 4 skills (closing checklist builder, closing coordinator, funds flow, 1031 exchange); all property types | Legal Checklist, Underwriting Calc, Property-Type Closing Matrix, Section 1031 Exchange Rules |
 | **Asset Management v1** | `/cre-asset-management` | 9 skills (budgeting, variance, collections, renewals, lease-up, capex, NOI improvement, hold/sell/refi, quarterly asset review memo) | Asset Management Benchmarks, Asset Management Reporting Standards, Renewal Economics |
 | **Document Ingestion** | `/cre-document-ingestion` | 4 skills (classifier, rent roll parser, financials parser, OM parser) | None (self-contained) |
 | **Industrial v1** | `/cre-industrial` | 8 skills (market study, lease roster, lease abstract, tenant credit, physical inspection, underwriting, financing fit, IC memo) | Industrial Benchmarks, Industrial Lease Structures, Industrial Lender Criteria |
@@ -502,6 +502,9 @@ Once installed, invoke any pack with its slash command (add the plugin prefix, s
 # Closing
 /cre-closing Build the closing checklist — here's where we stand on all workstreams
 /cre-closing Prepare the funds flow memo — here are the deal terms
+/cre-closing Build the closing checklist for a mixed-use building with an event hall, an STR unit, and an owner unit
+/cre-closing Plan a 1031 exchange — here is the sale price, basis, debt, and replacement candidates
+/cre-legal Review this ground lease for leasehold financing
 
 # Document Ingestion
 /cre-document-ingestion Classify these deal documents I just uploaded
@@ -659,7 +662,7 @@ response = client.messages.create(
 | [Quote Comparator](skills/financing/quote-comparator.md) | Normalizes and scores multiple lender quotes on a common basis using a weighted comparison matrix — identifies the best financing option |
 | [Term Sheet Builder](skills/financing/term-sheet-builder.md) | Assembles a complete term sheet, identifies negotiation leverage points, flags non-standard terms, and models rate lock scenarios |
 
-### Legal (6 skills)
+### Legal (7 skills)
 
 | Skill | What It Does |
 |-------|-------------|
@@ -669,13 +672,18 @@ response = client.messages.create(
 | [Loan Doc Reviewer](skills/legal/loan-doc-reviewer.md) | Reviews loan documents from the selected lender — note, mortgage, guaranty, environmental indemnity, UCC filings, term sheet compliance |
 | [Insurance Coordinator](skills/legal/insurance-coordinator.md) | Verifies insurance requirements from lender and PSA — property, liability, flood, windstorm, umbrella coverage, gap analysis |
 | [Transfer Doc Preparer](skills/legal/transfer-doc-preparer.md) | Prepares transfer documentation — deed, bill of sale, assignment of leases, FIRPTA certificate, transfer tax calculations, entity verification |
+| [Ground Lease Reviewer](skills/legal/ground-lease-reviewer.md) | Reviews or structures a ground lease — term tests against lender and 1031 thresholds, FMV reset stress, leasehold mortgagee protections, use and transfer, valuation effect |
 
-### Closing (2 skills)
+Every legal skill now has a Property Type Adaptations section covering commercial, hotel / STR, event venue, kitchen, owner-occupied, ground-leased, and special-purpose properties.
+
+### Closing (4 skills)
 
 | Skill | What It Does |
 |-------|-------------|
 | [Closing Coordinator](skills/closing/closing-coordinator.md) | Manages the closing checklist across all workstreams — verifies conditions precedent, tracks outstanding items, performs readiness assessment |
 | [Funds Flow Manager](skills/closing/funds-flow-manager.md) | Prepares the funds flow memo — purchase price allocation, prorations, lender disbursement, escrow holdbacks, wire instructions, closing costs |
+| [Closing Checklist Builder](skills/closing/closing-checklist-builder.md) | Builds a deal-specific closing checklist from each space's use, deal structure, financing, and jurisdiction, with operating-business, STR, owner-occupied, ground lease, special-purpose, and 1031 modules |
+| [Section 1031 Exchange Coordinator](skills/closing/section-1031-exchange-coordinator.md) | Plans and tracks a like-kind exchange — 45/180-day calendar, identification, QI checks, boot, and real vs personal property vs residence allocation |
 
 ### Document Ingestion (4 skills)
 
@@ -806,7 +814,7 @@ response = client.messages.create(
 
 ## Knowledge Bases
 
-Thirty-six reference files containing formulas, benchmarks, criteria, and checklists. Five belong to the original multifamily-first release, three extend the repo for Industrial v1, four extend it for Brokerage Investment Sales v1, three extend it for Asset Management v1, four extend it for Office v1, four extend it for Capital Markets v1, four extend it for Retail v1, four extend it for Lender / Credit v1, four extend it again for Development and Construction v1, and one extends it for Leasing v1.
+Thirty-nine reference files containing formulas, benchmarks, criteria, and checklists. Five belong to the original multifamily-first release, three extend the repo for Industrial v1, four extend it for Brokerage Investment Sales v1, three extend it for Asset Management v1, four extend it for Office v1, four extend it for Capital Markets v1, four extend it for Retail v1, four extend it for Lender / Credit v1, four extend it again for Development and Construction v1, one extends it for Leasing v1, and three extend the legal and closing packs across property types.
 
 | Knowledge Base | What It Contains | Used By |
 |---------------|-----------------|---------|
@@ -845,13 +853,16 @@ Thirty-six reference files containing formulas, benchmarks, criteria, and checkl
 | [Construction Lending Criteria](knowledge/construction-lending-criteria.md) | Construction sizing tests, equity and HVCRE treatment, interest reserve and carry, guaranty posture, in-balance and draw controls, and extension / mini-perm / takeout paths | Construction Loan Sizing and Structure, Draw and Cost-to-Complete Reviewer, Development IC Memo |
 | [Construction Contracts and Draw Controls](knowledge/construction-contracts-and-draw-controls.md) | Contract families and risk allocation, money mechanics, change orders versus construction change directives, completion and retainage, draw packages, lien waivers, bonds, and insurance | GC Contract and Change Order Reviewer, Draw and Cost-to-Complete Reviewer |
 | [Entitlement and Site Risk](knowledge/entitlement-and-site-risk.md) | Approval pathways and what each costs, exactions and impact fees, environmental site review, utilities and geotechnical obligations, and historic, design, and state environmental review | Site and Entitlement Screen, Schedule and Delivery Risk Tracker |
+| [Section 1031 Exchange Rules](knowledge/section-1031-exchange-rules.md) | Like-kind exchange eligibility, 45/180-day deadlines, identification rules, QI and reverse-exchange safe harbors, boot arithmetic, mixed-use and owner-residence treatment, sourced to IRC, regulations, and IRS guidance | Section 1031 Exchange Coordinator, Closing Checklist Builder, Ground Lease Reviewer |
+| [Ground Lease Structures](knowledge/ground-lease-structures.md) | Ground lease forms, lender term tests (Freddie Mac 10/20/30 years), rent resets, leasehold mortgagee protections, valuation | Ground Lease Reviewer, Section 1031 Exchange Coordinator |
+| [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) | What changes in estoppels, title, insurance, transfer, licenses, tax clearance, funds flow, financing, and 1031 by property type, with a Missouri / City of St. Louis worked example | All Legal and Closing skills |
 | [Leasing Economics](knowledge/leasing-economics.md) | Net effective rent formulas (discounted and undiscounted), concession mechanics, leasing commissions, renew vs trade-out frame, lease option pricing, and specialty-use agreement checklists for event venues, kitchens, STR, and owner units | All Leasing v1 skills |
 
 **How to use knowledge bases:** Load the knowledge base alongside the skill you're using. For example, when using the Financial Model Builder skill, also load Underwriting Calculations for formula definitions and Multifamily Benchmarks for expense assumptions. The Claude Code plugins bundle relevant knowledge bases automatically.
 
 ### Companion Research Notes
 
-Industrial v1 includes 11 research notes under `research/industrial/` plus [research/industrial/INDEX.md](research/industrial/INDEX.md). Brokerage Investment Sales v1 adds 12 more research notes under `research/brokerage/` plus [research/brokerage/INDEX.md](research/brokerage/INDEX.md). Asset Management v1 adds 10 more research files under `research/asset-management/` - 1 shared taxonomy seed, 9 skill-backing notes with 168+ cited sources, and [research/asset-management/INDEX.md](research/asset-management/INDEX.md). Office v1 adds 12 more research notes under `research/office/` plus [research/office/INDEX.md](research/office/INDEX.md). Capital Markets v1 adds 12 more research notes under `research/capital-markets/` plus [research/capital-markets/INDEX.md](research/capital-markets/INDEX.md). Retail v1 adds 12 more research notes under `research/retail/` plus [research/retail/INDEX.md](research/retail/INDEX.md). Lender / Credit v1 adds 12 more research notes under `research/lender-credit/` plus [research/lender-credit/INDEX.md](research/lender-credit/INDEX.md). Development and Construction v1 adds 12 more research notes under `research/development/` plus [research/development/INDEX.md](research/development/INDEX.md), Leasing v1 adds 7 more research notes under `research/leasing/` plus [research/leasing/INDEX.md](research/leasing/INDEX.md), bringing the repo to 100 companion research notes.
+Industrial v1 includes 11 research notes under `research/industrial/` plus [research/industrial/INDEX.md](research/industrial/INDEX.md). Brokerage Investment Sales v1 adds 12 more research notes under `research/brokerage/` plus [research/brokerage/INDEX.md](research/brokerage/INDEX.md). Asset Management v1 adds 10 more research files under `research/asset-management/` - 1 shared taxonomy seed, 9 skill-backing notes with 168+ cited sources, and [research/asset-management/INDEX.md](research/asset-management/INDEX.md). Office v1 adds 12 more research notes under `research/office/` plus [research/office/INDEX.md](research/office/INDEX.md). Capital Markets v1 adds 12 more research notes under `research/capital-markets/` plus [research/capital-markets/INDEX.md](research/capital-markets/INDEX.md). Retail v1 adds 12 more research notes under `research/retail/` plus [research/retail/INDEX.md](research/retail/INDEX.md). Lender / Credit v1 adds 12 more research notes under `research/lender-credit/` plus [research/lender-credit/INDEX.md](research/lender-credit/INDEX.md). Development and Construction v1 adds 12 more research notes under `research/development/` plus [research/development/INDEX.md](research/development/INDEX.md), Leasing v1 adds 7 more research notes under `research/leasing/` plus [research/leasing/INDEX.md](research/leasing/INDEX.md), and the legal and closing packs add 14 more under `research/legal/` and `research/closing/` plus [research/legal/INDEX.md](research/legal/INDEX.md) and [research/closing/INDEX.md](research/closing/INDEX.md), bringing the repo to 114 companion research notes.
 
 ---
 
@@ -888,8 +899,8 @@ cre-agent-skills/
 |   |-- due-diligence/                     # 7 property analysis skills
 |   |-- underwriting/                      # 3 financial modeling skills
 |   |-- financing/                         # 3 debt sourcing skills
-|   |-- legal/                             # 6 legal review skills
-|   |-- closing/                           # 2 transaction completion skills
+|   |-- legal/                             # 7 legal review skills
+|   |-- closing/                           # 4 transaction completion skills
 |   |-- document-ingestion/                # 4 document parsing skills
 |   |-- industrial/                        # 8 industrial v1 skills
 |   |-- brokerage/                         # 8 brokerage investment sales v1 skills
@@ -900,7 +911,7 @@ cre-agent-skills/
 |   |-- lender-credit/                     # 8 lender / credit v1 skills
 |   `-- development/                       # 8 development and construction v1 skills
 |
-|-- knowledge/                             # 35 domain knowledge reference files
+|-- knowledge/                             # 39 domain knowledge reference files
 |   |-- underwriting-calc.md
 |   |-- risk-scoring.md
 |   |-- multifamily-benchmarks.md

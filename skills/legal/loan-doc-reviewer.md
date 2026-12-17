@@ -134,6 +134,21 @@ Review all loan documents for the acquisition financing. Ensure alignment with t
 
 ---
 
+## Property Type Adaptations
+
+Type codes follow `knowledge/property-type-closing-matrix.md` (MF multifamily, COM office/retail/industrial, HOS hotel or STR, EVT event venue, KIT ghost or shared kitchen, OO owner-occupied, GL ground-leased, SP special-purpose or adaptive reuse). Classify every space first; a mixed-use property takes every row that applies. Where the steps above assume multifamily, use this table instead.
+
+| Type | Loan document changes |
+|---|---|
+| MF | Steps above apply |
+| COM | Leasing covenants (lender approval of major leases), TI/LC reserves, rollover cash sweeps, SNDA delivery |
+| HOS / EVT / KIT | Operating-business collateral: UCC on FF&E and accounts, assignment of licenses where assignable, management agreement subordination, FF&E reserve as a share of revenue, minimum revenue or occupancy covenants; agency programs generally do not finance event or transient uses (confirm) |
+| OO | SBA 7(a) or 504: owner-occupancy covenant (51% existing building, 60% new construction; confirm), personal guaranty, life insurance assignment; residential portion may trigger consumer-lending rules (counsel) |
+| GL | Leasehold mortgage; lender's ground lease requirements and landlord estoppel or recognition agreement as closing conditions; no amendment of the ground lease without consent |
+| SP | Use covenants tied to entitlement approvals; completion guaranty for conversion work; historic tax credit investor consents |
+
+---
+
 ## Output Format
 
 ```json
@@ -345,6 +360,11 @@ For deeper analysis, pair this skill with:
 - [Legal Checklist](knowledge/legal-checklist.md) for a master list of lender closing conditions and required deliverables
 - [CRE Risk Scoring Framework](knowledge/risk-scoring.md) for severity rating guidance on covenant breaches and restrictive provisions
 - [Underwriting Calculations](knowledge/underwriting-calc.md) for DSCR and debt yield calculation methodology
+- [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) for non-multifamily and mixed-use adaptations
+
+## Research Basis
+
+- [Loan Doc Reviewer Research](research/legal/loan-doc-reviewer-research.md)
 
 ---
 

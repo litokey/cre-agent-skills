@@ -35,7 +35,7 @@
     {
       "name": "aicn-cre-financing-legal-closing",
       "source": "./plugins/aicn-cre-financing-legal-closing",
-      "description": "Commercial real estate deal execution for Claude: lender outreach, loan quote comparison and term sheets, PSA, title and survey, estoppel, loan document, insurance and transfer document review, closing coordination and funds flow. Plain markdown, no external services.",
+      "description": "Commercial real estate deal execution for Claude: lender outreach, loan quote comparison and term sheets, PSA, title and survey, estoppel, loan document, insurance, transfer document and ground lease review, closing checklists, closing coordination, funds flow and Section 1031 exchanges, across multifamily, commercial and mixed-use properties. Plain markdown, no external services.",
       "category": "productivity"
     },
     {
