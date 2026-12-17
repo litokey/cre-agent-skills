@@ -1,8 +1,8 @@
 {
   "name": "aicn-cre-financing-legal-closing",
-  "displayName": "CRE Financing, Legal and Closing",
+  "displayName": "CRE Financing and Legal",
   "version": "1.10.0",
-  "description": "Commercial real estate deal execution for Claude: lender outreach, loan quote comparison and term sheets, PSA, title and survey, estoppel, loan document, insurance, transfer document and ground lease review, closing checklists, closing coordination, funds flow and Section 1031 exchanges, across multifamily, commercial and mixed-use properties. Plain markdown, no external services.",
+  "description": "Commercial real estate deal execution for Claude: lender outreach, loan quote comparison and term sheets, and PSA, title and survey, estoppel, loan document, insurance, transfer document and ground lease review, across multifamily, commercial and mixed-use properties. Closing and 1031 skills are in aicn-cre-closing. Plain markdown, no external services.",
   "author": {
     "name": "Avi Hacker, J.D.",
     "url": "https://www.theaiconsultingnetwork.com"
@@ -18,7 +18,6 @@
     "cre",
     "financing",
     "legal",
-    "closing",
     "psa",
     "loan-documents",
     "1031-exchange",

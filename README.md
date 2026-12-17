@@ -340,7 +340,8 @@ Install the plugins you need in Claude Code:
 | Plugin | Packs inside | Install in Claude Code |
 |---|---|---|
 | **CRE Acquisitions** | Due Diligence, Underwriting, Document Ingestion | `/plugin install aicn-cre-acquisitions --marketplace ahacker-1/cre-agent-skills` |
-| **CRE Financing, Legal and Closing** | Financing, Legal, Closing | `/plugin install aicn-cre-financing-legal-closing --marketplace ahacker-1/cre-agent-skills` |
+| **CRE Financing and Legal** | Financing, Legal | `/plugin install aicn-cre-financing-legal-closing --marketplace ahacker-1/cre-agent-skills` |
+| **CRE Closing and 1031 Exchanges** | Closing | `/plugin install aicn-cre-closing --marketplace ahacker-1/cre-agent-skills` |
 | **CRE Asset Management** | Asset Management v1 | `/plugin install aicn-cre-asset-management --marketplace ahacker-1/cre-agent-skills` |
 | **CRE Development and Construction** | Development and Construction v1 | `/plugin install aicn-cre-development --marketplace ahacker-1/cre-agent-skills` |
 | **CRE Lender and Credit** | Lender / Credit v1 | `/plugin install aicn-cre-lender-credit --marketplace ahacker-1/cre-agent-skills` |
@@ -374,7 +375,7 @@ cp -r plugins/aicn-cre-acquisitions/skills/cre-due-diligence ~/.claude/skills/
 cp -r plugins/aicn-cre-acquisitions/skills/cre-underwriting ~/.claude/skills/
 cp -r plugins/aicn-cre-financing-legal-closing/skills/cre-financing ~/.claude/skills/
 cp -r plugins/aicn-cre-financing-legal-closing/skills/cre-legal ~/.claude/skills/
-cp -r plugins/aicn-cre-financing-legal-closing/skills/cre-closing ~/.claude/skills/
+cp -r plugins/aicn-cre-closing/skills/cre-closing ~/.claude/skills/
 cp -r plugins/aicn-cre-acquisitions/skills/cre-document-ingestion ~/.claude/skills/
 
 # Or install ALL plugins at once
@@ -965,7 +966,8 @@ cre-agent-skills/
 |   |   |-- .claude-plugin/plugin.json     # plugin manifest (each plugin has one)
 |   |   |-- README.md                      # directory listing text
 |   |   `-- skills/<pack>/                 # SKILL.md entry point + skills/ + knowledge/
-|   |-- aicn-cre-financing-legal-closing/  # cre-financing, cre-legal, cre-closing
+|   |-- aicn-cre-financing-legal-closing/  # cre-financing, cre-legal
+|   |-- aicn-cre-closing/                  # cre-closing
 |   |-- aicn-cre-asset-management/         # cre-asset-management
 |   |-- aicn-cre-development/              # cre-development
 |   |-- aicn-cre-lender-credit/            # cre-lender-credit

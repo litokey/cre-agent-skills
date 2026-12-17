@@ -8,7 +8,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
-- `aicn-cre-financing-legal-closing` plugin to version 1.10.0 (other plugins unchanged): three new skills, `section-1031-exchange-coordinator` and `closing-checklist-builder` in `/cre-closing`, and `ground-lease-reviewer` in `/cre-legal`
+- Three new skills: `section-1031-exchange-coordinator` and `closing-checklist-builder` in `/cre-closing`, and `ground-lease-reviewer` in `/cre-legal`
+- New plugin `aicn-cre-closing` (version 1.10.0) holding the `cre-closing` pack, which moved out of `aicn-cre-financing-legal-closing` because that plugin would have passed the directory's 500 KiB text cap. `aicn-cre-financing-legal-closing` (version 1.10.0, display name now "CRE Financing and Legal") keeps its name so existing installs of `cre-financing` and `cre-legal` keep working; `/aicn-cre-financing-legal-closing:cre-closing` users must install `aicn-cre-closing`. Other plugins unchanged
 - Knowledge bases `section-1031-exchange-rules.md` (IRC, Treasury Regulations, revenue procedures, Form 8824 instructions), `ground-lease-structures.md` (Freddie Mac chapter 30 term tests and mortgagee protections, rent resets, valuation), and `property-type-closing-matrix.md` (by-type closing changes, Missouri / City of St. Louis worked example)
 - 14 research notes under `research/legal/` and `research/closing/` plus INDEX files, with publish and access dates for every source
 
