@@ -48,6 +48,7 @@ This skill is written for stabilized multifamily. Before modeling any other prop
 - Build each income stream on its own driver (events x fee, ADR x occupancy x nights, rent x units, stations x fee x occupancy) with its own direct costs, before property-level opex. Owner-occupied space carries zero rent.
 - Flag streams a lender may treat as business income rather than real estate rent.
 - Cite every market or regulatory fact (ordinance, zoning, tax, rate) with a source link and date, or mark it unverified. Label every input not taken from documents as an assumption.
+- If you add a cost, fee or tax the inputs do not include (for example, a local STR license fee from a knowledge base), show NOI, cap rate, DSCR and each stress both as the inputs give them and with the addition, so the two can be compared.
 - End the output with: "Not legal, tax or financial advice. Items marked for an attorney, CPA, lender or insurer need their review."
 
 ### Step 1: Build Year 1 Income Schedule

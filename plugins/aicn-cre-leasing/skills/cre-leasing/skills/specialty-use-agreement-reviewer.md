@@ -155,6 +155,7 @@ HIGH | MEDIUM | LOW
 ## Related Knowledge Bases
 
 - [Leasing Economics](knowledge/leasing-economics.md)
+- [Local STR Regulation](knowledge/local-str-regulation.md)
 - [Risk Scoring Framework](knowledge/risk-scoring.md)
 
 ## Research Basis

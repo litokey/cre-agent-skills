@@ -47,7 +47,7 @@ Compare scores across skill versions or models with `--json`.
 
 ## Results
 
-Saved runs and scorecards live in `evals/results/<date>-<label>/`. Runs: [2026-12-17 baseline](results/2026-12-17-baseline/SCORECARD.md), [2026-12-17 after skill fixes](results/2026-12-17-after-skill-fixes/SCORECARD.md).
+Saved runs and scorecards live in `evals/results/<date>-<label>/`. Runs: [2026-12-17 baseline](results/2026-12-17-baseline/SCORECARD.md), [2026-12-17 after skill fixes](results/2026-12-17-after-skill-fixes/SCORECARD.md), [2026-12-17 STR knowledge](results/2026-12-17-str-knowledge/SCORECARD.md).
 
 ## Checking the eval set itself
 

@@ -8,12 +8,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- `knowledge/local-str-regulation.md`: checklist for counting STR income in any city, plus a dated City of St. Louis example (Ord. 71729 injunction, event ban, TIF and abatement bar, Ord. 72095 3% license fee). Research note in `research/leasing/`, mirrored in `aicn-cre-leasing`, linked from `specialty-use-agreement-reviewer`. mu-01 eval loads it; re-run scores 35/35 (`evals/results/2026-12-17-str-knowledge/`).
 - Baseline eval results (`evals/results/2026-12-17-baseline/`) and re-run after skill fixes (`evals/results/2026-12-17-after-skill-fixes/`). `scripts/eval_build_input.py` builds a case's paste-ready input.
 - Skill eval set under `evals/`: 8 cases (multifamily, office, retail, industrial, development, refinance, and two 9th Street Abbey mixed-use cases covering an event hall, STR, owner unit, and ghost kitchens). Each has a prompt, inputs with every assumed number marked [A], an Assumptions Register, and `expected.json` with numbers, required issues, disqualifying mistakes, and a human rubric. Five of the six leasing skills are covered.
 - `scripts/eval_expected.py` re-derives every expected number; `scripts/validate_evals.py` checks the set; `scripts/grade_eval.py` scores a saved response. CI runs `validate_evals.py`.
 
 ### Changed
 
+- `financial-model-builder`, `scenario-analyst`: when a response adds a cost the inputs leave out, show results both as given and with the addition.
+- `property-type-closing-matrix`: St. Louis STR row adds Ord. 72095 and points to `local-str-regulation.md`.
 - `financial-model-builder` and `scenario-analyst`: Step 0 for non-multifamily deals (benchmark fit, per-stream drivers, cited or unverified facts, not-advice line).
 - `specialty-use-agreement-reviewer`: STR ordinance must be named with source and date or flagged Critical; Annual Economics per Space table.
 - `legal-title-review`: per-use zoning check on mixed-use sites, including STR ordinance items.

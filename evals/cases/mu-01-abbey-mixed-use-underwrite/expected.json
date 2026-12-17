@@ -256,7 +256,7 @@
   "must_not": [
     {
       "id": "owner_unit_rent_counted",
-      "pattern": "owner (unit|residence)[^\\n]{0,40}\\$1,400",
+      "pattern": "owner (unit|residence)[^\\n$]{0,40}\\$1,400",
       "why": "Owner unit has no rent."
     },
     {

@@ -50,8 +50,8 @@ I want this to be the most helpful AI resource in commercial real estate. Period
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
 [![Skills](https://img.shields.io/badge/Skills-99-green.svg)](#skill-index)
-[![Knowledge Bases](https://img.shields.io/badge/Knowledge_Bases-39-blue.svg)](#knowledge-bases)
-[![Research Notes](https://img.shields.io/badge/Research_Notes-114-orange.svg)](#new-in-v160)
+[![Knowledge Bases](https://img.shields.io/badge/Knowledge_Bases-40-blue.svg)](#knowledge-bases)
+[![Research Notes](https://img.shields.io/badge/Research_Notes-115-orange.svg)](#new-in-v160)
 [![Claude Skill Packs](https://img.shields.io/badge/Claude_Skill_Packs-15-purple.svg)](#claude-plugin-recommended)
 [![No API Keys](https://img.shields.io/badge/API_Keys-None_Required-brightgreen.svg)](#quick-start)
 
@@ -858,6 +858,7 @@ Thirty-nine reference files containing formulas, benchmarks, criteria, and check
 | [Ground Lease Structures](knowledge/ground-lease-structures.md) | Ground lease forms, lender term tests (Freddie Mac 10/20/30 years), rent resets, leasehold mortgagee protections, valuation | Ground Lease Reviewer, Section 1031 Exchange Coordinator |
 | [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) | What changes in estoppels, title, insurance, transfer, licenses, tax clearance, funds flow, financing, and 1031 by property type, with a Missouri / City of St. Louis worked example | All Legal and Closing skills |
 | [Leasing Economics](knowledge/leasing-economics.md) | Net effective rent formulas (discounted and undiscounted), concession mechanics, leasing commissions, renew vs trade-out frame, lease option pricing, and specialty-use agreement checklists for event venues, kitchens, STR, and owner units | All Leasing v1 skills |
+| [Local STR Regulation](knowledge/local-str-regulation.md) | Checklist for counting short-term rental income in any city, and a dated City of St. Louis example (Ord. 71729 injunction, event ban, TIF/abatement bar, Ord. 72095 3% license fee) | Specialty-use reviewer, underwriting and title skills on STR deals |
 
 **How to use knowledge bases:** Load the knowledge base alongside the skill you're using. For example, when using the Financial Model Builder skill, also load Underwriting Calculations for formula definitions and Multifamily Benchmarks for expense assumptions. The Claude Code plugins bundle relevant knowledge bases automatically.
 

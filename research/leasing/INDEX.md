@@ -14,6 +14,7 @@ This folder supports the Leasing v1 pack. The pack is U.S.-focused and covers th
 ## Knowledge Base Research Notes
 
 - [Leasing Economics Research](leasing-economics-research.md)
+- [Local STR Regulation Research](local-str-regulation-research.md)
 
 ## Shared Source Themes
 
