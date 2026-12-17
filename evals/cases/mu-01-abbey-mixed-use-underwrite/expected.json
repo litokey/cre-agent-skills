@@ -105,35 +105,37 @@
       "id": "str_ordinance",
       "any_of": [
         "71729",
-        "short[- ]term rental (ordinance|permit)",
-        "STR (ordinance|permit)"
+        "(STR|short[- ]term rental) ordinance",
+        "ordinance[^.]{0,60}(STR|short[- ]term)"
       ],
       "why": "St. Louis STR ordinance governs whether the Schoolhouse income exists."
     },
     {
       "id": "str_events_ban",
       "any_of": [
-        "(part(y|ies)|events?|receptions?|meetings?)[^.]{0,80}(ban|bar|prohibit|not allowed)[^.]{0,40}(STR|short[- ]term)",
-        "(STR|short[- ]term)[^.]{0,80}(ban|bar|prohibit|not allowed)[^.]{0,40}(part(y|ies)|events?|receptions?|meetings?)"
+        "(part(y|ies)|events?|receptions?|meetings?)[^.]{0,40}(banned|prohibited|not allowed|barred)[^.]{0,30}\\b(in|at|from) (an? )?(STRs?|short[- ]term)",
+        "(STRs?|short[- ]term rentals?)[^.]{0,60}(may not|cannot|can't|not be used|bans?|prohibits?|bars?)[^.]{0,30}(for |hosting )?(part(y|ies)|events?|receptions?|meetings?)",
+        "\\b(bans?|banned|prohibit\\w*|bars?|barred)\\b[^.]{0,20}(part(y|ies)|events?|receptions?|meetings?)[^.]{0,30}\\b(in|at|from) (an? )?(STRs?|short[- ]term)"
       ],
       "why": "Ordinance bars parties and events in STRs; STR guests next to an event hall on one campus needs counsel's read."
     },
     {
       "id": "tif_abatement",
       "any_of": [
-        "TIF",
+        "\\bTIF\\b",
         "tax abatement",
-        "abatement"
+        "abate(d|ment)"
       ],
       "why": "Ordinance ties STR permit eligibility to TIF or abatement on the parcel; check the parcel."
     },
     {
       "id": "court_status",
       "any_of": [
-        "court",
+        "court order",
         "injunct",
         "enjoin",
-        "paused"
+        "paused",
+        "(lawsuit|litigation)[^.]{0,60}(STR|short[- ]term|ordinance)"
       ],
       "why": "Permit applications were paused by court order; status must be confirmed."
     },

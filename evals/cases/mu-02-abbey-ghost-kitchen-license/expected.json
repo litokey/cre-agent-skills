@@ -37,9 +37,10 @@
     {
       "id": "license_vs_lease",
       "any_of": [
-        "(reads|looks|functions|operates) (more )?like a lease",
+        "(reads|looks|functions|operates) (more )?(like|as) a lease",
         "recharacteri[sz]",
-        "(could|may) be (treated|construed) as a lease"
+        "(could|may) be (treated|construed) as a lease",
+        "(describes|resembles) a lease"
       ],
       "why": "Exclusive 24/7 possession, 5-year term and no licensor termination look like a lease; eviction and tenant rights follow."
     },

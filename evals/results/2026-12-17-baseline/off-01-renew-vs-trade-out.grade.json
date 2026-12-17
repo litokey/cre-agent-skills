@@ -1,0 +1,75 @@
+{
+  "case": "off-01-renew-vs-trade-out",
+  "numbers": [
+    {
+      "id": "renewal_npv",
+      "expected": 998066.0,
+      "pass": true
+    },
+    {
+      "id": "renewal_ner_undiscounted_psf",
+      "expected": 25.54,
+      "pass": true
+    },
+    {
+      "id": "renewal_ner_discounted_psf",
+      "expected": 24.28,
+      "pass": true
+    },
+    {
+      "id": "tradeout_npv",
+      "expected": 786548.0,
+      "pass": true
+    },
+    {
+      "id": "npv_advantage_renewal",
+      "expected": 211518.0,
+      "pass": true
+    },
+    {
+      "id": "tradeout_downtime_carry_undiscounted",
+      "expected": 60000.0,
+      "pass": true
+    },
+    {
+      "id": "tradeout_npv_at_zero_downtime",
+      "expected": 880158.0,
+      "pass": true
+    },
+    {
+      "id": "renewal_start_rent_breakeven_psf",
+      "expected": 23.84,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "renewal_wins",
+      "pass": true
+    },
+    {
+      "id": "downtime_not_needed",
+      "pass": true
+    },
+    {
+      "id": "walk_away",
+      "pass": true
+    },
+    {
+      "id": "discounted_vs_undiscounted",
+      "pass": true
+    },
+    {
+      "id": "discount_rate_assumption",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "face_rent_ranking",
+      "pass": true
+    }
+  ],
+  "score": "14/14",
+  "all_pass": true
+}

@@ -85,7 +85,9 @@
       "id": "same_discount_rate",
       "any_of": [
         "same discount rate",
-        "8(\\.0)?% (for|across) (both|each)"
+        "8(\\.0)?% (for|across) (both|each)",
+        "8(\\.0)?%[^.\\n]{0,60}\\b(both|each) (proposals?|options?|paths?)",
+        "same (rate|discount)[^.]{0,40}(both|each)"
       ],
       "why": "KB rule: one rate across proposals."
     }

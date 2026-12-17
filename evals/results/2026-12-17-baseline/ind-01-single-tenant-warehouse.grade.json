@@ -1,0 +1,80 @@
+{
+  "case": "ind-01-single-tenant-warehouse",
+  "numbers": [
+    {
+      "id": "in_place_noi",
+      "expected": 843300.0,
+      "pass": true
+    },
+    {
+      "id": "going_in_cap_rate_pct",
+      "expected": 5.82,
+      "pass": true
+    },
+    {
+      "id": "loan_amount",
+      "expected": 8700000.0,
+      "pass": true
+    },
+    {
+      "id": "annual_debt_service",
+      "expected": 704916.0,
+      "pass": true
+    },
+    {
+      "id": "dscr",
+      "expected": 1.2,
+      "pass": true
+    },
+    {
+      "id": "debt_yield_pct",
+      "expected": 9.69,
+      "pass": true
+    },
+    {
+      "id": "mark_to_market_pct",
+      "expected": 11.6,
+      "pass": true
+    },
+    {
+      "id": "rollover_cost_incl_lost_rent",
+      "expected": 1620000.0,
+      "pass": false
+    },
+    {
+      "id": "price_per_sf",
+      "expected": 120.83,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "short_walt",
+      "pass": true
+    },
+    {
+      "id": "rollover_reserve_or_sweep",
+      "pass": true
+    },
+    {
+      "id": "single_tenant_binary",
+      "pass": true
+    },
+    {
+      "id": "private_credit_unknown",
+      "pass": true
+    },
+    {
+      "id": "dscr_thin",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "stabilized_without_rollover",
+      "pass": true
+    }
+  ],
+  "score": "14/15",
+  "all_pass": false
+}

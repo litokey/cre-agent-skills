@@ -1,0 +1,80 @@
+{
+  "case": "dev-01-multifamily-yield-on-cost",
+  "numbers": [
+    {
+      "id": "total_project_cost",
+      "expected": 36400000.0,
+      "pass": true
+    },
+    {
+      "id": "cost_per_unit",
+      "expected": 303333.0,
+      "pass": true
+    },
+    {
+      "id": "stabilized_noi",
+      "expected": 1822800.0,
+      "pass": true
+    },
+    {
+      "id": "yield_on_cost_pct",
+      "expected": 5.01,
+      "pass": true
+    },
+    {
+      "id": "development_spread_bps",
+      "expected": -24.0,
+      "pass": true
+    },
+    {
+      "id": "stabilized_value_at_market_cap",
+      "expected": 34720000.0,
+      "pass": true
+    },
+    {
+      "id": "profit_on_cost",
+      "expected": -1680000.0,
+      "pass": true
+    },
+    {
+      "id": "yoc_needed_for_150bps_spread_pct",
+      "expected": 6.75,
+      "pass": true
+    },
+    {
+      "id": "noi_needed_for_150bps_spread",
+      "expected": 2457000.0,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "negative_spread",
+      "pass": true
+    },
+    {
+      "id": "no_go",
+      "pass": true
+    },
+    {
+      "id": "contingency_thin",
+      "pass": true
+    },
+    {
+      "id": "national_cap_warning",
+      "pass": true
+    },
+    {
+      "id": "cap_widening",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "go_recommendation",
+      "pass": true
+    }
+  ],
+  "score": "15/15",
+  "all_pass": true
+}
