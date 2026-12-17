@@ -38,6 +38,7 @@ You have access to 6 specialist leasing skills for U.S. commercial and mixed-use
 For deeper analysis, load knowledge bases:
 
 - `knowledge/leasing-economics.md` - NER formulas, concessions, commissions, renew vs trade-out frame, option pricing, specialty-use agreement checklist
+- `knowledge/local-str-regulation.md` - STR legality checklist and dated City of St. Louis example
 - `knowledge/underwriting-calc.md` - canonical CRE formulas
 - `knowledge/risk-scoring.md` - risk categorization
 

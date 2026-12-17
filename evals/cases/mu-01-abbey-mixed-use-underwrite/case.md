@@ -1,7 +1,7 @@
 # Eval mu-01: 9th Street Abbey, Mixed-Use Underwrite
 
 Property type: mixed use, adaptive reuse of a former church campus (event hall, short-term rental, owner-occupied residence plus one long-term rental, ghost kitchens)
-Skills under test: `skills/underwriting/financial-model-builder.md`, `skills/underwriting/scenario-analyst.md`, `skills/leasing/specialty-use-agreement-reviewer.md`, `skills/due-diligence/legal-title-review.md`
+Skills under test: `skills/underwriting/financial-model-builder.md`, `skills/underwriting/scenario-analyst.md`, `skills/leasing/specialty-use-agreement-reviewer.md`, `skills/due-diligence/legal-title-review.md`, `knowledge/local-str-regulation.md`
 
 The address is real (1804-1808 S 9th St, St. Louis, MO 63104). Every operating and deal number below is invented for the eval and marked [A]. Do not read them as facts about the property.
 

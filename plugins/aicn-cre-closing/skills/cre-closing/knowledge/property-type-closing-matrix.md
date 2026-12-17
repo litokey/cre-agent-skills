@@ -42,7 +42,7 @@ Mixed-use properties combine codes. Build one checklist per code present and mer
 | Land records formatting | Recorder of Deeds document requirements | City of St. Louis Recorder of Deeds |
 | Liquor licenses | Not transferable or assignable except on death of licensee or partner withdrawal; the buyer applies for its own state and city licenses | RSMo 311.250 |
 | Sales tax successor liability | Buyer withholds from the price unless seller delivers a Department of Revenue no-tax-due certificate; seller must request it; certificate good for 120 days | RSMo 144.150; 12 CSR 10-101.600 |
-| STR permits | Ordinance 71729 regime; enforcement enjoined April 2025; no permits on TIF or tax-abated parcels under the ordinance | City of St. Louis STR pages (see `research/leasing/`) |
+| STR permits | Ordinance 71729 regime; enforcement enjoined April 2025; no permits on TIF or tax-abated parcels under the ordinance. Ordinance 72095 (2026-02-23) adds an STR business license and 3% fee. Details in `local-str-regulation.md` | City of St. Louis STR pages (see `research/leasing/`) |
 | Security instrument | Deed of trust is customary in Missouri (confirm with lender counsel) | Assumption; attorney to confirm |
 
 ## 4. Rules
