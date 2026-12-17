@@ -109,6 +109,22 @@ Review the Purchase and Sale Agreement. Identify key terms, contingencies, repre
 
 ---
 
+## Property Type Adaptations
+
+Type codes follow `knowledge/property-type-closing-matrix.md` (MF multifamily, COM office/retail/industrial, HOS hotel or STR, EVT event venue, KIT ghost or shared kitchen, OO owner-occupied, GL ground-leased, SP special-purpose or adaptive reuse). Classify every space first; a mixed-use property takes every row that applies. Where the steps above assume multifamily, use this table instead.
+
+| Type | PSA provisions to add or check |
+|---|---|
+| MF | Steps above apply |
+| COM | Estoppel and SNDA thresholds by tenant and SF; CAM reconciliation true-up; TI/LC allocation; ROFR or purchase options held by tenants |
+| HOS / EVT / KIT | Sale of the operating business alongside the real estate: separate asset purchase agreement or schedule for FF&E, trade name, booking pipeline, and goodwill; advance deposit credits; license transfer or interim operating agreement as a closing condition; sales tax clearance or holdback (Missouri RSMo 144.150); seller's non-compete if goodwill is paid for |
+| OO | Seller occupancy after closing (rent-back or occupancy agreement); residential disclosure statutes for the dwelling unit |
+| GL | Ground lessor consent and estoppel as conditions; leasehold title policy; term and reset reps |
+| SP | Zoning and change-of-use contingency; historic approvals; deed restriction releases; reverter clauses |
+| 1031 (any type) | Exchange cooperation clause, assignment to QI, no delay or cost to counterparty |
+
+---
+
 ## Output Format
 
 ```json
@@ -287,6 +303,11 @@ For deeper analysis, pair this skill with:
 - [Legal Checklist](knowledge/legal-checklist.md) for a master list of CRE closing documents and legal requirements
 - [CRE Risk Scoring Framework](knowledge/risk-scoring.md) for severity rating guidance and risk aggregation methodology
 - [Lender Criteria](knowledge/lender-criteria.md) for financing contingency benchmarks and lender-specific PSA requirements
+- [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) for non-multifamily and mixed-use adaptations
+
+## Research Basis
+
+- [PSA Reviewer Research](research/legal/psa-reviewer-research.md)
 
 ---
 

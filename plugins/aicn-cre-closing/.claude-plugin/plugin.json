@@ -1,0 +1,24 @@
+{
+  "name": "aicn-cre-closing",
+  "displayName": "CRE Closing and 1031 Exchanges",
+  "version": "1.10.0",
+  "description": "Commercial real estate closing for Claude: deal-specific closing checklists, closing coordination, funds flow and settlement statements, and Section 1031 exchange planning, across multifamily, commercial and mixed-use properties with event, kitchen, short-term rental, owner-occupied and ground-leased space. Plain markdown, no external services.",
+  "author": {
+    "name": "Avi Hacker, J.D.",
+    "url": "https://www.theaiconsultingnetwork.com"
+  },
+  "homepage": "https://github.com/ahacker-1/cre-agent-skills",
+  "repository": "https://github.com/ahacker-1/cre-agent-skills",
+  "documentationUrl": "https://github.com/ahacker-1/cre-agent-skills#readme",
+  "supportUrl": "https://github.com/ahacker-1/cre-agent-skills/issues",
+  "privacyPolicyUrl": "https://github.com/ahacker-1/cre-agent-skills/blob/main/PRIVACY.md",
+  "license": "Apache-2.0",
+  "keywords": [
+    "commercial-real-estate",
+    "cre",
+    "closing",
+    "funds-flow",
+    "1031-exchange",
+    "mixed-use"
+  ]
+}

@@ -11,6 +11,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Skill eval set under `evals/`: 8 cases (multifamily, office, retail, industrial, development, refinance, and two 9th Street Abbey mixed-use cases covering an event hall, STR, owner unit, and ghost kitchens). Each has a prompt, inputs with every assumed number marked [A], an Assumptions Register, and `expected.json` with numbers, required issues, disqualifying mistakes, and a human rubric. Five of the six leasing skills are covered.
 - `scripts/eval_expected.py` re-derives every expected number; `scripts/validate_evals.py` checks the set; `scripts/grade_eval.py` scores a saved response. CI runs `validate_evals.py`.
 
+## [1.10.0] - 2026-12-17
+
+### Added
+
+- Three new skills: `section-1031-exchange-coordinator` and `closing-checklist-builder` in `/cre-closing`, and `ground-lease-reviewer` in `/cre-legal`
+- New plugin `aicn-cre-closing` (version 1.10.0) holding the `cre-closing` pack, which moved out of `aicn-cre-financing-legal-closing` because that plugin would have passed the directory's 500 KiB text cap. `aicn-cre-financing-legal-closing` (version 1.10.0, display name now "CRE Financing and Legal") keeps its name so existing installs of `cre-financing` and `cre-legal` keep working; `/aicn-cre-financing-legal-closing:cre-closing` users must install `aicn-cre-closing`. Other plugins unchanged
+- Knowledge bases `section-1031-exchange-rules.md` (IRC, Treasury Regulations, revenue procedures, Form 8824 instructions), `ground-lease-structures.md` (Freddie Mac chapter 30 term tests and mortgagee protections, rent resets, valuation), and `property-type-closing-matrix.md` (by-type closing changes, Missouri / City of St. Louis worked example)
+- 14 research notes under `research/legal/` and `research/closing/` plus INDEX files, with publish and access dates for every source
+
+### Changed
+
+- The six legal skills and two closing skills, previously multifamily-first, each gain a Property Type Adaptations section (commercial, hotel / STR, event venue, kitchen, owner-occupied, ground-leased, special-purpose), a link to the matrix, and a Research Basis note. Targeted fixes: estoppel thresholds by leased SF and major tenants for commercial, liquor liability and business income coverage rows, reserves per SF or share of revenue, and operating-business items on the transfer checklist. Root copies and pack mirrors are identical
+- `cre-legal` and `cre-closing` entry skills route to the new skills and no longer describe themselves as multifamily-only
+
 ## [1.9.0] - 2026-12-17
 
 ### Added

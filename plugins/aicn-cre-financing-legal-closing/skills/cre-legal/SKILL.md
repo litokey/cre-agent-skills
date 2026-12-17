@@ -1,6 +1,6 @@
 ---
 name: cre-legal
-description: "CRE Legal review suite — 6 specialist skills for PSA review, title & survey analysis, estoppel tracking, loan document review, insurance coordination, and transfer document preparation for multifamily acquisitions."
+description: "CRE Legal review suite — 7 specialist skills for PSA review, title & survey analysis, estoppel tracking, loan document review, insurance coordination, transfer document preparation, and ground lease review, for multifamily, commercial, and mixed-use properties (event venues, kitchens, STRs, owner-occupied units, ground leases)."
 argument-hint: "[task-description]"
 license: Apache-2.0
 metadata:
@@ -13,7 +13,7 @@ metadata:
 
 # CRE Legal Suite
 
-You have access to 6 specialist legal review skills for commercial real estate multifamily acquisitions.
+You have access to 7 specialist legal review skills for commercial real estate acquisitions of any property type. Each original skill has a Property Type Adaptations section for non-multifamily and mixed-use properties.
 
 ## Available Skills
 
@@ -25,6 +25,7 @@ You have access to 6 specialist legal review skills for commercial real estate m
 | Loan Doc Reviewer | `skills/loan-doc-reviewer.md` | User provides loan documents and wants review against the approved term sheet — note, mortgage, guaranty, environmental indemnity, UCC |
 | Insurance Coordinator | `skills/insurance-coordinator.md` | User needs to verify insurance requirements from lender and PSA — coverage types, limits, gap analysis, premium estimates |
 | Transfer Doc Preparer | `skills/transfer-doc-preparer.md` | User needs transfer documentation prepared — deed, bill of sale, assignment of leases, FIRPTA, transfer tax, entity verification |
+| Ground Lease Reviewer | `skills/ground-lease-reviewer.md` | Property is on leased land, or a land sale-leaseback or ground lease is proposed — term tests, rent resets, leasehold financeability, use and transfer, 1031 term |
 
 ## How to Use
 
@@ -36,6 +37,9 @@ You have access to 6 specialist legal review skills for commercial real estate m
 
 For deeper analysis, load the legal knowledge base:
 - `knowledge/legal-checklist.md` — comprehensive legal compliance requirements across the acquisition lifecycle
+- `knowledge/property-type-closing-matrix.md` — what changes for commercial, hospitality/STR, event, kitchen, owner-occupied, ground-leased, and special-purpose properties
+- `knowledge/ground-lease-structures.md` — ground lease term tests, rent resets, mortgagee protections, valuation
+- `knowledge/section-1031-exchange-rules.md` — like-kind exchange rules (for leasehold 1031 questions)
 
 If the user says "$ARGUMENTS", use that to determine which skill to load.
 
@@ -50,6 +54,8 @@ If the user says "$ARGUMENTS", use that to determine which skill to load.
 **Loan Doc Reviewer** — Reviews: promissory note, mortgage/deed of trust, guaranty (carve-out vs full recourse), environmental indemnity, UCC-1 filings. Cross-checks: every term against the approved term sheet. Flags: deviations, missing provisions, non-standard clauses.
 
 **Insurance Coordinator** — Verifies: property coverage, general liability, flood, windstorm, umbrella/excess, business interruption, builder's risk (if renovating). Compares: lender requirements vs PSA requirements vs current policies. Outputs: gap analysis with premium estimates.
+
+**Ground Lease Reviewer** — Tests: remaining term vs lender and 1031 thresholds, FMV reset risk, mortgagee protections (notice, cure, new lease, casualty). Outputs: abstract, financeability checklist, issues and asks.
 
 **Transfer Doc Preparer** — Prepares: warranty deed, bill of sale, assignment and assumption of leases, FIRPTA certificate, transfer tax calculations by jurisdiction, entity verification (good standing, authority to transact). Outputs: complete document drafts with filing instructions.
 

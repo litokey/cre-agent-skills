@@ -1,6 +1,6 @@
 ---
 name: cre-closing
-description: "CRE Closing management suite — 2 specialist skills for closing checklist coordination and funds flow preparation for multifamily acquisitions."
+description: "CRE Closing management suite — 4 specialist skills for closing checklist building and coordination, funds flow, and Section 1031 exchanges, for multifamily, commercial, and mixed-use properties (event venues, kitchens, STRs, owner-occupied units, ground leases)."
 argument-hint: "[task-description]"
 license: Apache-2.0
 metadata:
@@ -13,7 +13,7 @@ metadata:
 
 # CRE Closing Suite
 
-You have access to 2 specialist closing skills for commercial real estate multifamily acquisitions.
+You have access to 4 specialist closing skills for commercial real estate transactions of any property type.
 
 ## Available Skills
 
@@ -21,6 +21,8 @@ You have access to 2 specialist closing skills for commercial real estate multif
 |-------|------|----------|
 | Closing Coordinator | `skills/closing-coordinator.md` | User needs to manage the closing process — checklist management, conditions precedent tracking, readiness assessment |
 | Funds Flow Manager | `skills/funds-flow-manager.md` | User needs to prepare settlement statement, funds flow memo, prorations, wire instructions, closing cost breakdown |
+| Closing Checklist Builder | `skills/closing-checklist-builder.md` | User needs a deal-specific closing checklist built from the property's uses, structure, financing, and jurisdiction — especially mixed-use, operating businesses, ground leases, or exchanges |
+| Section 1031 Exchange Coordinator | `skills/section-1031-exchange-coordinator.md` | Seller or buyer is in a like-kind exchange — deadlines, identification, QI, boot, mixed-use and owner-residence allocation |
 
 ## How to Use
 
@@ -33,12 +35,19 @@ You have access to 2 specialist closing skills for commercial real estate multif
 For deeper analysis, load knowledge bases:
 - `knowledge/legal-checklist.md` — closing compliance requirements
 - `knowledge/underwriting-calc.md` — proration and financial calculations
+- `knowledge/property-type-closing-matrix.md` — property-type and Missouri / St. Louis closing items
+- `knowledge/section-1031-exchange-rules.md` — 1031 deadlines, identification, safe harbors, boot
+- `knowledge/ground-lease-structures.md` — ground lease consents and estoppels at closing
 
 If the user says "$ARGUMENTS", use that to determine which skill to load.
 
 ## Quick Reference
 
 **Closing Coordinator** — Manages: 9 closing categories (A. Title & Survey, B. Financing, C. Legal Documents, D. Tenant Matters, E. Insurance, F. Government/Regulatory, G. Financial/Accounting, H. Physical Property, I. Post-Closing). Tracks: status per item (complete/pending/at-risk), responsible party, deadline. Outputs: readiness score, critical path items, outstanding items by priority.
+
+**Closing Checklist Builder** — Classifies each space by type code, adds modules (operating business, STR, owner-occupied, ground lease, special-purpose, 1031, SBA, entity purchase) and local rules with sources. Outputs: deliverables list with owner, source, due date, closing gate.
+
+**Section 1031 Exchange Coordinator** — Builds: 45/180-day calendar, identification plan, QI checks, real vs personal property vs residence allocation, boot and reinvestment targets. Outputs: exchange plan and CPA/QI action list.
 
 **Funds Flow Manager** — Prepares: complete settlement statement with purchase price, prorations (taxes, rents, deposits, utilities), lender disbursement, escrow holdbacks, closing costs (title insurance, recording fees, transfer taxes, attorney fees, lender fees). Calculates: per-diem prorations, security deposit transfers, reserve deposits. Outputs: funds flow memo with wire instructions and sources & uses reconciliation.
 

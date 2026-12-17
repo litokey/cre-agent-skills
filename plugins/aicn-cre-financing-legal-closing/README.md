@@ -1,16 +1,17 @@
-# CRE Financing, Legal and Closing
+# CRE Financing and Legal
 
-Commercial real estate deal execution for Claude: lender outreach, loan quote comparison and term sheets, PSA, title and survey, estoppel, loan document, insurance and transfer document review, closing coordination and funds flow.
+Commercial real estate deal execution for Claude: lender outreach, loan quote comparison and term sheets, and PSA, title and survey, estoppel, loan document, insurance, transfer document and ground lease review, across multifamily, commercial and mixed-use properties. Closing and 1031 skills are in aicn-cre-closing.
 
 This plugin is one of eight from [CRE Agent Skills](https://github.com/ahacker-1/cre-agent-skills), an open-source library of commercial real estate skills by The AI Consulting Network. Each skill pack below has an entry skill that reads your request and routes it to the right specialist. The specialist instructions and the reference knowledge bases they cite ship inside the pack.
+
+The `cre-closing` pack (closing checklists, closing coordination, funds flow, 1031 exchanges) moved to the [`aicn-cre-closing`](../aicn-cre-closing) plugin in version 1.10.0, when this plugin reached the directory's 500 KiB size limit. The plugin name is unchanged so existing installs keep working.
 
 ## What's included
 
 | Skill | What it covers |
 |---|---|
 | `cre-financing` | Lender outreach, quote comparison, term sheet review |
-| `cre-legal` | PSA, title and survey, estoppels, loan documents, insurance, transfer documents |
-| `cre-closing` | Closing coordination and funds flow |
+| `cre-legal` | PSA, title and survey, estoppels, loan documents, insurance, transfer documents, ground leases; every skill adapts to commercial, hotel / STR, event, kitchen, owner-occupied, ground-leased and special-purpose properties |
 
 ## Install
 
@@ -28,8 +29,7 @@ Ask Claude about the deal in front of you and it picks the matching skill. Attac
 - "Compare these four lender quotes and rank them."
 - "Review this purchase and sale agreement clause by clause."
 - "Analyze the title commitment I uploaded."
-- "Build the closing checklist; here is where we stand on each workstream."
-- "Prepare the funds flow memo from these deal terms."
+- "Review this ground lease for leasehold financing."
 
 In Claude Code you can also call a pack directly, such as `/aicn-cre-financing-legal-closing:cre-financing`.
 

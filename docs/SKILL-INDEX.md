@@ -42,6 +42,7 @@ Find the right skill for your task. Each entry shows what the skill does, what i
 | [Loan Doc Reviewer](../skills/legal/loan-doc-reviewer.md) | Review loan documents against term sheet | Loan documents, approved term sheet | Legal Checklist, Lender Criteria |
 | [Insurance Coordinator](../skills/legal/insurance-coordinator.md) | Verify insurance compliance | Lender requirements, PSA insurance provisions, current policies | Legal Checklist |
 | [Transfer Doc Preparer](../skills/legal/transfer-doc-preparer.md) | Prepare closing transfer documents | Entity details, deal terms, title info | Legal Checklist |
+| [Ground Lease Reviewer](../skills/legal/ground-lease-reviewer.md) | Review or structure a ground lease | Ground lease and amendments, role, financing plan, title | Ground Lease Structures, Section 1031 Exchange Rules |
 
 ## Closing
 
@@ -49,6 +50,8 @@ Find the right skill for your task. Each entry shows what the skill does, what i
 |-------|------------------------|------------|-----------|
 | [Closing Coordinator](../skills/closing/closing-coordinator.md) | Manage the closing checklist | Status of all workstreams (DD, UW, financing, legal) | Legal Checklist |
 | [Funds Flow Manager](../skills/closing/funds-flow-manager.md) | Prepare funds flow and settlement statement | Purchase price, loan terms, prorations, closing costs | Underwriting Calculations |
+| [Closing Checklist Builder](../skills/closing/closing-checklist-builder.md) | Build a deal-specific closing checklist | Uses by space, structure, financing, jurisdiction, licenses | Property-Type Closing Matrix, Legal Checklist |
+| [Section 1031 Exchange Coordinator](../skills/closing/section-1031-exchange-coordinator.md) | Plan and track a like-kind exchange | Sale price, basis, debt, transfer date, replacement candidates, uses | Section 1031 Exchange Rules |
 
 ## Asset Management
 

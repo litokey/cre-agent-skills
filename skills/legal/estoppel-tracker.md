@@ -16,7 +16,7 @@ Manages tenant estoppel certificate collection for an entire property: builds th
 
 ## When to Use This Skill
 
-Use this skill whenever you need to systematically track estoppel certificate delivery and review for a multifamily or commercial acquisition. It is appropriate after the PSA is signed and the seller has agreed to deliver estoppels, or whenever you need to verify that tenant-reported lease terms match the rent roll and lease abstracts on file.
+Use this skill whenever you need to systematically track estoppel certificate delivery and review for an acquisition of any property type, including mixed-use properties where some income comes from bookings or licenses rather than leases (see Property Type Adaptations). It is appropriate after the PSA is signed and the seller has agreed to deliver estoppels, or whenever you need to verify that tenant-reported lease terms match the rent roll and lease abstracts on file.
 
 ---
 
@@ -49,7 +49,7 @@ Manage tenant estoppel certificate collection for the entire property. For prope
   - Lease start/end dates
   - Security deposit amount
   - Lease type (market, Section 8, other)
-- Determine PSA threshold requirement (default: 75-80% of occupied units if not specified)
+- Determine PSA threshold requirement (multifamily default if not specified: 75-80% of occupied units; for other types see Property Type Adaptations)
 - Set target collection date (PSA deadline minus 5 business days buffer)
 
 ### Step 2: Batch Processing for Large Properties
@@ -134,6 +134,23 @@ For each tenant, track:
   - Recommended resolution (verify with seller, adjust underwriting, require cure)
 - Assess aggregate impact on deal economics
 - Determine if any discrepancies require PSA price adjustment
+
+---
+
+## Property Type Adaptations
+
+Type codes follow `knowledge/property-type-closing-matrix.md` (MF multifamily, COM office/retail/industrial, HOS hotel or STR, EVT event venue, KIT ghost or shared kitchen, OO owner-occupied, GL ground-leased, SP special-purpose or adaptive reuse). Classify every space first; a mixed-use property takes every row that applies. Where the steps above assume multifamily, use this table instead.
+
+| Type | How estoppel work changes |
+|---|---|
+| MF | Steps above apply; threshold by occupied units |
+| COM | One certificate per tenant; set the threshold by leased SF and name major tenants that must deliver regardless of percentage; pair each with an SNDA if the lender requires it; check CAM, percentage rent, co-tenancy, ROFR, and exclusive-use statements |
+| HOS / EVT / KIT | Booking contracts, event deposits, and kitchen slot licenses are usually not estopped; audit them against the operating ledger and booking system instead, and get estoppels only from master tenants, operators, or licensees with term agreements |
+| OO | No estoppel for owner space; get a seller certificate that no lease, occupancy right, or option exists for that unit |
+| GL | Ground lessor estoppel is mandatory: term, rent, reset status, defaults, amendments, consent to the sale, and leasehold mortgagee protections |
+| SP | Estoppels or licenses from any continuing users (prior congregation, school, cell tower, parking) |
+
+Thresholds for non-multifamily deals come from the PSA. If the PSA is silent, use major tenants plus a leased-SF percentage as an assumption and label it.
 
 ---
 
@@ -321,6 +338,11 @@ For deeper analysis, pair this skill with:
 - [Legal Checklist](knowledge/legal-checklist.md) for PSA estoppel requirements and standard tenant notification obligations
 - [CRE Risk Scoring Framework](knowledge/risk-scoring.md) for severity rating guidance on material discrepancies
 - [Underwriting Calculations](knowledge/underwriting-calc.md) for NOI adjustment methodology when rent variances are identified
+- [Property-Type Closing Matrix](knowledge/property-type-closing-matrix.md) for non-multifamily and mixed-use adaptations
+
+## Research Basis
+
+- [Estoppel Tracker Research](research/legal/estoppel-tracker-research.md)
 
 ---
 
