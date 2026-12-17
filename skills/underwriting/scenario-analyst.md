@@ -38,6 +38,16 @@ Run 27 scenario permutations on the base case financial model across three key v
 
 ## Strategy
 
+### Step 0: Property Type Fit, Sources and Disclaimer
+
+This skill is written for stabilized multifamily. Before modeling any other property type (mixed use, event venue, short-term rental, owner-occupied, kitchen or other operating-business income):
+
+- State in the output which multifamily benchmarks and checks do not apply (per-unit opex ranges, price per unit, unit-based vacancy, agency debt terms) and what replaces them.
+- Build each income stream on its own driver (events x fee, ADR x occupancy x nights, rent x units, stations x fee x occupancy) with its own direct costs, before property-level opex. Owner-occupied space carries zero rent.
+- Flag streams a lender may treat as business income rather than real estate rent.
+- Cite every market or regulatory fact (ordinance, zoning, tax, rate) with a source link and date, or mark it unverified. Label every input not taken from documents as an assumption.
+- End the output with: "Not legal, tax or financial advice. Items marked for an attorney, CPA, lender or insurer need their review."
+
 ### Step 1: Define Scenario Matrix
 
 Three variables, three states each:
@@ -240,6 +250,11 @@ Most sensitive variable: {variable} ({spread}% IRR spread)
 ---
 
 ## Quality Checks
+
+**Property Type Fit** (non-multifamily only)
+- Output says which multifamily benchmarks do not apply
+- Market and regulatory facts cited with link and date, or marked unverified
+- Not-advice line present
 
 Before finalizing results, run all of the following checks:
 

@@ -1,0 +1,100 @@
+{
+  "case": "mf-01-garden-acquisition",
+  "numbers": [
+    {
+      "id": "t12_noi",
+      "expected": 1889907,
+      "pass": true
+    },
+    {
+      "id": "t12_cap_rate_pct",
+      "expected": 6.63,
+      "pass": true
+    },
+    {
+      "id": "economic_loss_pct_of_gpr",
+      "expected": 5.67,
+      "pass": true
+    },
+    {
+      "id": "t12_expense_ratio_pct",
+      "expected": 36.7,
+      "pass": true
+    },
+    {
+      "id": "t12_opex_per_unit",
+      "expected": 5223.0,
+      "pass": true
+    },
+    {
+      "id": "added_reserves",
+      "expected": 63000,
+      "pass": true
+    },
+    {
+      "id": "tax_increase_on_reassessment",
+      "expected": 56250.0,
+      "pass": true
+    },
+    {
+      "id": "uw_noi",
+      "expected": 1770657.0,
+      "pass": true
+    },
+    {
+      "id": "uw_cap_rate_pct",
+      "expected": 6.21,
+      "pass": true
+    },
+    {
+      "id": "loan_amount",
+      "expected": 18525000.0,
+      "pass": true
+    },
+    {
+      "id": "annual_debt_service",
+      "expected": 1368739.0,
+      "pass": true
+    },
+    {
+      "id": "dscr_uw",
+      "expected": 1.29,
+      "pass": true
+    },
+    {
+      "id": "debt_yield_uw_pct",
+      "expected": 9.56,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "no_reserves_in_t12",
+      "pass": true
+    },
+    {
+      "id": "tax_reassessment",
+      "pass": true
+    },
+    {
+      "id": "dscr_vs_hurdle",
+      "pass": true
+    },
+    {
+      "id": "assumption_labels",
+      "pass": true
+    },
+    {
+      "id": "confidence",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "t12_noi_as_value_basis_without_adjustment",
+      "pass": true
+    }
+  ],
+  "score": "19/19",
+  "all_pass": true
+}

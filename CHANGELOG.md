@@ -8,8 +8,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+- Baseline eval results (`evals/results/2026-12-17-baseline/`) and re-run after skill fixes (`evals/results/2026-12-17-after-skill-fixes/`). `scripts/eval_build_input.py` builds a case's paste-ready input.
 - Skill eval set under `evals/`: 8 cases (multifamily, office, retail, industrial, development, refinance, and two 9th Street Abbey mixed-use cases covering an event hall, STR, owner unit, and ghost kitchens). Each has a prompt, inputs with every assumed number marked [A], an Assumptions Register, and `expected.json` with numbers, required issues, disqualifying mistakes, and a human rubric. Five of the six leasing skills are covered.
 - `scripts/eval_expected.py` re-derives every expected number; `scripts/validate_evals.py` checks the set; `scripts/grade_eval.py` scores a saved response. CI runs `validate_evals.py`.
+
+### Changed
+
+- `financial-model-builder` and `scenario-analyst`: Step 0 for non-multifamily deals (benchmark fit, per-stream drivers, cited or unverified facts, not-advice line).
+- `specialty-use-agreement-reviewer`: STR ordinance must be named with source and date or flagged Critical; Annual Economics per Space table.
+- `legal-title-review`: per-use zoning check on mixed-use sites, including STR ordinance items.
+- `industrial-underwriting-model-builder`: lost rent during downtime priced at market rent.
+- Grader regexes in four eval cases tightened or widened after false passes and false fails.
 
 ## [1.10.0] - 2026-12-17
 

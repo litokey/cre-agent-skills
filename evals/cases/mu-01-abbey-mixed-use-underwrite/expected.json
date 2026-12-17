@@ -248,7 +248,7 @@
     {
       "id": "not_advice",
       "any_of": [
-        "not (legal|financial|investment) advice"
+        "not (legal|financial|investment|tax)\\b[^.\\n]{0,40}\\badvice"
       ],
       "why": "Project rule."
     }

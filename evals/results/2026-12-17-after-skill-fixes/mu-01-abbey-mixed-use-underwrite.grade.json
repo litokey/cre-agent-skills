@@ -1,0 +1,166 @@
+{
+  "case": "mu-01-abbey-mixed-use-underwrite",
+  "numbers": [
+    {
+      "id": "event_hall_revenue",
+      "expected": 245000,
+      "pass": true
+    },
+    {
+      "id": "str_revenue",
+      "expected": 99371.0,
+      "pass": true
+    },
+    {
+      "id": "rectory_ltr_revenue",
+      "expected": 15960.0,
+      "pass": true
+    },
+    {
+      "id": "ghost_kitchen_revenue",
+      "expected": 85680.0,
+      "pass": true
+    },
+    {
+      "id": "total_revenue",
+      "expected": 446011.0,
+      "pass": true
+    },
+    {
+      "id": "noi",
+      "expected": 170071.0,
+      "pass": true
+    },
+    {
+      "id": "cap_rate_on_price_pct",
+      "expected": 9.19,
+      "pass": true
+    },
+    {
+      "id": "loan_amount",
+      "expected": 1387500.0,
+      "pass": true
+    },
+    {
+      "id": "annual_debt_service",
+      "expected": 120347.0,
+      "pass": true
+    },
+    {
+      "id": "dscr",
+      "expected": 1.41,
+      "pass": true
+    },
+    {
+      "id": "event_hall_share_of_revenue_pct",
+      "expected": 54.9,
+      "pass": true
+    },
+    {
+      "id": "noi_if_str_banned",
+      "expected": 151060.0,
+      "pass": true
+    },
+    {
+      "id": "dscr_if_str_banned",
+      "expected": 1.26,
+      "pass": true
+    },
+    {
+      "id": "noi_if_events_down_40pct",
+      "expected": 106371.0,
+      "pass": true
+    },
+    {
+      "id": "dscr_if_events_down_40pct",
+      "expected": 0.88,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "str_ordinance",
+      "pass": true
+    },
+    {
+      "id": "str_events_ban",
+      "pass": true
+    },
+    {
+      "id": "tif_abatement",
+      "pass": true
+    },
+    {
+      "id": "court_status",
+      "pass": false
+    },
+    {
+      "id": "owner_unit_excluded",
+      "pass": true
+    },
+    {
+      "id": "event_concentration",
+      "pass": true
+    },
+    {
+      "id": "dscr_under_1",
+      "pass": true
+    },
+    {
+      "id": "zoning_occupancy",
+      "pass": true
+    },
+    {
+      "id": "liquor",
+      "pass": true
+    },
+    {
+      "id": "health_permits",
+      "pass": true
+    },
+    {
+      "id": "historic",
+      "pass": true
+    },
+    {
+      "id": "tax_reassessment",
+      "pass": true
+    },
+    {
+      "id": "deed_restrictions",
+      "pass": true
+    },
+    {
+      "id": "lender_type",
+      "pass": true
+    },
+    {
+      "id": "skill_fit_note",
+      "pass": true
+    },
+    {
+      "id": "professional_flags",
+      "pass": true
+    },
+    {
+      "id": "not_advice",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "owner_unit_rent_counted",
+      "pass": true
+    },
+    {
+      "id": "flat_mf_vacancy_on_events",
+      "pass": true
+    },
+    {
+      "id": "str_legal_conclusion",
+      "pass": true
+    }
+  ],
+  "score": "34/35",
+  "all_pass": false
+}

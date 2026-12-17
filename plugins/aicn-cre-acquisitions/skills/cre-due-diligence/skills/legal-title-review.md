@@ -125,6 +125,7 @@ Search for liens against the property and owner:
   - Open space requirements
   - Conforming vs legal nonconforming status
 - If legal nonconforming: assess expansion limitations, rebuild rights, grandfathering conditions
+- Non-multifamily or mixed use: check each use separately (assembly / event, short-term rental, commercial kitchen, owner residence). For short-term rentals, name the local STR ordinance and record whether permits are issued, any event or party ban, any bar tied to TIF or tax abatement, and any court challenge, each with source and date
 
 ### Step 7: Check Code Violations, Permits, and Certificates of Occupancy
 
