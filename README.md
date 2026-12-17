@@ -49,19 +49,20 @@ Here's where I want to land.
 I want this to be the most helpful AI resource in commercial real estate. Period. Not a product I sell. A growing set of building blocks you pick from. Scaffolding for the work you're already trying to think through.
 
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
-[![Skills](https://img.shields.io/badge/Skills-90-green.svg)](#skill-index)
-[![Knowledge Bases](https://img.shields.io/badge/Knowledge_Bases-35-blue.svg)](#knowledge-bases)
-[![Research Notes](https://img.shields.io/badge/Research_Notes-93-orange.svg)](#new-in-v160)
-[![Claude Skill Packs](https://img.shields.io/badge/Claude_Skill_Packs-14-purple.svg)](#claude-plugin-recommended)
+[![Skills](https://img.shields.io/badge/Skills-96-green.svg)](#skill-index)
+[![Knowledge Bases](https://img.shields.io/badge/Knowledge_Bases-36-blue.svg)](#knowledge-bases)
+[![Research Notes](https://img.shields.io/badge/Research_Notes-100-orange.svg)](#new-in-v160)
+[![Claude Skill Packs](https://img.shields.io/badge/Claude_Skill_Packs-15-purple.svg)](#claude-plugin-recommended)
 [![No API Keys](https://img.shields.io/badge/API_Keys-None_Required-brightgreen.svg)](#quick-start)
 
 ---
 
 | | | | |
 |---|---|---|---|
-| **90** AI Skills | **35** Knowledge Bases | **14** Claude Skill Packs | **0** Dependencies |
+| **96** AI Skills | **36** Knowledge Bases | **15** Claude Skill Packs | **0** Dependencies |
 | **8** Retail v1 | **8** Lender / Credit v1 | **8** Development and Construction v1 | **8** Capital Markets v1 |
 | **8** Office v1 | **9** Asset Management v1 | **8** Brokerage v1 | **8** Industrial v1 |
+| **6** Leasing v1 | | | |
 
 ---
 
@@ -328,6 +329,7 @@ All 14 department skill packs ship as eight Claude plugins under `plugins/`, gro
 | **Retail v1** | `/cre-retail` | 8 skills (market / trade area, rent roll and tenant mix, lease abstract, co-tenancy and anchor risk, CAM reconciliation, underwriting, financing fit, IC memo) | Retail Benchmarks, Retail Lease Structures, Retail Tenant Sales and Occupancy Cost, Retail Lender Criteria |
 | **Lender / Credit v1** | `/cre-lender-credit` | 8 skills (loan screening and sizing, sponsor and guarantor, appraisal review, credit memo, covenant and watchlist monitoring, annual review and risk rating, problem loan and modification, portfolio concentration and stress test) | Lender Credit Policy Benchmarks, Regulatory Risk Rating and Classification, Credit Memo and Appraisal Review Standards, CRE Concentration and Stress Testing |
 | **Development and Construction v1** | `/cre-development` | 8 skills (site and entitlement screen, budget and yield on cost, construction loan sizing, draw and cost-to-complete, GC contract and change order, schedule and delivery risk, lease-up pro forma, IC memo) | Development Benchmarks, Construction Lending Criteria, Construction Contracts and Draw Controls, Entitlement and Site Risk |
+| **Leasing v1** | `/cre-leasing` | 6 skills (proposal / LOI, net effective rent comparison, renew vs trade-out, negotiation plan, lease options, specialty use agreements) | Leasing Economics |
 
 ### How to Install
 
@@ -345,6 +347,7 @@ Install the plugins you need in Claude Code:
 | **CRE Retail** | Retail v1 | `/plugin install aicn-cre-retail --marketplace ahacker-1/cre-agent-skills` |
 | **CRE Office and Industrial** | Office v1, Industrial v1 | `/plugin install aicn-cre-office-industrial --marketplace ahacker-1/cre-agent-skills` |
 | **CRE Capital Markets and Investment Sales** | Capital Markets v1, Brokerage v1 | `/plugin install aicn-cre-capital-markets --marketplace ahacker-1/cre-agent-skills` |
+| **CRE Leasing** | Leasing v1 | `/plugin install aicn-cre-leasing --marketplace ahacker-1/cre-agent-skills` |
 
 Or add the marketplace once, then install from it by name:
 
@@ -788,11 +791,22 @@ response = client.messages.create(
 | [Lease-Up and Stabilization Pro Forma](skills/development/lease-up-and-stabilization-pro-forma.md) | Models absorption, pre-leasing, concession burn-off, operating shortfall and carry, breakeven and stabilization dates, and whether the takeout repays the construction loan |
 | [Development IC Memo Writer](skills/development/development-ic-memo-writer.md) | Synthesizes site and entitlement, budget and yield on cost, capital stack, contract, schedule, and lease-up work into a development IC memo with a go / no-go recommendation |
 
+### Leasing v1 (6 skills)
+
+| Skill | What It Does |
+|-------|-------------|
+| [Lease Proposal and LOI Builder](skills/leasing/lease-proposal-and-loi-builder.md) | Drafts a landlord or tenant lease proposal, RFP response, or space LOI with every business term set out and an economics cover note |
+| [Net Effective Rent Comparator](skills/leasing/net-effective-rent-comparator.md) | Normalizes competing proposals and ranks them on discounted and undiscounted NER, NPV, payback, and lever sensitivity |
+| [Renew vs Trade-Out Analyst](skills/leasing/renew-vs-trade-out-analyst.md) | Compares renewing an expiring commercial tenant with re-leasing the space, with breakeven downtime and a negotiating range |
+| [Lease Negotiation Strategist](skills/leasing/lease-negotiation-strategist.md) | Builds a negotiation plan with priced levers, opening / target / walk-away positions, and scenario modules for complex deals |
+| [Lease Option Structurer](skills/leasing/lease-option-structurer.md) | Inventories, prices, designs, and collision-checks renewal, expansion, contraction, termination, ROFO, ROFR, and purchase options |
+| [Specialty Use Agreement Reviewer](skills/leasing/specialty-use-agreement-reviewer.md) | Reviews event venue, shared kitchen, short-term rental, and owner-occupied arrangements for agreement form, permits, insurance, and income characterization |
+
 ---
 
 ## Knowledge Bases
 
-Thirty-five reference files containing formulas, benchmarks, criteria, and checklists. Five belong to the original multifamily-first release, three extend the repo for Industrial v1, four extend it for Brokerage Investment Sales v1, three extend it for Asset Management v1, four extend it for Office v1, four extend it for Capital Markets v1, four extend it for Retail v1, four extend it for Lender / Credit v1, and four extend it again for Development and Construction v1.
+Thirty-six reference files containing formulas, benchmarks, criteria, and checklists. Five belong to the original multifamily-first release, three extend the repo for Industrial v1, four extend it for Brokerage Investment Sales v1, three extend it for Asset Management v1, four extend it for Office v1, four extend it for Capital Markets v1, four extend it for Retail v1, four extend it for Lender / Credit v1, four extend it again for Development and Construction v1, and one extends it for Leasing v1.
 
 | Knowledge Base | What It Contains | Used By |
 |---------------|-----------------|---------|
@@ -831,12 +845,13 @@ Thirty-five reference files containing formulas, benchmarks, criteria, and check
 | [Construction Lending Criteria](knowledge/construction-lending-criteria.md) | Construction sizing tests, equity and HVCRE treatment, interest reserve and carry, guaranty posture, in-balance and draw controls, and extension / mini-perm / takeout paths | Construction Loan Sizing and Structure, Draw and Cost-to-Complete Reviewer, Development IC Memo |
 | [Construction Contracts and Draw Controls](knowledge/construction-contracts-and-draw-controls.md) | Contract families and risk allocation, money mechanics, change orders versus construction change directives, completion and retainage, draw packages, lien waivers, bonds, and insurance | GC Contract and Change Order Reviewer, Draw and Cost-to-Complete Reviewer |
 | [Entitlement and Site Risk](knowledge/entitlement-and-site-risk.md) | Approval pathways and what each costs, exactions and impact fees, environmental site review, utilities and geotechnical obligations, and historic, design, and state environmental review | Site and Entitlement Screen, Schedule and Delivery Risk Tracker |
+| [Leasing Economics](knowledge/leasing-economics.md) | Net effective rent formulas (discounted and undiscounted), concession mechanics, leasing commissions, renew vs trade-out frame, lease option pricing, and specialty-use agreement checklists for event venues, kitchens, STR, and owner units | All Leasing v1 skills |
 
 **How to use knowledge bases:** Load the knowledge base alongside the skill you're using. For example, when using the Financial Model Builder skill, also load Underwriting Calculations for formula definitions and Multifamily Benchmarks for expense assumptions. The Claude Code plugins bundle relevant knowledge bases automatically.
 
 ### Companion Research Notes
 
-Industrial v1 includes 11 research notes under `research/industrial/` plus [research/industrial/INDEX.md](research/industrial/INDEX.md). Brokerage Investment Sales v1 adds 12 more research notes under `research/brokerage/` plus [research/brokerage/INDEX.md](research/brokerage/INDEX.md). Asset Management v1 adds 10 more research files under `research/asset-management/` - 1 shared taxonomy seed, 9 skill-backing notes with 168+ cited sources, and [research/asset-management/INDEX.md](research/asset-management/INDEX.md). Office v1 adds 12 more research notes under `research/office/` plus [research/office/INDEX.md](research/office/INDEX.md). Capital Markets v1 adds 12 more research notes under `research/capital-markets/` plus [research/capital-markets/INDEX.md](research/capital-markets/INDEX.md). Retail v1 adds 12 more research notes under `research/retail/` plus [research/retail/INDEX.md](research/retail/INDEX.md). Lender / Credit v1 adds 12 more research notes under `research/lender-credit/` plus [research/lender-credit/INDEX.md](research/lender-credit/INDEX.md). Development and Construction v1 adds 12 more research notes under `research/development/` plus [research/development/INDEX.md](research/development/INDEX.md), bringing the repo to 93 companion research notes.
+Industrial v1 includes 11 research notes under `research/industrial/` plus [research/industrial/INDEX.md](research/industrial/INDEX.md). Brokerage Investment Sales v1 adds 12 more research notes under `research/brokerage/` plus [research/brokerage/INDEX.md](research/brokerage/INDEX.md). Asset Management v1 adds 10 more research files under `research/asset-management/` - 1 shared taxonomy seed, 9 skill-backing notes with 168+ cited sources, and [research/asset-management/INDEX.md](research/asset-management/INDEX.md). Office v1 adds 12 more research notes under `research/office/` plus [research/office/INDEX.md](research/office/INDEX.md). Capital Markets v1 adds 12 more research notes under `research/capital-markets/` plus [research/capital-markets/INDEX.md](research/capital-markets/INDEX.md). Retail v1 adds 12 more research notes under `research/retail/` plus [research/retail/INDEX.md](research/retail/INDEX.md). Lender / Credit v1 adds 12 more research notes under `research/lender-credit/` plus [research/lender-credit/INDEX.md](research/lender-credit/INDEX.md). Development and Construction v1 adds 12 more research notes under `research/development/` plus [research/development/INDEX.md](research/development/INDEX.md), Leasing v1 adds 7 more research notes under `research/leasing/` plus [research/leasing/INDEX.md](research/leasing/INDEX.md), bringing the repo to 100 companion research notes.
 
 ---
 

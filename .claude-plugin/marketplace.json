@@ -55,6 +55,12 @@
       "source": "./plugins/aicn-cre-retail",
       "description": "Retail real estate analysis for Claude: trade area studies, rent roll and tenant mix, lease abstracts, co-tenancy and anchor risk, CAM reconciliation, lease-by-lease underwriting, financing fit and retail IC memos. Plain markdown, no external services.",
       "category": "productivity"
+    },
+    {
+      "name": "aicn-cre-leasing",
+      "source": "./plugins/aicn-cre-leasing",
+      "description": "Commercial leasing for Claude: lease proposals and LOIs, net effective rent comparison, renew vs trade-out, negotiation plans, lease option design, and specialty occupancy agreements for event venues, shared kitchens, short-term rentals and owner-occupied units. Plain markdown, no external services.",
+      "category": "productivity"
     }
   ]
 }

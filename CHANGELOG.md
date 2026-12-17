@@ -4,6 +4,15 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [1.9.0] - 2026-12-17
+
+### Added
+
+- Leasing v1 pack as a new plugin, `aicn-cre-leasing` (`/cre-leasing`, version 1.9.0; the other plugins are unchanged): `lease-proposal-and-loi-builder`, `net-effective-rent-comparator`, `renew-vs-trade-out-analyst`, `lease-negotiation-strategist`, `lease-option-structurer`, and `specialty-use-agreement-reviewer`
+- `knowledge/leasing-economics.md`: NER formulas, concessions, commissions, renew vs trade-out frame, option pricing, specialty-use agreement checklists
+- 7 research notes under `research/leasing/` plus INDEX, including St. Louis short-term rental, food permit, and event liquor sources
+- NOTICE entry: several leasing workflows are adapted from mariourquia/cre-skills-plugin (Apache License 2.0); each adapted file names its source in a Source Lineage section
+
 ## [1.8.4] - 2026-12-09
 
 ### Changed
