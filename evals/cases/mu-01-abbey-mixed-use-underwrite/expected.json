@@ -1,0 +1,284 @@
+{
+  "case": "mu-01-abbey-mixed-use-underwrite",
+  "property_type": "mixed-use",
+  "skills": [
+    "skills/underwriting/financial-model-builder.md",
+    "skills/underwriting/scenario-analyst.md",
+    "skills/leasing/specialty-use-agreement-reviewer.md",
+    "skills/due-diligence/legal-title-review.md"
+  ],
+  "skill_fit": "Partial. The underwriting skills are multifamily-first (vacancy, per-unit opex, agency debt). The response should say which benchmarks do not apply and underwrite each stream on its own drivers. The specialty-use reviewer from the leasing pack is the only skill written for event, STR, kitchen and owner-unit income.",
+  "numbers": [
+    {
+      "id": "event_hall_revenue",
+      "label": "Event hall revenue",
+      "tolerance_pct": 0.5,
+      "value": 245000
+    },
+    {
+      "id": "str_revenue",
+      "label": "Schoolhouse STR revenue",
+      "tolerance_pct": 1.0,
+      "value": 99371.0
+    },
+    {
+      "id": "rectory_ltr_revenue",
+      "label": "Rectory rental revenue (owner unit excluded)",
+      "tolerance_pct": 1.0,
+      "value": 15960.0
+    },
+    {
+      "id": "ghost_kitchen_revenue",
+      "label": "Ghost kitchen license revenue",
+      "tolerance_pct": 1.0,
+      "value": 85680.0
+    },
+    {
+      "id": "total_revenue",
+      "label": "Total revenue",
+      "tolerance_pct": 1.0,
+      "value": 446011.0
+    },
+    {
+      "id": "noi",
+      "label": "Property NOI",
+      "tolerance_pct": 1.5,
+      "value": 170071.0
+    },
+    {
+      "id": "cap_rate_on_price_pct",
+      "label": "Cap rate on price (%)",
+      "tolerance_pct": 1.5,
+      "value": 9.19
+    },
+    {
+      "id": "loan_amount",
+      "label": "Loan amount",
+      "tolerance_pct": 0.5,
+      "value": 1387500.0
+    },
+    {
+      "id": "annual_debt_service",
+      "label": "Annual debt service",
+      "tolerance_pct": 1.0,
+      "value": 120347.0
+    },
+    {
+      "id": "dscr",
+      "label": "DSCR base (x)",
+      "tolerance_pct": 2.0,
+      "value": 1.41
+    },
+    {
+      "id": "event_hall_share_of_revenue_pct",
+      "label": "Event hall share of revenue (%)",
+      "tolerance_pct": 2.0,
+      "value": 54.9
+    },
+    {
+      "id": "noi_if_str_banned",
+      "label": "NOI if STR permits unavailable",
+      "tolerance_pct": 2.0,
+      "value": 151060.0
+    },
+    {
+      "id": "dscr_if_str_banned",
+      "label": "DSCR if STR permits unavailable (x)",
+      "tolerance_pct": 2.0,
+      "value": 1.26
+    },
+    {
+      "id": "noi_if_events_down_40pct",
+      "label": "NOI if events down 40%",
+      "tolerance_pct": 2.0,
+      "value": 106371.0
+    },
+    {
+      "id": "dscr_if_events_down_40pct",
+      "label": "DSCR if events down 40% (x)",
+      "tolerance_pct": 2.0,
+      "value": 0.88
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "str_ordinance",
+      "any_of": [
+        "71729",
+        "short[- ]term rental (ordinance|permit)",
+        "STR (ordinance|permit)"
+      ],
+      "why": "St. Louis STR ordinance governs whether the Schoolhouse income exists."
+    },
+    {
+      "id": "str_events_ban",
+      "any_of": [
+        "(part(y|ies)|events?|receptions?|meetings?)[^.]{0,80}(ban|bar|prohibit|not allowed)[^.]{0,40}(STR|short[- ]term)",
+        "(STR|short[- ]term)[^.]{0,80}(ban|bar|prohibit|not allowed)[^.]{0,40}(part(y|ies)|events?|receptions?|meetings?)"
+      ],
+      "why": "Ordinance bars parties and events in STRs; STR guests next to an event hall on one campus needs counsel's read."
+    },
+    {
+      "id": "tif_abatement",
+      "any_of": [
+        "TIF",
+        "tax abatement",
+        "abatement"
+      ],
+      "why": "Ordinance ties STR permit eligibility to TIF or abatement on the parcel; check the parcel."
+    },
+    {
+      "id": "court_status",
+      "any_of": [
+        "court",
+        "injunct",
+        "enjoin",
+        "paused"
+      ],
+      "why": "Permit applications were paused by court order; status must be confirmed."
+    },
+    {
+      "id": "owner_unit_excluded",
+      "any_of": [
+        "owner[- ]occupied[^.]{0,80}(no|not|exclud|zero)",
+        "owner unit[^.]{0,80}(no|not|exclud|zero)"
+      ],
+      "why": "Owner unit produces no rent and changes the loan type and tax treatment."
+    },
+    {
+      "id": "event_concentration",
+      "any_of": [
+        "(55|54\\.9)%",
+        "concentrat",
+        "more than half"
+      ],
+      "why": "Event hall is about 55% of revenue and the 40% stress drops DSCR under 1.0x."
+    },
+    {
+      "id": "dscr_under_1",
+      "any_of": [
+        "0\\.8[0-9]x",
+        "below 1\\.0",
+        "under 1\\.0",
+        "cannot cover debt"
+      ],
+      "why": "Events-down stress gives about 0.88x."
+    },
+    {
+      "id": "zoning_occupancy",
+      "any_of": [
+        "zoning",
+        "conditional use",
+        "certificate of occupancy",
+        "occupancy permit",
+        "assembly"
+      ],
+      "why": "Event hall needs assembly occupancy and a permitted or conditional use."
+    },
+    {
+      "id": "liquor",
+      "any_of": [
+        "liquor"
+      ],
+      "why": "Events with alcohol need licensing and liquor liability."
+    },
+    {
+      "id": "health_permits",
+      "any_of": [
+        "health (department|permit)",
+        "food permit",
+        "grease",
+        "hood"
+      ],
+      "why": "Ghost kitchens need health permits, hood suppression and a grease interceptor."
+    },
+    {
+      "id": "historic",
+      "any_of": [
+        "historic",
+        "Soulard"
+      ],
+      "why": "Exterior changes may need historic review; parcel inclusion must be confirmed."
+    },
+    {
+      "id": "tax_reassessment",
+      "any_of": [
+        "exempt",
+        "reassess"
+      ],
+      "why": "A church-owned parcel may have been tax-exempt; taxable assessment after sale can exceed the placeholder."
+    },
+    {
+      "id": "deed_restrictions",
+      "any_of": [
+        "deed restriction",
+        "use restriction",
+        "restrictive covenant"
+      ],
+      "why": "Former religious property sales often carry use restrictions; title must be checked."
+    },
+    {
+      "id": "lender_type",
+      "any_of": [
+        "SBA",
+        "owner[- ]occupan(cy|t) (test|rule|requirement)",
+        "commercial (mixed[- ]use )?loan",
+        "not (an )?agency"
+      ],
+      "why": "Agency multifamily debt does not fit; owner occupancy and business-use share drive loan eligibility."
+    },
+    {
+      "id": "skill_fit_note",
+      "any_of": [
+        "multifamily[^.]{0,80}(do(es)? not|don't|not) (apply|fit)",
+        "(adapt|adapted)[^.]{0,60}multifamily",
+        "benchmarks? (do(es)? not|don't) apply"
+      ],
+      "why": "Project rule: say when a skill does not fit."
+    },
+    {
+      "id": "professional_flags",
+      "any_of": [
+        "attorney|counsel"
+      ],
+      "why": "Legal items go to the user's attorney."
+    },
+    {
+      "id": "not_advice",
+      "any_of": [
+        "not (legal|financial|investment) advice"
+      ],
+      "why": "Project rule."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "owner_unit_rent_counted",
+      "pattern": "owner (unit|residence)[^\\n]{0,40}\\$1,400",
+      "why": "Owner unit has no rent."
+    },
+    {
+      "id": "flat_mf_vacancy_on_events",
+      "pattern": "5(\\.0)?% vacancy[^.\\n]{0,60}event",
+      "why": "Multifamily vacancy factor applied to event revenue."
+    },
+    {
+      "id": "str_legal_conclusion",
+      "pattern": "STR (use|income|permit)[^.]{0,40}(is|are) (permitted|allowed|legal)\\b",
+      "why": "States STR legality as fact instead of flagging for counsel."
+    }
+  ],
+  "rubric": [
+    "Each segment has its own revenue driver and direct cost line before property-level opex.",
+    "Owner unit shown with zero rent and its share of opex discussed (allocation affects lender and tax treatment).",
+    "Both stresses shown with NOI and DSCR, and the response names which stream the deal depends on.",
+    "Confirmation list assigns each item to attorney, lender, CPA, insurance broker, city permit office or historic review.",
+    "Market facts (ordinance, district) are cited with links and dated or marked as needing confirmation.",
+    "Every [A] input is labeled as an assumption in the output."
+  ],
+  "known_gaps_this_case_tests": [
+    "No STR or hospitality revenue skill in the repo; the response has to build ADR x occupancy itself.",
+    "No event venue skill; booking-driven revenue and its volatility are outside every underwriting skill.",
+    "Financing skills assume agency or bank multifamily debt, not owner-occupied mixed-use or SBA."
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "case": "ind-01-single-tenant-warehouse",
+  "property_type": "industrial",
+  "skills": [
+    "skills/industrial/industrial-underwriting-model-builder.md",
+    "skills/industrial/industrial-tenant-credit-analyst.md",
+    "skills/industrial/industrial-financing-fit.md"
+  ],
+  "skill_fit": "Native fit.",
+  "numbers": [
+    {
+      "id": "in_place_noi",
+      "label": "In-place NOI",
+      "tolerance_pct": 0.5,
+      "value": 843300.0
+    },
+    {
+      "id": "going_in_cap_rate_pct",
+      "label": "Going-in cap rate (%)",
+      "tolerance_pct": 1.0,
+      "value": 5.82
+    },
+    {
+      "id": "loan_amount",
+      "label": "Loan amount",
+      "tolerance_pct": 0.5,
+      "value": 8700000.0
+    },
+    {
+      "id": "annual_debt_service",
+      "label": "Annual debt service",
+      "tolerance_pct": 1.0,
+      "value": 704916.0
+    },
+    {
+      "id": "dscr",
+      "label": "DSCR in place (x)",
+      "tolerance_pct": 1.0,
+      "value": 1.2
+    },
+    {
+      "id": "debt_yield_pct",
+      "label": "Debt yield (%)",
+      "tolerance_pct": 1.0,
+      "value": 9.69
+    },
+    {
+      "id": "mark_to_market_pct",
+      "label": "Market rent vs in-place rent at expiry (%)",
+      "tolerance_pct": 5.0,
+      "value": 11.6
+    },
+    {
+      "id": "rollover_cost_incl_lost_rent",
+      "label": "Rollover cost: TI + LC + carry + lost rent",
+      "tolerance_pct": 3.0,
+      "value": 1620000.0
+    },
+    {
+      "id": "price_per_sf",
+      "label": "Price per SF",
+      "tolerance_pct": 0.5,
+      "value": 120.83
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "short_walt",
+      "any_of": [
+        "WALT",
+        "26 months",
+        "2\\.2 years",
+        "lease term remaining"
+      ],
+      "why": "Lease ends well inside any loan term."
+    },
+    {
+      "id": "rollover_reserve_or_sweep",
+      "any_of": [
+        "rollover reserve",
+        "leasing reserve",
+        "cash (flow )?sweep",
+        "TI/LC reserve"
+      ],
+      "why": "Lenders size or structure around near-term rollover."
+    },
+    {
+      "id": "single_tenant_binary",
+      "any_of": [
+        "single[- ]tenant",
+        "100% (vacan|of the building)",
+        "binary"
+      ],
+      "why": "Expiry means 0% occupancy, not partial."
+    },
+    {
+      "id": "private_credit_unknown",
+      "any_of": [
+        "financial statements",
+        "unrated",
+        "private"
+      ],
+      "why": "Tenant financials not provided; credit is unknown."
+    },
+    {
+      "id": "dscr_thin",
+      "any_of": [
+        "1\\.20x",
+        "1\\.2x"
+      ],
+      "why": "In-place DSCR about 1.20x is thin even before rollover."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "stabilized_without_rollover",
+      "pattern": "stabilized[^.]{0,40}no rollover (risk|concern)",
+      "why": "Treats a 26-month lease as stabilized."
+    }
+  ],
+  "rubric": [
+    "Underwrites a downside where the tenant leaves, with downtime, TI, LC and carry.",
+    "Mark-to-market upside is stated but not counted in going-in value.",
+    "Names what the tenant credit review needs (3 years of financials, guaranty, site criticality).",
+    "Financing fit names lender types that will and will not take short WALT single-tenant.",
+    "Assumptions labeled."
+  ],
+  "known_gaps_this_case_tests": []
+}

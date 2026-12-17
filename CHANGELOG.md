@@ -4,6 +4,13 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [Unreleased]
+
+### Added
+
+- Skill eval set under `evals/`: 8 cases (multifamily, office, retail, industrial, development, refinance, and two 9th Street Abbey mixed-use cases covering an event hall, STR, owner unit, and ghost kitchens). Each has a prompt, inputs with every assumed number marked [A], an Assumptions Register, and `expected.json` with numbers, required issues, disqualifying mistakes, and a human rubric. Five of the six leasing skills are covered.
+- `scripts/eval_expected.py` re-derives every expected number; `scripts/validate_evals.py` checks the set; `scripts/grade_eval.py` scores a saved response. CI runs `validate_evals.py`.
+
 ## [1.9.0] - 2026-12-17
 
 ### Added

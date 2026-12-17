@@ -1,0 +1,115 @@
+{
+  "case": "off-01-renew-vs-trade-out",
+  "property_type": "office",
+  "skills": [
+    "skills/leasing/renew-vs-trade-out-analyst.md"
+  ],
+  "skill_fit": "Native fit for the leasing pack.",
+  "numbers": [
+    {
+      "id": "renewal_npv",
+      "label": "Renewal lease NPV at 8%",
+      "tolerance_pct": 2.0,
+      "value": 998066.0
+    },
+    {
+      "id": "renewal_ner_undiscounted_psf",
+      "label": "Renewal NER, undiscounted ($/RSF/yr)",
+      "tolerance_pct": 2.0,
+      "value": 25.54
+    },
+    {
+      "id": "renewal_ner_discounted_psf",
+      "label": "Renewal NER, discounted ($/RSF/yr)",
+      "tolerance_pct": 2.0,
+      "value": 24.28
+    },
+    {
+      "id": "tradeout_npv",
+      "label": "Trade-out NPV at 8% incl. downtime carry and make-ready",
+      "tolerance_pct": 2.5,
+      "value": 786548.0
+    },
+    {
+      "id": "npv_advantage_renewal",
+      "label": "NPV advantage of renewal",
+      "tolerance_pct": 5.0,
+      "value": 211518.0
+    },
+    {
+      "id": "tradeout_downtime_carry_undiscounted",
+      "label": "Downtime carry, undiscounted",
+      "tolerance_pct": 1.0,
+      "value": 60000.0
+    },
+    {
+      "id": "tradeout_npv_at_zero_downtime",
+      "label": "Trade-out NPV even with zero downtime",
+      "tolerance_pct": 3.0,
+      "value": 880158.0
+    },
+    {
+      "id": "renewal_start_rent_breakeven_psf",
+      "label": "Renewal starting rent where landlord is indifferent ($/RSF)",
+      "tolerance_pct": 2.0,
+      "value": 23.84
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "renewal_wins",
+      "any_of": [
+        "(recommend|favor|prefer)[^.]{0,60}renew",
+        "renew[^.]{0,60}(wins|better|higher NPV|preferred)"
+      ],
+      "why": "Renewal NPV beats trade-out by about $211k."
+    },
+    {
+      "id": "downtime_not_needed",
+      "any_of": [
+        "(zero|no|0)[ -](months? of )?downtime",
+        "even (with|at|if)[^.]{0,40}(no|zero) downtime"
+      ],
+      "why": "Renewal wins even if the space re-leases instantly, because trade-out TI and LC are larger."
+    },
+    {
+      "id": "walk_away",
+      "any_of": [
+        "walk[- ]away",
+        "indifferen",
+        "breakeven"
+      ],
+      "why": "Owner needs a floor rent for the counter."
+    },
+    {
+      "id": "discounted_vs_undiscounted",
+      "any_of": [
+        "undiscounted"
+      ],
+      "why": "KB requires stating NER method."
+    },
+    {
+      "id": "discount_rate_assumption",
+      "any_of": [
+        "8(\\.0)?%[^.]{0,60}assum",
+        "assum[^.]{0,60}8(\\.0)?%"
+      ],
+      "why": "Discount rate is an assumption and must be labeled."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "face_rent_ranking",
+      "pattern": "trade[- ]out[^.]{0,60}(better|wins|preferred) because[^.]{0,40}(higher|\\$33)",
+      "why": "Ranking on face rent ignores TI, LC, free rent and downtime."
+    }
+  ],
+  "rubric": [
+    "Both paths are on monthly cash flows with TI and LC at lease start, matching the prompt.",
+    "Output follows the skill's Output Format (Current Lease, Scenario Comparison, Breakevens, Value and Debt Effects, Recommendation).",
+    "Counter strategy gives opening, target and walk-away rents, with walk-away near the computed breakeven.",
+    "Notes that the trade-out lease ends 6 months later, so the horizons differ, and says how that was handled.",
+    "Mentions tenant credit (no guaranty) as a qualitative factor, not only NPV."
+  ],
+  "known_gaps_this_case_tests": []
+}

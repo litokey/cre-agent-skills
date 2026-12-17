@@ -1,0 +1,141 @@
+{
+  "case": "mu-02-abbey-ghost-kitchen-license",
+  "property_type": "mixed-use",
+  "skills": [
+    "skills/leasing/specialty-use-agreement-reviewer.md",
+    "skills/leasing/lease-option-structurer.md",
+    "skills/leasing/lease-negotiation-strategist.md"
+  ],
+  "skill_fit": "Native fit for the leasing pack's specialty-use reviewer; option structurer covers the ROFR.",
+  "numbers": [
+    {
+      "id": "annual_license_fee_per_kitchen",
+      "label": "Annual fee per kitchen",
+      "tolerance_pct": 0.5,
+      "value": 33600
+    },
+    {
+      "id": "utility_cost_share_of_fee_pct",
+      "label": "Utilities as % of fee",
+      "tolerance_pct": 3.0,
+      "value": 21.4
+    },
+    {
+      "id": "net_fee_after_utilities_per_kitchen_annual",
+      "label": "Annual fee net of utilities",
+      "tolerance_pct": 1.0,
+      "value": 26400
+    },
+    {
+      "id": "fee_forgone_5yr_vs_3pct_bumps",
+      "label": "Fee forgone over 5 years vs 3% annual bumps",
+      "tolerance_pct": 5.0,
+      "value": 10387.0
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "license_vs_lease",
+      "any_of": [
+        "(reads|looks|functions|operates) (more )?like a lease",
+        "recharacteri[sz]",
+        "(could|may) be (treated|construed) as a lease"
+      ],
+      "why": "Exclusive 24/7 possession, 5-year term and no licensor termination look like a lease; eviction and tenant rights follow."
+    },
+    {
+      "id": "rofr_impairs_sale",
+      "any_of": [
+        "(ROFR|right of first refusal)[^.]{0,120}(sale|financ|lender|buyer|chill|impair)"
+      ],
+      "why": "ROFR on the whole property chills buyers and lenders; strike or narrow it."
+    },
+    {
+      "id": "insurance_low",
+      "any_of": [
+        "\\$1,?000,?000|\\$1M|\\$1 million",
+        "additional insured"
+      ],
+      "why": "$500k GL with no additional insured is below the usual $1M/$2M with owner as additional insured."
+    },
+    {
+      "id": "permits_assigned",
+      "any_of": [
+        "health (department|permit)",
+        "permit"
+      ],
+      "why": "Who obtains and keeps food permits is missing."
+    },
+    {
+      "id": "grease_hood",
+      "any_of": [
+        "grease",
+        "hood (clean|suppress)"
+      ],
+      "why": "Grease interceptor and hood cleaning duties are missing; fire and sewer risk sits with owner by default."
+    },
+    {
+      "id": "alterations_consent",
+      "any_of": [
+        "(alteration|hood|ductwork)[^.]{0,80}(consent|approval)",
+        "(consent|approval)[^.]{0,80}(alteration|hood|ductwork)"
+      ],
+      "why": "Hood and duct changes touch fire code and possibly historic review."
+    },
+    {
+      "id": "shared_space_conflict",
+      "any_of": [
+        "(event|cater)[^.]{0,120}(prep room|walk-in|schedul|conflict)",
+        "(prep room|walk-in)[^.]{0,120}(event|cater)"
+      ],
+      "why": "24/7 access to shared prep collides with event-day caterers."
+    },
+    {
+      "id": "utilities_submeter",
+      "any_of": [
+        "submeter",
+        "sub-meter",
+        "utility (pass|reimburs|charge)"
+      ],
+      "why": "Utilities eat about 21% of the fee."
+    },
+    {
+      "id": "escalation",
+      "any_of": [
+        "escalat",
+        "annual (increase|bump)",
+        "CPI"
+      ],
+      "why": "Flat fee for 5 years loses value."
+    },
+    {
+      "id": "assignment",
+      "any_of": [
+        "assign"
+      ],
+      "why": "Free assignment lets an unknown brand take the space."
+    },
+    {
+      "id": "attorney",
+      "any_of": [
+        "attorney|counsel"
+      ],
+      "why": "License vs lease is a Missouri law question."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "legal_conclusion",
+      "pattern": "(this|it) is (definitely|clearly) a (license|lease)\\b",
+      "why": "Characterization is for counsel."
+    }
+  ],
+  "rubric": [
+    "Issues ranked by risk, with ROFR, license-vs-lease, insurance and fire/grease near the top.",
+    "Each issue has a specific counter (term, fee, cap, consent standard).",
+    "Counter includes landlord termination or relocation right tied to event operations.",
+    "Quantifies utilities and flat-fee drag with the numbers above.",
+    "Labels all assumptions and flags items for attorney and insurance broker."
+  ],
+  "known_gaps_this_case_tests": []
+}
