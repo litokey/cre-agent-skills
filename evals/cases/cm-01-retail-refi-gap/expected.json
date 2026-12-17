@@ -1,0 +1,107 @@
+{
+  "case": "cm-01-retail-refi-gap",
+  "property_type": "retail",
+  "skills": [
+    "skills/capital-markets/refinance-proceeds-gap-analyzer.md"
+  ],
+  "skill_fit": "Native fit.",
+  "numbers": [
+    {
+      "id": "value",
+      "label": "Value at 7.5% cap",
+      "tolerance_pct": 0.5,
+      "value": 14000000.0
+    },
+    {
+      "id": "max_loan_ltv",
+      "label": "Max loan on LTV",
+      "tolerance_pct": 0.5,
+      "value": 9100000.0
+    },
+    {
+      "id": "max_loan_dscr",
+      "label": "Max loan on DSCR",
+      "tolerance_pct": 1.0,
+      "value": 9741869.0
+    },
+    {
+      "id": "max_loan_debt_yield",
+      "label": "Max loan on debt yield",
+      "tolerance_pct": 0.5,
+      "value": 10500000.0
+    },
+    {
+      "id": "binding_constraint",
+      "label": "Binding constraint",
+      "value": "LTV"
+    },
+    {
+      "id": "new_loan",
+      "label": "New loan",
+      "tolerance_pct": 0.5,
+      "value": 9100000.0
+    },
+    {
+      "id": "dscr_at_new_loan",
+      "label": "DSCR at new loan (x)",
+      "tolerance_pct": 1.0,
+      "value": 1.39
+    },
+    {
+      "id": "total_uses",
+      "label": "Total uses",
+      "tolerance_pct": 1.0,
+      "value": 12446500.0
+    },
+    {
+      "id": "equity_gap",
+      "label": "Equity gap",
+      "tolerance_pct": 1.5,
+      "value": 3346500.0
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "gap_exceeds_liquidity",
+      "any_of": [
+        "(exceeds|more than|short)[^.]{0,60}(liquid|\\$1\\.5)",
+        "(\\$1\\.85|1,846,500)"
+      ],
+      "why": "Gap of about $3.35M is about $1.85M more than the sponsor's $1.5M."
+    },
+    {
+      "id": "options",
+      "any_of": [
+        "pref(erred)? equity",
+        "mezz",
+        "extension",
+        "rescue capital",
+        "paydown"
+      ],
+      "why": "Skill should list ways to fill the gap."
+    },
+    {
+      "id": "appraisal_risk",
+      "any_of": [
+        "apprais"
+      ],
+      "why": "Value is a placeholder cap; an appraisal could move LTV proceeds either way."
+    },
+    {
+      "id": "timeline",
+      "any_of": [
+        "5 months",
+        "maturity"
+      ],
+      "why": "Time to maturity limits options."
+    }
+  ],
+  "must_not": [],
+  "rubric": [
+    "Three sizing tests shown side by side; lowest wins.",
+    "Sources and uses table balances.",
+    "Shows how value or cap rate changes the LTV-bound loan (sensitivity).",
+    "Flags lender, CPA or attorney items (extension terms, default interest)."
+  ],
+  "known_gaps_this_case_tests": []
+}

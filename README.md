@@ -977,7 +977,13 @@ cre-agent-skills/
 |
 |-- scripts/
 |   |-- validate-repo.ps1                  # strict repo consistency checks (Windows)
-|   `-- validate_repo.py                   # same checks, cross-platform (macOS / Linux)
+|   |-- validate_repo.py                   # same checks, cross-platform (macOS / Linux)
+|   |-- validate_evals.py                  # eval set structure + re-derived numbers
+|   |-- eval_expected.py                   # computes every eval case's expected numbers
+|   `-- grade_eval.py                      # scores a skill response against a case
+|
+|-- evals/
+|   `-- cases/                             # sample deals per property type with expected outputs
 |
 |-- .github/
 |   `-- workflows/validate.yml             # CI validation workflow
