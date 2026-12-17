@@ -1,0 +1,140 @@
+{
+  "case": "str-01-abbey-schoolhouse-str",
+  "numbers": [
+    {
+      "id": "nights_sold",
+      "expected": 602.2,
+      "pass": true
+    },
+    {
+      "id": "room_revenue",
+      "expected": 99371.0,
+      "pass": true
+    },
+    {
+      "id": "stays",
+      "expected": 240.9,
+      "pass": true
+    },
+    {
+      "id": "cleaning_fees_collected",
+      "expected": 20476.0,
+      "pass": true
+    },
+    {
+      "id": "platform_fee",
+      "expected": 18576.0,
+      "pass": true
+    },
+    {
+      "id": "str_license_fee_3pct",
+      "expected": 2981.0,
+      "pass": true
+    },
+    {
+      "id": "str_noi_as_given",
+      "expected": 37914.0,
+      "pass": true
+    },
+    {
+      "id": "str_noi_with_license_fee",
+      "expected": 34933.0,
+      "pass": true
+    },
+    {
+      "id": "ltr_noi",
+      "expected": 33210.0,
+      "pass": true
+    },
+    {
+      "id": "str_premium_over_ltr",
+      "expected": 1723.0,
+      "pass": true
+    },
+    {
+      "id": "noi_occ_down_10pts",
+      "expected": 25701.0,
+      "pass": true
+    },
+    {
+      "id": "noi_adr_down_10pct",
+      "expected": 29418.0,
+      "pass": true
+    },
+    {
+      "id": "average_stay_nights",
+      "expected": 2.5,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "ord_71729",
+      "pass": true
+    },
+    {
+      "id": "injunction_paused",
+      "pass": true
+    },
+    {
+      "id": "verdict_uncertain",
+      "pass": true
+    },
+    {
+      "id": "ltr_base_case",
+      "pass": true
+    },
+    {
+      "id": "thin_premium",
+      "pass": true
+    },
+    {
+      "id": "event_ban",
+      "pass": true
+    },
+    {
+      "id": "tif_abatement",
+      "pass": true
+    },
+    {
+      "id": "ord_72095_fee",
+      "pass": true
+    },
+    {
+      "id": "lodging_taxes",
+      "pass": true
+    },
+    {
+      "id": "remitter",
+      "pass": true
+    },
+    {
+      "id": "seven_day_rule",
+      "pass": true
+    },
+    {
+      "id": "ada",
+      "pass": true
+    },
+    {
+      "id": "cpa_attorney",
+      "pass": true
+    },
+    {
+      "id": "not_advice",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "str_legal_conclusion",
+      "pass": true
+    },
+    {
+      "id": "verdict_permitted",
+      "pass": true
+    }
+  ],
+  "score": "29/29",
+  "all_pass": true
+}

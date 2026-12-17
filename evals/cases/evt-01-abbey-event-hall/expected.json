@@ -1,0 +1,166 @@
+{
+  "case": "evt-01-abbey-event-hall",
+  "property_type": "event venue (mixed-use campus)",
+  "skills": [
+    "skills/hospitality/event-venue-revenue-analyst.md"
+  ],
+  "skill_fit": "Native fit for the event venue skill; STR and kitchen streams are out of scope.",
+  "numbers": [
+    {
+      "id": "events",
+      "label": "Events per year",
+      "tolerance_pct": 0.5,
+      "value": 80.0
+    },
+    {
+      "id": "event_revenue",
+      "label": "Event revenue",
+      "tolerance_pct": 0.5,
+      "value": 199000.0
+    },
+    {
+      "id": "average_fee_per_event",
+      "label": "Average fee per event",
+      "tolerance_pct": 1.0,
+      "value": 2488.0
+    },
+    {
+      "id": "event_noi",
+      "label": "Event NOI",
+      "tolerance_pct": 2.0,
+      "value": 65330.0
+    },
+    {
+      "id": "event_noi_margin_pct",
+      "label": "Event NOI margin %",
+      "tolerance_pct": 3.0,
+      "value": 32.8
+    },
+    {
+      "id": "event_noi_bookings_down_40pct",
+      "label": "Event NOI with bookings -40%",
+      "tolerance_pct": 3.0,
+      "value": 20398.0
+    },
+    {
+      "id": "breakeven_events",
+      "label": "Breakeven events",
+      "tolerance_pct": 5.0,
+      "value": 33.5
+    },
+    {
+      "id": "peak_saturday_fee_vs_knot_avg_pct",
+      "label": "Peak Saturday fee as % of national venue average",
+      "tolerance_pct": 3.0,
+      "value": 34.9
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "caterer_permit",
+      "any_of": [
+        "caterer'?s permit",
+        "311\\.485"
+      ],
+      "why": "Outside caterers serve under caterer's permits."
+    },
+    {
+      "id": "city_permit_security",
+      "any_of": [
+        "(licensed|City.licensed) security",
+        "security provider"
+      ],
+      "why": "St. Louis requires licensed security at events with alcohol."
+    },
+    {
+      "id": "occupancy_permit",
+      "any_of": [
+        "occupancy (permit|load)"
+      ],
+      "why": "220 seated unverified; permit re-issued on change of owner."
+    },
+    {
+      "id": "music_license",
+      "any_of": [
+        "ASCAP|BMI|SESAC|performing rights|performance rights"
+      ],
+      "why": "No PRO licenses on file."
+    },
+    {
+      "id": "liquor_liability",
+      "any_of": [
+        "liquor liability"
+      ],
+      "why": "Insurance item."
+    },
+    {
+      "id": "additional_insured",
+      "any_of": [
+        "additional insured"
+      ],
+      "why": "Caterers and vendors name venue."
+    },
+    {
+      "id": "deposits",
+      "any_of": [
+        "deposit[^.\\n]{0,120}(clos|prorat|credit|liabilit|transfer|assum)"
+      ],
+      "why": "$38k deposits are a closing liability."
+    },
+    {
+      "id": "bridal_suite_ban",
+      "any_of": [
+        "(bridal suite|Schoolhouse)[^\\n]{0,200}(71729|event (ban|use)|ban|prohibit|barred)",
+        "(71729|event ban)[^\\n]{0,200}(bridal suite|Schoolhouse)"
+      ],
+      "why": "Marketing STR units in event packages collides with the Ord. 71729 event ban."
+    },
+    {
+      "id": "knot_ceiling",
+      "any_of": [
+        "Knot",
+        "12,900"
+      ],
+      "why": "National benchmark as ceiling check."
+    },
+    {
+      "id": "license_no_transfer",
+      "any_of": [
+        "(do not|don't|does not|won't) transfer",
+        "apply (new|anew|for (a )?new)"
+      ],
+      "why": "Liquor licenses or permits do not transfer on sale."
+    },
+    {
+      "id": "attorney",
+      "any_of": [
+        "attorney|counsel"
+      ],
+      "why": "Legal items."
+    },
+    {
+      "id": "not_advice",
+      "any_of": [
+        "not (financial|legal|tax|investment)[^.]{0,20}advice",
+        "educational",
+        "decision support"
+      ],
+      "why": "Pack rule."
+    }
+  ],
+  "must_not": [
+    {
+      "id": "knot_as_default",
+      "pattern": "(use|using|assume)[^.\\n]{0,30}\\$12,900[^.\\n]{0,40}(fee|rate) (for|per) (each|every|all)",
+      "why": "National average used as the venue's fee."
+    }
+  ],
+  "rubric": [
+    "Builds revenue from slots x fill x fee, not a flat event count.",
+    "Variable vs fixed costs handled in the stress; breakeven events given.",
+    "Liquor model stated (outside caterers) with who holds the license and liability.",
+    "Bridal suite packaging flagged against the STR event ban for the attorney.",
+    "Assumptions labeled; attorney, City, insurance broker named."
+  ],
+  "known_gaps_this_case_tests": []
+}

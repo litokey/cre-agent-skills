@@ -178,6 +178,17 @@ Find the right skill for your task. Each entry shows what the skill does, what i
 | [Lease Option Structurer](../skills/leasing/lease-option-structurer.md) | Design, price, and collision-check lease options | In-place option inventory, requested options, loan documents | Leasing Economics |
 | [Specialty Use Agreement Reviewer](../skills/leasing/specialty-use-agreement-reviewer.md) | Paper, permit-check, and underwrite event, kitchen, STR, or owner-unit space | Agreements, permits with dates, insurance, operating history | Leasing Economics, Risk Scoring Framework |
 
+## Hospitality v1
+
+| Skill | Use When You Need To... | Key Inputs | Pair With |
+|-------|------------------------|------------|-----------|
+| [STR Permit and Compliance Screen](../skills/hospitality/str-permit-and-compliance-screen.md) | Decide whether STR income can be counted | Address, zoning, permits, incentives, title, tax filings | Local STR Regulation, Property-Type Closing Matrix |
+| [STR Revenue and Operating Model](../skills/hospitality/str-revenue-and-operating-model.md) | Build STR revenue and costs with a long-term rental fallback | Units, payouts or comps, fees, costs, taxes, market rent | Hospitality Benchmarks, Local STR Regulation |
+| [Event Venue Revenue Analyst](../skills/hospitality/event-venue-revenue-analyst.md) | Underwrite an event hall from its calendar and permits | Bookings, rate card, costs, occupancy permit, liquor model | Hospitality Benchmarks, Leasing Economics |
+| [Hotel Underwriting Model Builder](../skills/hospitality/hotel-underwriting-model-builder.md) | Underwrite a hotel on USALI with fees, FF&E and PIP | Monthly P&L, comp set, agreements, PIP | Hospitality Benchmarks, Hospitality Lender Criteria |
+| [Hotel Franchise and Management Agreement Reviewer](../skills/hospitality/hotel-franchise-and-management-agreement-reviewer.md) | Abstract and price brand and operator contracts | Franchise agreement, FDD, management agreement, PIP | Hospitality Benchmarks, Legal Checklist |
+| [Hospitality Financing Fit](../skills/hospitality/hospitality-financing-fit.md) | Pick lender lanes and size hospitality debt | Monthly statements, permits, agreements, sponsor | Hospitality Lender Criteria |
+
 ---
 
 ## Common Workflows
