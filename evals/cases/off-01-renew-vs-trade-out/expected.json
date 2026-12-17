@@ -92,7 +92,9 @@
       "id": "discount_rate_assumption",
       "any_of": [
         "8(\\.0)?%[^.]{0,60}assum",
-        "assum[^.]{0,60}8(\\.0)?%"
+        "assum[^.]{0,60}8(\\.0)?%",
+        "\\[A\\d*\\][^.\\n]{0,20}8(\\.0)?%",
+        "8(\\.0)?%[^.\\n]{0,40}\\(?(\\bA\\d+\\b|\\[A)"
       ],
       "why": "Discount rate is an assumption and must be labeled."
     }

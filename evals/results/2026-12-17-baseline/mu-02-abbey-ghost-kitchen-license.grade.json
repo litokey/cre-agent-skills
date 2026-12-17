@@ -1,0 +1,79 @@
+{
+  "case": "mu-02-abbey-ghost-kitchen-license",
+  "numbers": [
+    {
+      "id": "annual_license_fee_per_kitchen",
+      "expected": 33600,
+      "pass": false
+    },
+    {
+      "id": "utility_cost_share_of_fee_pct",
+      "expected": 21.4,
+      "pass": true
+    },
+    {
+      "id": "net_fee_after_utilities_per_kitchen_annual",
+      "expected": 26400,
+      "pass": false
+    },
+    {
+      "id": "fee_forgone_5yr_vs_3pct_bumps",
+      "expected": 10387.0,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "license_vs_lease",
+      "pass": true
+    },
+    {
+      "id": "rofr_impairs_sale",
+      "pass": true
+    },
+    {
+      "id": "insurance_low",
+      "pass": true
+    },
+    {
+      "id": "permits_assigned",
+      "pass": true
+    },
+    {
+      "id": "grease_hood",
+      "pass": true
+    },
+    {
+      "id": "alterations_consent",
+      "pass": true
+    },
+    {
+      "id": "shared_space_conflict",
+      "pass": true
+    },
+    {
+      "id": "utilities_submeter",
+      "pass": true
+    },
+    {
+      "id": "escalation",
+      "pass": true
+    },
+    {
+      "id": "assignment",
+      "pass": true
+    },
+    {
+      "id": "attorney",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "legal_conclusion",
+      "pass": true
+    }
+  ],
+  "score": "14/16",
+  "all_pass": false
+}

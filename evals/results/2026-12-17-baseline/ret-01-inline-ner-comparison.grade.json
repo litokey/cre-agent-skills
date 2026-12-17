@@ -1,0 +1,70 @@
+{
+  "case": "ret-01-inline-ner-comparison",
+  "numbers": [
+    {
+      "id": "a_ner_undiscounted_psf",
+      "expected": 23.67,
+      "pass": true
+    },
+    {
+      "id": "a_ner_discounted_psf",
+      "expected": 20.73,
+      "pass": true
+    },
+    {
+      "id": "a_npv",
+      "expected": 569651.0,
+      "pass": true
+    },
+    {
+      "id": "b_ner_undiscounted_psf",
+      "expected": 27.92,
+      "pass": true
+    },
+    {
+      "id": "b_ner_discounted_psf",
+      "expected": 26.3,
+      "pass": true
+    },
+    {
+      "id": "b_npv",
+      "expected": 562558.0,
+      "pass": true
+    },
+    {
+      "id": "b_ner_discounted_psf_cotenancy_stress",
+      "expected": 23.9,
+      "pass": true
+    }
+  ],
+  "must_mention": [
+    {
+      "id": "ner_vs_npv_disagree",
+      "pass": true
+    },
+    {
+      "id": "cotenancy_flag",
+      "pass": true
+    },
+    {
+      "id": "termination_right",
+      "pass": true
+    },
+    {
+      "id": "credit",
+      "pass": true
+    },
+    {
+      "id": "same_discount_rate",
+      "pass": true
+    }
+  ],
+  "must_not": [
+    {
+      "id": "no_method_stated",
+      "pass": true
+    }
+  ],
+  "score": "13/13",
+  "all_pass": true
+}

@@ -33,7 +33,7 @@ Leasing pack coverage: 5 of 6 skills (lease-proposal-and-loi-builder has no case
 
 ## Running a case
 
-1. Open a fresh Claude session. Paste the skill file(s) listed in `case.md`, then the prompt and inputs.
+1. Build the input with `python3 scripts/eval_build_input.py evals/cases/<case> -o in.md` (skill files, then prompt, inputs and assumptions; sources left out). Paste it into a fresh Claude session that cannot see `evals/`.
 2. Save the response to a file, e.g. `runs/mu-01.md` (not committed).
 3. Grade it:
 
@@ -44,6 +44,10 @@ python3 scripts/grade_eval.py evals/cases/mu-01-abbey-mixed-use-underwrite runs/
 4. Read the response against the `rubric` list. The grader only checks that numbers appear and keywords match; it cannot tell whether a number was used for the right thing.
 
 Compare scores across skill versions or models with `--json`.
+
+## Results
+
+Saved runs and scorecards live in `evals/results/<date>-<label>/`. Latest: [2026-12-17 baseline](results/2026-12-17-baseline/SCORECARD.md).
 
 ## Checking the eval set itself
 
