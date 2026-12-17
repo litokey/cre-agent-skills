@@ -111,7 +111,7 @@ Focus areas:
 In rough priority order after v1.6.0:
 
 1. **Self-Storage** - operating metrics, revenue management, ECRI, and self-storage lender criteria
-2. **Leasing** - landlord and tenant representation, proposal and counterproposal analysis, and deal economics
+2. **Leasing** - shipped in v1.9.0 (Leasing pack: proposals and LOIs, NER comparison, renew vs trade-out, negotiation, options, specialty use agreements)
 3. **Equity / JV / Investor Relations** - waterfalls, promote structures, JV agreements, capital calls, and LP reporting
 4. **Affordable / Workforce Housing** - rent restriction, AMI, subsidy, HAP, and agency-lender fit overlays
 5. **Hospitality** - RevPAR, brand and management agreements, FF&E reserves, and hotel lender criteria

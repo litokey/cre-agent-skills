@@ -164,6 +164,17 @@ Find the right skill for your task. Each entry shows what the skill does, what i
 | [Lease-Up and Stabilization Pro Forma](../skills/development/lease-up-and-stabilization-pro-forma.md) | Model absorption, concessions, carry, breakeven, stabilization, and takeout coverage | Delivery schedule, absorption assumptions, concession plan, debt terms | Development Benchmarks, Underwriting Calculations |
 | [Development IC Memo Writer](../skills/development/development-ic-memo-writer.md) | Synthesize development diligence into a go / no-go memo | Outputs from site, budget, loan sizing, contract, schedule, and lease-up skills | All Development knowledge bases, Risk Scoring Framework |
 
+## Leasing v1
+
+| Skill | Use When You Need To... | Key Inputs | Pair With |
+|-------|------------------------|------------|-----------|
+| [Lease Proposal and LOI Builder](../skills/leasing/lease-proposal-and-loi-builder.md) | Put a space deal on paper as a proposal, RFP response, or LOI | Side, premises, business terms, options, contingencies | Leasing Economics |
+| [Net Effective Rent Comparator](../skills/leasing/net-effective-rent-comparator.md) | Rank competing proposals or comps on NER and NPV | Rent schedules, concessions, LC, expense basis, discount rate | Leasing Economics, Underwriting Calculations |
+| [Renew vs Trade-Out Analyst](../skills/leasing/renew-vs-trade-out-analyst.md) | Decide whether to renew an expiring tenant or re-lease | In-place and market terms, downtime, carry, credit, debt timing | Leasing Economics, Underwriting Calculations |
+| [Lease Negotiation Strategist](../skills/leasing/lease-negotiation-strategist.md) | Plan a negotiation and price every lever | Proposal history, comps, client economics, counterparty context | Leasing Economics, Risk Scoring Framework |
+| [Lease Option Structurer](../skills/leasing/lease-option-structurer.md) | Design, price, and collision-check lease options | In-place option inventory, requested options, loan documents | Leasing Economics |
+| [Specialty Use Agreement Reviewer](../skills/leasing/specialty-use-agreement-reviewer.md) | Paper, permit-check, and underwrite event, kitchen, STR, or owner-unit space | Agreements, permits with dates, insurance, operating history | Leasing Economics, Risk Scoring Framework |
+
 ---
 
 ## Common Workflows

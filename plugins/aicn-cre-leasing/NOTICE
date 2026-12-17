@@ -1,0 +1,18 @@
+CRE Agent Skills
+Copyright 2026 Avi Hacker, J.D. / The AI Consulting Network
+
+This product includes skill files and domain knowledge originally developed
+as part of the CRE Acquisition Orchestrator project:
+https://github.com/ahacker-1/cre-acquisition-orchestrator
+
+Licensed under the Apache License, Version 2.0.
+
+This product includes skill workflows adapted from CRE Skills Plugin:
+https://github.com/mariourquia/cre-skills-plugin
+Copyright 2026 Mario Urquia (https://mariourquia.com)
+Licensed under the Apache License, Version 2.0.
+Adapted files: skills/leasing/net-effective-rent-comparator.md,
+renew-vs-trade-out-analyst.md, lease-negotiation-strategist.md,
+lease-option-structurer.md, lease-proposal-and-loi-builder.md, and
+specialty-use-agreement-reviewer.md (and their plugin mirrors). Each
+adapted file names its source skill in a "Source Lineage" section.
